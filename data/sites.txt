@@ -1,0 +1,3 @@
+T09 204.523960.941711+0.337239Subaru Telescope, Maunakea
+568 204.5278 0.94171 +0.33725 Maunakea
+807 289.1941 0.86560 -0.49980 Cerro Tololo Observatory, La Serena

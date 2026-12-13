@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this evidence release and credit the original observers."
+type: dataset
+title: "Subaru 34 · A candidate world beyond Neptune"
+authors:
+  - family-names: Harvey
+    given-names: Brandon
+version: "1.0.0"
+date-released: 2026-12-13
+repository-code: "https://github.com/sandover/subaru-34"
+url: "https://github.com/sandover/subaru-34/releases/tag/v1.0.0"
