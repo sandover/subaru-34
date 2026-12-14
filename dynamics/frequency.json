@@ -1,0 +1,97 @@
+{
+  "sha256": "52a704c241328f1a8a86525516f0c990f43a4ddab1dfa1fcec82c9a3dbde7e2c",
+  "epoch": 2461200.5,
+  "years": 30,
+  "candidate_au": 1.862889828621888,
+  "within3": {
+    "denominator": 8482,
+    "as_close": 6,
+    "objects": [
+      {
+        "name": "469442 (2002 GG166)",
+        "au": 2.8033260337814743,
+        "arc": "7375"
+      },
+      {
+        "name": "(2025 QY2)",
+        "au": 2.8904299022977176,
+        "arc": "93"
+      },
+      {
+        "name": "(2025 OW736)",
+        "au": 2.255146781880077,
+        "arc": "41"
+      },
+      {
+        "name": "(2025 NS563)",
+        "au": 1.880117767655984,
+        "arc": "72"
+      },
+      {
+        "name": "(2021 RD270)",
+        "au": 2.741976210702422,
+        "arc": "32"
+      },
+      {
+        "name": "(2019 QK136)",
+        "au": 2.456462785491737,
+        "arc": "32"
+      }
+    ]
+  },
+  "all": {
+    "denominator": 8482,
+    "as_close": 0,
+    "objects": []
+  },
+  "better": {
+    "denominator": 3771,
+    "as_close": 0,
+    "objects": []
+  },
+  "control_5_2_span_deg": 120.35686547306017,
+  "sensitivity": {
+    "10": {
+      "candidate": 5.215851440780751,
+      "closer": 15,
+      "nearest": "(2025 NS563)",
+      "minimum": 1.880117767655984
+    },
+    "25": {
+      "candidate": 1.862889828621888,
+      "closer": 0,
+      "nearest": "(2025 NS563)",
+      "minimum": 1.880117767655984
+    },
+    "30": {
+      "candidate": 1.862889828621888,
+      "closer": 0,
+      "nearest": "(2025 NS563)",
+      "minimum": 1.880117767655984
+    },
+    "40": {
+      "candidate": 1.862889828621888,
+      "closer": 0,
+      "nearest": "(2025 NS563)",
+      "minimum": 1.880117767655984
+    },
+    "50": {
+      "candidate": 1.862889828621888,
+      "closer": 1,
+      "nearest": "(2025 MD396)",
+      "minimum": 0.991032129661524
+    },
+    "100": {
+      "candidate": 1.862889828621888,
+      "closer": 8,
+      "nearest": "(2025 OS190)",
+      "minimum": 0.5059387361542778
+    }
+  },
+  "one_year_earlier": {
+    "candidate": 1.862889828621888,
+    "closer": 1,
+    "nearest": "(2025 NS563)",
+    "minimum": 1.5574165308649668
+  }
+}

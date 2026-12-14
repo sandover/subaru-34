@@ -1,0 +1,242 @@
+{
+  "phase_slope_mag_per_degree": 0.1,
+  "solar_decam_r_apparent_mag": -26.96,
+  "assumed_solar_mag_sigma": 0.02,
+  "adopted_decam_nightly_zeropoint_mag": 0.03,
+  "decam_r": [
+    {
+      "exposure": 696285,
+      "utc": "2017-11-15T01:26:47.203",
+      "apparent_mag": 23.90723342603127,
+      "approximate_mag_error": 0.2093770215552792,
+      "apparent_flux_nanomaggy": 0.2735940382051478,
+      "apparent_error_nanomaggy": 0.05276079454993988,
+      "heliocentric_au": 42.35128815713695,
+      "geocentric_au": 41.8303286978819,
+      "phase_deg": 1.1447004407790802,
+      "distance_term_mag": 16.241789508010264,
+      "h_native_red": 7.5509738739430965,
+      "solar_apparent_mag": -26.96,
+      "h_decam_r_equivalent_at_equal_red_albedo": 7.5509738739430965,
+      "diameter_times_sqrt_albedo_km": 37.4766387919559
+    },
+    {
+      "exposure": 774742,
+      "utc": "2018-09-17T06:31:06.162",
+      "apparent_mag": 24.044484759940865,
+      "approximate_mag_error": 0.2577186665783963,
+      "apparent_flux_nanomaggy": 0.24110493294597143,
+      "apparent_error_nanomaggy": 0.05723051469776841,
+      "heliocentric_au": 41.987658016188625,
+      "geocentric_au": 40.98382960684142,
+      "phase_deg": 0.07153269873713246,
+      "distance_term_mag": 16.178670942685475,
+      "h_native_red": 7.858660547381676,
+      "solar_apparent_mag": -26.96,
+      "h_decam_r_equivalent_at_equal_red_albedo": 7.858660547381675,
+      "diameter_times_sqrt_albedo_km": 32.52544882831423
+    }
+  ],
+  "combined_decam_r": {
+    "h_decam_r": 7.705556022131217,
+    "h_photometric_1sigma": [
+      7.55270501883297,
+      7.883507402067753
+    ],
+    "chi_square_constant_brightness": 0.8805930602268677,
+    "diameter_times_sqrt_albedo_km": 34.90150890215938
+  },
+  "diameters": [
+    {
+      "geometric_albedo": 0.04,
+      "diameter_km": 174.5075445107969,
+      "diameter_1sigma_photometry_and_sun_km": [
+        160.69407221106448,
+        187.34624392856082
+      ]
+    },
+    {
+      "geometric_albedo": 0.05,
+      "diameter_km": 156.08429284508486,
+      "diameter_1sigma_photometry_and_sun_km": [
+        143.72914761808005,
+        167.56757470140772
+      ]
+    },
+    {
+      "geometric_albedo": 0.08,
+      "diameter_km": 123.39546809179777,
+      "diameter_1sigma_photometry_and_sun_km": [
+        113.62786815692445,
+        132.47379951171442
+      ]
+    },
+    {
+      "geometric_albedo": 0.1,
+      "diameter_km": 110.36826190746642,
+      "diameter_1sigma_photometry_and_sun_km": [
+        101.63185493490671,
+        118.48816837834876
+      ]
+    },
+    {
+      "geometric_albedo": 0.15,
+      "diameter_km": 90.11530849038212,
+      "diameter_1sigma_photometry_and_sun_km": [
+        82.98206206769397,
+        96.74518436131046
+      ]
+    },
+    {
+      "geometric_albedo": 0.2,
+      "diameter_km": 78.04214642254243,
+      "diameter_1sigma_photometry_and_sun_km": [
+        71.86457380904002,
+        83.78378735070386
+      ]
+    },
+    {
+      "geometric_albedo": 0.25,
+      "diameter_km": 69.80301780431876,
+      "diameter_1sigma_photometry_and_sun_km": [
+        64.2776288844258,
+        74.93849757142434
+      ]
+    }
+  ],
+  "sensitivity": {
+    "phase_slope": {
+      "0": {
+        "h_decam_r": 7.758699905045141,
+        "h_photometric_1sigma": [
+          7.60666909776617,
+          7.935539931301756
+        ],
+        "chi_square_constant_brightness": 0.3729714615733255,
+        "diameter_times_sqrt_albedo_km": 34.0577087090287
+      },
+      "0.2": {
+        "h_decam_r": 7.6603029915867396,
+        "h_photometric_1sigma": [
+          7.5062807579688275,
+          7.839844805242622
+        ],
+        "chi_square_constant_brightness": 1.5911120490687671,
+        "diameter_times_sqrt_albedo_km": 35.63648077362128
+      }
+    },
+    "h_decam_r_by_orbit_fit": {
+      "first_3": 7.712351374031387,
+      "first_5": 7.705418532675521,
+      "first_7": 7.705551458391653,
+      "first_21": 7.705556022131217
+    },
+    "center_fit": {
+      "h_decam_r": 7.646617204492292,
+      "h_photometric_1sigma": [
+        7.500012813420145,
+        7.81615399805861
+      ],
+      "chi_square_constant_brightness": 2.0437025118711554,
+      "diameter_times_sqrt_albedo_km": 35.861790308373735
+    },
+    "extra_independent_0p20_mag_scatter_per_night": {
+      "h_decam_r": 7.719105347523863,
+      "h_photometric_1sigma": [
+        7.519835978454649,
+        7.963357757777876
+      ],
+      "chi_square_constant_brightness": 0.4977777474027016,
+      "diameter_times_sqrt_albedo_km": 34.684412147006846
+    }
+  },
+  "cfht_red_tentative": {
+    "utc": "2012-07-18T11:55:39.441",
+    "frames": [
+      "1549798p03.fits.fz",
+      "1549799p04.fits.fz",
+      "1549800p05.fits.fz",
+      "1549806p02.fits.fz"
+    ],
+    "apparent_mag": 24.47462610338923,
+    "approximate_mag_error_from_local_controls": 0.16841287006707845,
+    "flux25": 1.6223686987205144,
+    "control_flux25_robust_scatter": 0.2516520750262541,
+    "control_count": 48,
+    "heliocentric_au": 44.681853423620325,
+    "geocentric_au": 44.06546212635723,
+    "phase_deg": 1.0433667892042067,
+    "distance_term_mag": 16.471147542975615,
+    "h_native_red": 7.899141881493195,
+    "solar_apparent_mag": -26.93,
+    "h_decam_r_equivalent_at_equal_red_albedo": 7.869141881493192,
+    "diameter_times_sqrt_albedo_km": 32.36883221233711
+  },
+  "subaru_red_catalog": [
+    {
+      "id": "H495293-1",
+      "utc": "2015-07-15T14:01:52.8960",
+      "apparent_mag": 24.6,
+      "heliocentric_au": 43.37028636299616,
+      "geocentric_au": 42.861441805210994,
+      "phase_deg": 1.1694008035234547,
+      "distance_term_mag": 16.34629532884185,
+      "h_native_red": 8.136764590805805,
+      "solar_apparent_mag": -26.93,
+      "h_decam_r_equivalent_at_equal_red_albedo": 8.106764590805803,
+      "diameter_times_sqrt_albedo_km": 29.013658138571806
+    },
+    {
+      "id": "H495293-2",
+      "utc": "2015-07-15T14:16:49.7280",
+      "apparent_mag": 24.6,
+      "heliocentric_au": 43.370273928875974,
+      "geocentric_au": 42.86127735128529,
+      "phase_deg": 1.1692856171221129,
+      "distance_term_mag": 16.346286374606976,
+      "h_native_red": 8.136785063680815,
+      "solar_apparent_mag": -26.93,
+      "h_decam_r_equivalent_at_equal_red_albedo": 8.106785063680814,
+      "diameter_times_sqrt_albedo_km": 29.013384595977435
+    },
+    {
+      "id": "H495293-3",
+      "utc": "2015-07-15T14:31:56.0640",
+      "apparent_mag": 24.9,
+      "heliocentric_au": 43.37026136298859,
+      "geocentric_au": 42.86111117014838,
+      "phase_deg": 1.1691691728289746,
+      "distance_term_mag": 16.346277326236912,
+      "h_native_red": 8.436805756480188,
+      "solar_apparent_mag": -26.93,
+      "h_decam_r_equivalent_at_equal_red_albedo": 8.406805756480189,
+      "diameter_times_sqrt_albedo_km": 25.269360801841568
+    },
+    {
+      "id": "H489648-13",
+      "utc": "2016-09-07T08:41:41.8560",
+      "apparent_mag": 24.3,
+      "heliocentric_au": 42.86820591663177,
+      "geocentric_au": 41.87266104360713,
+      "phase_deg": 0.21041337491964404,
+      "distance_term_mag": 16.270329348634633,
+      "h_native_red": 8.008629313873405,
+      "solar_apparent_mag": -26.93,
+      "h_decam_r_equivalent_at_equal_red_albedo": 7.978629313873405,
+      "diameter_times_sqrt_albedo_km": 30.77723105448312
+    },
+    {
+      "id": "H489648-14",
+      "utc": "2016-09-07T09:40:40.8000",
+      "apparent_mag": 24.1,
+      "heliocentric_au": 42.868157002864976,
+      "geocentric_au": 41.872517678751635,
+      "phase_deg": 0.20950132271451485,
+      "distance_term_mag": 16.27031943616106,
+      "h_native_red": 7.80873043156749,
+      "solar_apparent_mag": -26.93,
+      "h_decam_r_equivalent_at_equal_red_albedo": 7.778730431567489,
+      "diameter_times_sqrt_albedo_km": 33.74499136890677
+    }
+  ]
+}

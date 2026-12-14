@@ -1,6 +1,6 @@
 # Subaru 34 · A candidate world beyond Neptune
 
-**Brandon Harvey · 13 December 2026 · Proposed orbit, awaiting independent review**
+**Brandon Harvey · First published 13 December 2026 · Updated 14 December 2026 · Proposed orbit, awaiting independent review**
 
 I propose that four groups of Subaru observations trace **one object about 42 times as far from the Sun as Earth**. I also identify possible sightings in images from two other telescopes. If all the matches hold, the observations span July 2012 to November 2021.
 
@@ -13,7 +13,21 @@ Subaru took the original images. COIAS contributors reported the moving points. 
 | 23 July 2015 | H495294 | 4 |
 | 7 September 2016 | H489648 | 2 |
 
-On 13 December 2026 the Minor Planet Center (MPC) listed [all 14 measurements](data/subaru.json) as isolated and returned no designation. Another team may already know this object or have proposed the same link. **Subaru 34** refers to entry 34 in my search. It has no official standing. This release documents my analysis. Formal discovery credit remains open. The measurements cannot establish size, shape or dwarf planet status.
+On 13 December 2026 the Minor Planet Center (MPC) listed [all 14 measurements](data/subaru.json) as isolated and returned no designation. Another team may already know this object or have proposed the same link. **Subaru 34** refers to entry 34 in my search. It has no official standing. This release documents my analysis. Formal discovery credit remains open. The brightness lets us estimate a range of sizes. We lack direct measurements of diameter and shape, and the evidence cannot establish dwarf planet status.
+
+## A possible encounter with Neptune
+
+**If the sightings belong together, Subaru 34 will pass about 279 million km from Neptune in early 2051.** Even across that gap, Neptune’s gravity could shorten the time the object takes to orbit the Sun by about 14 Earth years. The four Subaru nights alone leave too much uncertainty to predict the encounter.
+
+![Neptune’s gravitational effect on the proposed orbit over a century](dynamics/neptune.png)
+
+| Question | What the evidence suggests |
+|---|---|
+| [Will Neptune keep it in a repeating rhythm?](dynamics/README.md) | In a ten-million-year simulation, all 17 trial orbits changed size substantially. None showed a consistent long-term lock in the patterns we tested. |
+| [How unusual is this orbit?](population/README.md) | Of 8,482 comparable JPL catalog orbits, 32 fell within our broad limits for size, shape and tilt. The count depends on those limits and where surveys looked. |
+| [How large might it be?](size/README.md) | The brightness suggests a diameter of 110 km if the red geometric albedo is 0.10. A darker surface could imply 156 km and a brighter one 78 km. |
+
+Two calculations agree on the predicted pass. Both depend on the proposed link. A sighting on a new night, at a position we predict before inspecting the image, would test that link.
 
 ## A prediction we can check
 
@@ -52,4 +66,14 @@ python orbit.py > check.json
 
 Compare the four maxima for Subaru and CFHT with [the reference output](results/orbit.json). Allow for small numerical differences. The script starts from sky positions. It does not repeat the archive search or measure the images.
 
-**Citation** · Harvey, Brandon (2026). *Subaru 34 · A candidate world beyond Neptune*. [Evidence release 1.0.0](https://github.com/sandover/subaru-34/releases/tag/v1.0.0).
+## Repeat the follow-up analyses
+
+The [size estimate](size/README.md) uses the base environment above. For the [catalog comparison](population/README.md) and [gravity calculations](dynamics/README.md), install the additional packages and download the [JPL planetary positions](https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440s.bsp). Each analysis includes its inputs or source links, commands and numerical results.
+
+```sh
+python -m pip install -r requirements-analysis.txt
+```
+
+[Version 1.0.0](https://github.com/sandover/subaru-34/releases/tag/v1.0.0) preserves the original claim. Version 1.1.0 adds these analyses using the same observations.
+
+**Citation** · Harvey, Brandon (2026). *Subaru 34 · A candidate world beyond Neptune*. [Evidence release 1.1.0](https://github.com/sandover/subaru-34/releases/tag/v1.1.0).

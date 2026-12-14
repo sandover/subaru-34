@@ -1,0 +1,4 @@
+{
+  "url": "https://ssd-api.jpl.nasa.gov/sbdb_query.api?sb-class=TNO&fields=spkid%2Cpdes%2Cfull_name%2Cepoch%2Cequinox%2Ca%2Ce%2Cq%2Ci%2Com%2Cw%2Cma%2Csigma_a%2Csigma_e%2Csigma_q%2Csigma_i%2Csigma_om%2Csigma_w%2Cfirst_obs%2Clast_obs%2Cdata_arc%2Cn_obs_used%2Ccondition_code%2Csource&full-prec=true&sort=spkid",
+  "retrieved_utc": "2026-12-14T00:00:54.924411+00:00"
+}
