@@ -5,7 +5,5 @@ title: "Subaru 34 · A proposed trans-Neptunian orbit from four Subaru tracklets
 authors:
   - family-names: Harvey
     given-names: Brandon
-version: "1.2.0"
 date-released: 2026-12-14
 repository-code: "https://github.com/sandover/subaru-34"
-url: "https://github.com/sandover/subaru-34/releases/tag/v1.2.0"

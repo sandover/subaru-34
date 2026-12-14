@@ -80,8 +80,6 @@ python orbit.py > check.json
 
 For each of the four runs, compare `max_subaru_arcsec` and `max_cfht_arcsec` with [the reference output](results/orbit.json), allowing for small numerical differences. The script starts from sky positions and does not repeat the image measurements. The [population](population/README.md) and [dynamics](dynamics/README.md) analyses also need `pip install -r requirements-analysis.txt` and the [JPL DE440s kernel](https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440s.bsp). The dynamics chart needs `rsvg-convert`. Scripts that refresh archive data call `curl`. Each folder lists its own inputs and commands.
 
-## Versions and citation
+## Citation
 
-[Version 1.0.0](https://github.com/sandover/subaru-34/releases/tag/v1.0.0) preserves the original claim. Version 1.1.0 added the size, population and gravity analyses. Version 1.2.0 adds the catalog tests, the CFHT remeasurement, the earlier-image checks and the Rubin prediction.
-
-**Citation** · Harvey, Brandon (2026). *Subaru 34 · A proposed trans-Neptunian orbit from four Subaru tracklets*. [Evidence release 1.2.0](https://github.com/sandover/subaru-34/releases/tag/v1.2.0).
+Harvey, Brandon (2026). *Subaru 34 · A proposed trans-Neptunian orbit from four Subaru tracklets*. https://github.com/sandover/subaru-34
