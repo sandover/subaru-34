@@ -1,5 +1,7 @@
 # Subaru 34 · A candidate world beyond Neptune
 
+[Replay the MegaCam calibration offline](cfht/Calibration.ipynb) · [Archive search and methods](cfht/METHOD.md)
+
 **Brandon Harvey · First published 13 December 2026 · Updated 14 December 2026 · Proposed orbit, awaiting independent review**
 
 I propose that four groups of Subaru observations trace **one object about 42 times as far from the Sun as Earth**. I also identify possible sightings in images from two other telescopes. If all the matches hold, the observations span July 2012 to November 2021.

@@ -35,8 +35,8 @@ def basis(xy):
     return np.column_stack((np.ones_like(a), a, b, a * a, a * b, b * b))
 
 
-def calibrate(im, wcs, band, old):
-    """Use the previous plate to locate training stars, then remeasure and refit."""
+def star_data(im, wcs, band, old):
+    """Locate and remeasure reference stars before fitting the final plate."""
     mag = catalog[band.lower() + "MeanPSFMag"]
     use = (
         (mag > 16)
@@ -63,6 +63,11 @@ def calibrate(im, wcs, band, old):
     measured = np.column_stack((x + dx, y + dy))
     flux = (cut * (rad2 < 64)).sum(1)
     clean &= (flux > 0) & (np.hypot(dx, dy) < 4)
+    return ref, B, hold, start, measured, clean, mag, flux, cut, dx, dy
+
+
+def calibrate(im, wcs, band, old):
+    ref, B, hold, start, measured, clean, mag, flux, cut, dx, dy = star_data(im, wcs, band, old)
     residual = measured - start
     for radius in (2, 1.4, 1):
         train = clean & ~hold & (np.linalg.norm(residual, axis=1) < radius)

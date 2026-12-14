@@ -1,5 +1,7 @@
 # Can a single night extend the orbit back to 2012?
 
+[Replay the MegaCam calibration offline](Calibration.ipynb) · [Archive search and methods](METHOD.md)
+
 [Observation timeline](TIMELINE.md) · [Main evidence](../README.md) · [Original photographs with forecast circles](../figures/cfht.png)
 
 **Four red exposures show a faint point moving southwest.** The original analysis already measured 1.19″ of motion. On December 14 we estimated a position and uncertainty in each exposure and tested how easily a stationary point could fool us. Every test here uses the same night.
