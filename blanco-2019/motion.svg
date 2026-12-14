@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 585" width="940" height="585">
+<rect width="940" height="585" fill="#0d1d31"/>
+<g font-family="Helvetica,Arial,sans-serif" fill="#ecf4ff">
+<text x="42" y="36" font-size="14" fill="#80d1ff" text-anchor="start">BLANCO TELESCOPE     /     4 SEPTEMBER 2019     /     58 MINUTES</text>
+<text x="42" y="79" font-size="32" fill="#ecf4ff" text-anchor="start">Six peaks follow the path, all slightly south of it</text>
+<text x="42" y="111" font-size="17" fill="#ecf4ff" text-anchor="start">North is up. West is to the right. Each square spans half an arcsecond.</text>
+<path d="M803.0 135 L803.0 503" stroke="#304660" stroke-width="1"/>
+<path d="M692.0 135 L692.0 503" stroke="#304660" stroke-width="1"/>
+<path d="M581.0 135 L581.0 503" stroke="#304660" stroke-width="1"/>
+<path d="M470.0 135 L470.0 503" stroke="#304660" stroke-width="1"/>
+<path d="M359.0 135 L359.0 503" stroke="#304660" stroke-width="1"/>
+<path d="M248.0 135 L248.0 503" stroke="#304660" stroke-width="1"/>
+<path d="M137.0 135 L137.0 503" stroke="#304660" stroke-width="1"/>
+<path d="M69 403.0 L871 403.0" stroke="#304660" stroke-width="1"/>
+<path d="M69 292.0 L871 292.0" stroke="#304660" stroke-width="1"/>
+<path d="M69 181.0 L871 181.0" stroke="#304660" stroke-width="1"/>
+<path d="M157.82 295.44 L158.24 158.29" stroke="#9daec2" stroke-width="1.6"/>
+<circle cx="158.24" cy="158.29" r="7" fill="#0d1d31" stroke="#80d1ff" stroke-width="3"/>
+<circle cx="157.82" cy="295.44" r="8" fill="#ffcc73"/>
+<text x="157.82" y="327.44" font-size="15" fill="#ffcc73" text-anchor="middle">06:51</text>
+<path d="M399.44 336.34 L351.35 241.08" stroke="#9daec2" stroke-width="1.6"/>
+<circle cx="351.35" cy="241.08" r="7" fill="#0d1d31" stroke="#80d1ff" stroke-width="3"/>
+<circle cx="399.44" cy="336.34" r="8" fill="#ffcc73"/>
+<circle cx="399.44" cy="336.34" r="13" fill="none" stroke="#ffcc73" stroke-width="1.7"/>
+<text x="391.44" y="372.34" font-size="15" fill="#ffcc73" text-anchor="middle">07:10</text>
+<path d="M432.5 341.52 L416.68 269.1" stroke="#9daec2" stroke-width="1.6"/>
+<circle cx="416.68" cy="269.1" r="7" fill="#0d1d31" stroke="#80d1ff" stroke-width="3"/>
+<circle cx="432.5" cy="341.52" r="8" fill="#ffcc73"/>
+<text x="443.5" y="377.52" font-size="15" fill="#ffcc73" text-anchor="middle">07:17</text>
+<path d="M526.75 316.5 L481.17 296.76" stroke="#9daec2" stroke-width="1.6"/>
+<circle cx="481.17" cy="296.76" r="7" fill="#0d1d31" stroke="#80d1ff" stroke-width="3"/>
+<circle cx="526.75" cy="316.5" r="8" fill="#ffcc73"/>
+<circle cx="526.75" cy="316.5" r="13" fill="none" stroke="#ffcc73" stroke-width="1.7"/>
+<text x="545.75" y="349.5" font-size="15" fill="#ffcc73" text-anchor="middle">07:23</text>
+<path d="M691.38 445.0 L674.07 379.55" stroke="#9daec2" stroke-width="1.6"/>
+<circle cx="674.07" cy="379.55" r="7" fill="#0d1d31" stroke="#80d1ff" stroke-width="3"/>
+<circle cx="691.38" cy="445.0" r="8" fill="#ffcc73"/>
+<text x="691.38" y="478.0" font-size="15" fill="#ffcc73" text-anchor="middle">07:43</text>
+<path d="M807.57 470.66 L738.5 407.22" stroke="#9daec2" stroke-width="1.6"/>
+<circle cx="738.5" cy="407.22" r="7" fill="#0d1d31" stroke="#80d1ff" stroke-width="3"/>
+<circle cx="807.57" cy="470.66" r="8" fill="#ffcc73"/>
+<text x="807.57" y="503.66" font-size="15" fill="#ffcc73" text-anchor="middle">07:49</text>
+<path d="M42 513 L898 513" stroke="#304660" stroke-width="1"/>
+<text x="44" y="545" font-size="18" fill="#80d1ff" text-anchor="start">○  Predicted position</text>
+<text x="265" y="545" font-size="18" fill="#ffcc73" text-anchor="start">●  Measured peak, UTC</text>
+<text x="514" y="545" font-size="17" fill="#ecf4ff" text-anchor="start">Rings mark the two peaks that passed</text>
+<text x="514" y="568" font-size="17" fill="#ecf4ff" text-anchor="start">our individual measurement checks.</text>
+</g></svg>

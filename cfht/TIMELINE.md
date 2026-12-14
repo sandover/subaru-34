@@ -4,6 +4,8 @@
 
 **14 December · Reporting milestone.** B. Harvey submitted four new measurements of the same 18 July 2012 images to the Minor Planet Center (MPC). The MPC listed all four in its processing queue at the last check. We submitted one night only. We have no decision on the measurements or official identification linking the years.
 
+**14 December · Remeasurement.** The [September 2019 peaks](https://github.com/sandover/subaru-34/tree/main/blanco-2019) follow the expected motion better than all 860 nearby comparison trails. Only two positions passed individual checks, 13 minutes apart. We held the second report and kept one position for this night. A [four-year comparison](https://github.com/sandover/subaru-34/tree/main/chain-test) shows that the 2012 result depends on allowing room around the prediction. We added no observing night.
+
 ## Which nights count?
 
 | UTC date | What the telescope saw | Role in the main orbit |
@@ -18,7 +20,7 @@ We used the Subaru trail to choose where to search in Chile. Agreement across te
 
 ## The best fresh tests
 
-- **Subaru, 22 September and 1 October 2014.** The camera index lists six and eight long exposures respectively. The first and last long exposures on each night span predicted shifts of about 9″ and 17″. First check whether the target falls on working detectors. Then look for motion within each night and roughly 10 arcminutes of travel between nights. We have the pointings only.
+- **Subaru, 22 September and 1 October 2014.** The [exact camera check](https://github.com/sandover/subaru-34/tree/main/hsc-2014) retained six and five long exposures respectively. The predicted shifts span 8.87″ and 15.82″. October relies on one late green image. First check whether the target falls on working detectors. Then look for motion within each night and roughly 10 arcminutes of travel between nights. We have the pointings only.
 - **Rubin, July 2025.** Five red exposures could show 86″ of motion over five days. Check the two early and three late exposures separately. Save November for a second test. We lack the images.
 
 One arcsecond (″) spans 1/3,600 of a degree. One arcminute spans 60 arcseconds. A point that stays put while the forecast moves suggests a background source. A blank image only counts against the orbit if the detector covers the prediction and recovers artificial points at the expected brightness.

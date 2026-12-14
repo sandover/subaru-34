@@ -1,0 +1,348 @@
+{
+  "search": {
+    "years": {
+      "2012": {
+        "date": "2012-07-18",
+        "branch": 0,
+        "offset_arcsec": [
+          0.6,
+          0.0
+        ],
+        "plants": {
+          "0": {
+            "localized": 101,
+            "as_strong_and_localized": 1
+          },
+          "3": {
+            "localized": 639,
+            "as_strong_and_localized": 12
+          },
+          "6": {
+            "localized": 693,
+            "as_strong_and_localized": 613
+          }
+        },
+        "score": 3.67647887061322,
+        "controls": 719,
+        "at_least_as_high": 7,
+        "tail": 0.011111111111111112
+      },
+      "2017": {
+        "date": "2017-11-15",
+        "branch": 0,
+        "offset_arcsec": [
+          0.3,
+          0.0
+        ],
+        "plants": {
+          "0": {
+            "localized": 11,
+            "as_strong_and_localized": 1
+          },
+          "3": {
+            "localized": 383,
+            "as_strong_and_localized": 139
+          },
+          "6": {
+            "localized": 427,
+            "as_strong_and_localized": 427
+          }
+        },
+        "score": 5.777551367701514,
+        "controls": 449,
+        "at_least_as_high": 17,
+        "tail": 0.04
+      },
+      "2018": {
+        "date": "2018-09-17",
+        "branch": 0,
+        "offset_arcsec": [
+          -0.3,
+          0.0
+        ],
+        "plants": {
+          "0": {
+            "localized": 47,
+            "as_strong_and_localized": 5
+          },
+          "3": {
+            "localized": 1252,
+            "as_strong_and_localized": 219
+          },
+          "6": {
+            "localized": 1279,
+            "as_strong_and_localized": 1258
+          }
+        },
+        "score": 6.111013818565294,
+        "controls": 1472,
+        "at_least_as_high": 93,
+        "tail": 0.06381534283774609
+      },
+      "2019": {
+        "date": "2019-09-04",
+        "branch": 0,
+        "offset_arcsec": [
+          -0.3,
+          -0.3
+        ],
+        "plants": {
+          "0": {
+            "localized": 69,
+            "as_strong_and_localized": 1
+          },
+          "3": {
+            "localized": 790,
+            "as_strong_and_localized": 119
+          },
+          "6": {
+            "localized": 830,
+            "as_strong_and_localized": 822
+          }
+        },
+        "score": 2.969656456686309,
+        "controls": 855,
+        "at_least_as_high": 5,
+        "tail": 0.007009345794392523
+      }
+    },
+    "omit": {
+      "all": {
+        "worst_tail": 0.06381534283774609,
+        "draws": 10000,
+        "matches": 0,
+        "exact_resampling_fraction": 1.120938106297259e-05,
+        "coherent_count": 25,
+        "coherent_matches": 0
+      },
+      "2012": {
+        "worst_tail": 0.06381534283774609,
+        "draws": 10000,
+        "matches": 0,
+        "exact_resampling_fraction": 0.00018317147691539299,
+        "coherent_count": 32,
+        "coherent_matches": 0
+      },
+      "2017": {
+        "worst_tail": 0.06381534283774609,
+        "draws": 10000,
+        "matches": 0,
+        "exact_resampling_fraction": 0.00023966724272736628,
+        "coherent_count": 582,
+        "coherent_matches": 0
+      },
+      "2018": {
+        "worst_tail": 0.04,
+        "draws": 10000,
+        "matches": 0,
+        "exact_resampling_fraction": 5.4876357827111435e-05,
+        "coherent_count": 25,
+        "coherent_matches": 0
+      },
+      "2019": {
+        "worst_tail": 0.06381534283774609,
+        "draws": 10000,
+        "matches": 3,
+        "exact_resampling_fraction": 0.00018083058129889743,
+        "coherent_count": 162,
+        "coherent_matches": 0
+      }
+    }
+  },
+  "fixed": {
+    "years": {
+      "2012": {
+        "date": "2012-07-18",
+        "branch": 0,
+        "offset_arcsec": [
+          0.0,
+          0.0
+        ],
+        "plants": {
+          "0": {
+            "localized": 719,
+            "as_strong_and_localized": 538
+          },
+          "3": {
+            "localized": 719,
+            "as_strong_and_localized": 675
+          },
+          "6": {
+            "localized": 719,
+            "as_strong_and_localized": 686
+          }
+        },
+        "score": -1.3190429950575284,
+        "controls": 719,
+        "at_least_as_high": 538,
+        "tail": 0.7486111111111111
+      },
+      "2017": {
+        "date": "2017-11-15",
+        "branch": 0,
+        "offset_arcsec": [
+          0.0,
+          0.0
+        ],
+        "plants": {
+          "0": {
+            "localized": 102,
+            "as_strong_and_localized": 2
+          },
+          "3": {
+            "localized": 442,
+            "as_strong_and_localized": 146
+          },
+          "6": {
+            "localized": 449,
+            "as_strong_and_localized": 447
+          }
+        },
+        "score": 5.698556732204671,
+        "controls": 449,
+        "at_least_as_high": 2,
+        "tail": 0.006666666666666667
+      },
+      "2018": {
+        "date": "2018-09-17",
+        "branch": 0,
+        "offset_arcsec": [
+          0.0,
+          0.0
+        ],
+        "plants": {
+          "0": {
+            "localized": 508,
+            "as_strong_and_localized": 17
+          },
+          "3": {
+            "localized": 1395,
+            "as_strong_and_localized": 251
+          },
+          "6": {
+            "localized": 1415,
+            "as_strong_and_localized": 1376
+          }
+        },
+        "score": 6.07416940357608,
+        "controls": 1472,
+        "at_least_as_high": 17,
+        "tail": 0.012219959266802444
+      },
+      "2019": {
+        "date": "2019-09-04",
+        "branch": 0,
+        "offset_arcsec": [
+          0.0,
+          0.0
+        ],
+        "plants": {
+          "0": {
+            "localized": 855,
+            "as_strong_and_localized": 0
+          },
+          "3": {
+            "localized": 855,
+            "as_strong_and_localized": 552
+          },
+          "6": {
+            "localized": 855,
+            "as_strong_and_localized": 814
+          }
+        },
+        "score": 1.9377872062702595,
+        "controls": 855,
+        "at_least_as_high": 0,
+        "tail": 0.0011682242990654205
+      }
+    },
+    "omit": {
+      "all": {
+        "worst_tail": 0.7486111111111111,
+        "draws": 10000,
+        "matches": 3109,
+        "exact_resampling_fraction": 0.3120801195834361,
+        "coherent_count": 25,
+        "coherent_matches": 6
+      },
+      "2012": {
+        "worst_tail": 0.012219959266802444,
+        "draws": 10000,
+        "matches": 0,
+        "exact_resampling_fraction": 5.415033662397496e-07,
+        "coherent_count": 32,
+        "coherent_matches": 0
+      },
+      "2017": {
+        "worst_tail": 0.7486111111111111,
+        "draws": 10000,
+        "matches": 4238,
+        "exact_resampling_fraction": 0.4182805184864562,
+        "coherent_count": 582,
+        "coherent_matches": 252
+      },
+      "2018": {
+        "worst_tail": 0.7486111111111111,
+        "draws": 10000,
+        "matches": 4286,
+        "exact_resampling_fraction": 0.41724063217694635,
+        "coherent_count": 25,
+        "coherent_matches": 6
+      },
+      "2019": {
+        "worst_tail": 0.7486111111111111,
+        "draws": 10000,
+        "matches": 4307,
+        "exact_resampling_fraction": 0.41757199099192155,
+        "coherent_count": 162,
+        "coherent_matches": 63
+      }
+    }
+  },
+  "separation_from_primary_arcsec": [
+    0.573542866818755,
+    0.573550804533474,
+    0.5735588967132518,
+    0.5736049275485983,
+    0.025884858406878715,
+    0.145000823257638,
+    0.025884237687541407,
+    0.029628704993002526,
+    0.08159935139721192,
+    0.06076400003259258,
+    0.06076187759188508,
+    0.02962761681622428,
+    0.025885693620946115,
+    0.021791578173866514,
+    0.14499863994018639,
+    0.14499666332188735,
+    0.1260584111239354,
+    0.07359112728602898,
+    1.1076791623150565e-06,
+    7.945934111397714e-07,
+    6.163313855453492e-07,
+    4.178088989644612e-07,
+    8.817841207262803e-07,
+    9.011402530001192e-07
+  ],
+  "anchor_errors_arcsec": [
+    0.18801596989797062,
+    0.09249396627069703,
+    0.18697385946897596,
+    0.17715909574940736,
+    0.11342366027136948,
+    0.19079658840188846,
+    0.14652442582504518,
+    0.21123272047401154,
+    0.16107836207523218,
+    0.09333295197608663,
+    0.03267500783966789,
+    0.06851667476249819,
+    0.0844920284020836,
+    0.07019535924856149,
+    0.13381107582237806,
+    0.08088685115105745,
+    0.22620025939363805,
+    0.10311501455797456
+  ]
+}

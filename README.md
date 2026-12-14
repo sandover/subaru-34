@@ -27,6 +27,16 @@ The [search of 8.8 million isolated measurements](validation/checks/expanded.md)
 
 **Find the point again where the orbit predicts it should move.** Five Rubin exposures from July 2025 could show it crossing 86 arcseconds of sky in five days. The [prediction and test procedure](rubin/README.md) record where to look before examining the pixels. Four November exposures offer a separate check. I have tested the procedure on simulated images only.
 
+Six long [Subaru exposures from September 22, 2014](hsc-2014/README.md) offer another test. The predicted position moves 8.87″ in three hours. The camera index covers the position. We still need to check the individual detectors.
+
+## What did the 2019 photographs add?
+
+![Six positions measured one at a time compared with the predicted motion](blanco-2019/motion.svg)
+
+The [six brightest peaks in a small search window](blanco-2019/README.md) trace the forecast more closely than any of 860 nearby comparison trails. They all sit slightly south of it. Only two pass individual position checks, so I kept one joint position in the orbit and held the 2019 report.
+
+A [test across four years](chain-test/README.md) shows why the search window matters. An earlier orbit based only on Subaru and 2021 points about 0.6″ away from the 2012 signal. Allowing that small shift changes the result substantially. The estimated orbit uncertainty accommodates the shift. These tests reuse the original nights.
+
 ## A possible encounter with Neptune
 
 **If the sightings belong together, Subaru 34 will pass about 279 million km from Neptune in early 2051.** Even across that gap, Neptune’s gravity could shorten the time the object takes to orbit the Sun by about 14 Earth years. The four Subaru nights alone leave too much uncertainty to predict the encounter.

@@ -1,5 +1,7 @@
 # How to test the link
 
+[2019 individual positions](blanco-2019/README.md) · [Multi-year false trail tests](chain-test/README.md) · [2014 camera coverage](hsc-2014/README.md)
+
 ## Start with the public observations
 
 I searched the MPC’s [isolated observations](https://docs.minorplanetcenter.net/mpc-ops-docs/identifications/) for groups with compatible motion. The search tested trial distances of 24–200 astronomical units (au) and gaps of 2–45 days. It yielded a July 2015 link. A longer search added the September 2016 pair. I then used trial orbits to select archive images and search positions. This selection matters for every test below.

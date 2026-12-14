@@ -1,0 +1,283 @@
+[
+  {
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=350.48458%2C-1.415318&extres=no&xyres=no&format=tsv",
+    "targets": {
+      "HSCA00642600": "SSP-Deep-DEEP2-3",
+      "HSCA00642800": "SSP-Deep-DEEP2-3",
+      "HSCA00643600": "SSP-Deep-DEEP2-3",
+      "HSCA00644400": "SSP-Deep-DEEP2-3",
+      "HSCA00718400": "SSP-Deep-DEEP2-3",
+      "HSCA00718600": "SSP-Deep-DEEP2-3",
+      "HSCA00719400": "SSP-Deep-DEEP2-3",
+      "HSCA00720200": "SSP-Deep-DEEP2-3",
+      "HSCA00725200": "SSP-Deep-DEEP2-3",
+      "HSCA00725400": "SSP-Deep-DEEP2-3",
+      "HSCA00726200": "SSP-Deep-DEEP2-3",
+      "HSCA00727000": "SSP-Deep-DEEP2-3",
+      "HSCA00980800": "SSP-Deep-DEEP2-3",
+      "HSCA00981000": "SSP-Deep-DEEP2-3",
+      "HSCA00981800": "SSP-Deep-DEEP2-3",
+      "HSCA00982600": "SSP-Deep-DEEP2-3",
+      "HSCA00964400": "SSP-Deep-DEEP2-3",
+      "HSCA00964600": "SSP-Deep-DEEP2-3",
+      "HSCA00965400": "SSP-Deep-DEEP2-3",
+      "HSCA00966200": "SSP-Deep-DEEP2-3",
+      "HSCA00967000": "SSP-Deep-DEEP2-3",
+      "HSCA00967800": "SSP-Deep-DEEP2-3"
+    }
+  },
+  {
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=350.3305533%2C-1.4855861&extres=no&xyres=no&format=tsv",
+    "targets": {
+      "HSCA00642600": "SSP-Deep-DEEP2-3",
+      "HSCA00642800": "SSP-Deep-DEEP2-3",
+      "HSCA00643600": "SSP-Deep-DEEP2-3",
+      "HSCA00718400": "SSP-Deep-DEEP2-3",
+      "HSCA00718600": "SSP-Deep-DEEP2-3",
+      "HSCA00719400": "SSP-Deep-DEEP2-3",
+      "HSCA00725200": "SSP-Deep-DEEP2-3",
+      "HSCA00725400": "SSP-Deep-DEEP2-3",
+      "HSCA00726200": "SSP-Deep-DEEP2-3",
+      "HSCA00980800": "SSP-Deep-DEEP2-3",
+      "HSCA00981000": "SSP-Deep-DEEP2-3",
+      "HSCA00981800": "SSP-Deep-DEEP2-3",
+      "HSCA00964400": "SSP-Deep-DEEP2-3",
+      "HSCA00964600": "SSP-Deep-DEEP2-3",
+      "HSCA00965400": "SSP-Deep-DEEP2-3",
+      "HSCA00967000": "SSP-Deep-DEEP2-3",
+      "HSCA00967800": "SSP-Deep-DEEP2-3"
+    }
+  },
+  {
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=350.3277755%2C-1.4855861&extres=no&xyres=no&format=tsv",
+    "targets": {
+      "HSCA00642600": "SSP-Deep-DEEP2-3",
+      "HSCA00642800": "SSP-Deep-DEEP2-3",
+      "HSCA00643600": "SSP-Deep-DEEP2-3",
+      "HSCA00718400": "SSP-Deep-DEEP2-3",
+      "HSCA00718600": "SSP-Deep-DEEP2-3",
+      "HSCA00719400": "SSP-Deep-DEEP2-3",
+      "HSCA00725200": "SSP-Deep-DEEP2-3",
+      "HSCA00725400": "SSP-Deep-DEEP2-3",
+      "HSCA00726200": "SSP-Deep-DEEP2-3",
+      "HSCA00980800": "SSP-Deep-DEEP2-3",
+      "HSCA00981000": "SSP-Deep-DEEP2-3",
+      "HSCA00981800": "SSP-Deep-DEEP2-3",
+      "HSCA00964400": "SSP-Deep-DEEP2-3",
+      "HSCA00964600": "SSP-Deep-DEEP2-3",
+      "HSCA00965400": "SSP-Deep-DEEP2-3",
+      "HSCA00967000": "SSP-Deep-DEEP2-3",
+      "HSCA00967800": "SSP-Deep-DEEP2-3"
+    }
+  },
+  {
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=350.3333311%2C-1.4855861&extres=no&xyres=no&format=tsv",
+    "targets": {
+      "HSCA00642600": "SSP-Deep-DEEP2-3",
+      "HSCA00642800": "SSP-Deep-DEEP2-3",
+      "HSCA00643600": "SSP-Deep-DEEP2-3",
+      "HSCA00718400": "SSP-Deep-DEEP2-3",
+      "HSCA00718600": "SSP-Deep-DEEP2-3",
+      "HSCA00719400": "SSP-Deep-DEEP2-3",
+      "HSCA00725200": "SSP-Deep-DEEP2-3",
+      "HSCA00725400": "SSP-Deep-DEEP2-3",
+      "HSCA00726200": "SSP-Deep-DEEP2-3",
+      "HSCA00980800": "SSP-Deep-DEEP2-3",
+      "HSCA00981000": "SSP-Deep-DEEP2-3",
+      "HSCA00981800": "SSP-Deep-DEEP2-3",
+      "HSCA00964400": "SSP-Deep-DEEP2-3",
+      "HSCA00964600": "SSP-Deep-DEEP2-3",
+      "HSCA00965400": "SSP-Deep-DEEP2-3",
+      "HSCA00967000": "SSP-Deep-DEEP2-3",
+      "HSCA00967800": "SSP-Deep-DEEP2-3"
+    }
+  },
+  {
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=350.3305533%2C-1.4883639&extres=no&xyres=no&format=tsv",
+    "targets": {
+      "HSCA00642600": "SSP-Deep-DEEP2-3",
+      "HSCA00642800": "SSP-Deep-DEEP2-3",
+      "HSCA00643600": "SSP-Deep-DEEP2-3",
+      "HSCA00718400": "SSP-Deep-DEEP2-3",
+      "HSCA00718600": "SSP-Deep-DEEP2-3",
+      "HSCA00719400": "SSP-Deep-DEEP2-3",
+      "HSCA00725200": "SSP-Deep-DEEP2-3",
+      "HSCA00725400": "SSP-Deep-DEEP2-3",
+      "HSCA00726200": "SSP-Deep-DEEP2-3",
+      "HSCA00980800": "SSP-Deep-DEEP2-3",
+      "HSCA00981000": "SSP-Deep-DEEP2-3",
+      "HSCA00981800": "SSP-Deep-DEEP2-3",
+      "HSCA00964400": "SSP-Deep-DEEP2-3",
+      "HSCA00964600": "SSP-Deep-DEEP2-3",
+      "HSCA00965400": "SSP-Deep-DEEP2-3",
+      "HSCA00967000": "SSP-Deep-DEEP2-3",
+      "HSCA00967800": "SSP-Deep-DEEP2-3"
+    }
+  },
+  {
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=350.3305533%2C-1.4828083&extres=no&xyres=no&format=tsv",
+    "targets": {
+      "HSCA00642600": "SSP-Deep-DEEP2-3",
+      "HSCA00642800": "SSP-Deep-DEEP2-3",
+      "HSCA00643600": "SSP-Deep-DEEP2-3",
+      "HSCA00718400": "SSP-Deep-DEEP2-3",
+      "HSCA00718600": "SSP-Deep-DEEP2-3",
+      "HSCA00719400": "SSP-Deep-DEEP2-3",
+      "HSCA00725200": "SSP-Deep-DEEP2-3",
+      "HSCA00725400": "SSP-Deep-DEEP2-3",
+      "HSCA00726200": "SSP-Deep-DEEP2-3",
+      "HSCA00980800": "SSP-Deep-DEEP2-3",
+      "HSCA00981000": "SSP-Deep-DEEP2-3",
+      "HSCA00981800": "SSP-Deep-DEEP2-3",
+      "HSCA00964400": "SSP-Deep-DEEP2-3",
+      "HSCA00964600": "SSP-Deep-DEEP2-3",
+      "HSCA00965400": "SSP-Deep-DEEP2-3",
+      "HSCA00967000": "SSP-Deep-DEEP2-3",
+      "HSCA00967800": "SSP-Deep-DEEP2-3"
+    }
+  },
+  {
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=350.3805533%2C-1.4355861&extres=no&xyres=no&format=tsv",
+    "targets": {
+      "HSCA00642600": "SSP-Deep-DEEP2-3",
+      "HSCA00642800": "SSP-Deep-DEEP2-3",
+      "HSCA00643600": "SSP-Deep-DEEP2-3",
+      "HSCA00644400": "SSP-Deep-DEEP2-3",
+      "HSCA00718400": "SSP-Deep-DEEP2-3",
+      "HSCA00718600": "SSP-Deep-DEEP2-3",
+      "HSCA00719400": "SSP-Deep-DEEP2-3",
+      "HSCA00720200": "SSP-Deep-DEEP2-3",
+      "HSCA00725200": "SSP-Deep-DEEP2-3",
+      "HSCA00725400": "SSP-Deep-DEEP2-3",
+      "HSCA00726200": "SSP-Deep-DEEP2-3",
+      "HSCA00727000": "SSP-Deep-DEEP2-3",
+      "HSCA00980800": "SSP-Deep-DEEP2-3",
+      "HSCA00981000": "SSP-Deep-DEEP2-3",
+      "HSCA00981800": "SSP-Deep-DEEP2-3",
+      "HSCA00982600": "SSP-Deep-DEEP2-3",
+      "HSCA00964400": "SSP-Deep-DEEP2-3",
+      "HSCA00964600": "SSP-Deep-DEEP2-3",
+      "HSCA00965400": "SSP-Deep-DEEP2-3",
+      "HSCA00966200": "SSP-Deep-DEEP2-3",
+      "HSCA00967000": "SSP-Deep-DEEP2-3",
+      "HSCA00967800": "SSP-Deep-DEEP2-3"
+    }
+  },
+  {
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=350.3268622%2C-1.4872602&extres=no&xyres=no&format=tsv",
+    "targets": {
+      "HSCA00642600": "SSP-Deep-DEEP2-3",
+      "HSCA00642800": "SSP-Deep-DEEP2-3",
+      "HSCA00718400": "SSP-Deep-DEEP2-3",
+      "HSCA00718600": "SSP-Deep-DEEP2-3",
+      "HSCA00725200": "SSP-Deep-DEEP2-3",
+      "HSCA00725400": "SSP-Deep-DEEP2-3",
+      "HSCA00980800": "SSP-Deep-DEEP2-3",
+      "HSCA00981000": "SSP-Deep-DEEP2-3",
+      "HSCA00964400": "SSP-Deep-DEEP2-3",
+      "HSCA00964600": "SSP-Deep-DEEP2-3",
+      "HSCA00967000": "SSP-Deep-DEEP2-3",
+      "HSCA00967800": "SSP-Deep-DEEP2-3"
+    }
+  },
+  {
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=350.3240844%2C-1.4872602&extres=no&xyres=no&format=tsv",
+    "targets": {
+      "HSCA00642600": "SSP-Deep-DEEP2-3",
+      "HSCA00642800": "SSP-Deep-DEEP2-3",
+      "HSCA00718400": "SSP-Deep-DEEP2-3",
+      "HSCA00718600": "SSP-Deep-DEEP2-3",
+      "HSCA00725200": "SSP-Deep-DEEP2-3",
+      "HSCA00725400": "SSP-Deep-DEEP2-3",
+      "HSCA00980800": "SSP-Deep-DEEP2-3",
+      "HSCA00981000": "SSP-Deep-DEEP2-3",
+      "HSCA00964400": "SSP-Deep-DEEP2-3",
+      "HSCA00964600": "SSP-Deep-DEEP2-3",
+      "HSCA00967000": "SSP-Deep-DEEP2-3",
+      "HSCA00967800": "SSP-Deep-DEEP2-3"
+    }
+  },
+  {
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=350.3296400%2C-1.4872602&extres=no&xyres=no&format=tsv",
+    "targets": {
+      "HSCA00642600": "SSP-Deep-DEEP2-3",
+      "HSCA00642800": "SSP-Deep-DEEP2-3",
+      "HSCA00643600": "SSP-Deep-DEEP2-3",
+      "HSCA00718400": "SSP-Deep-DEEP2-3",
+      "HSCA00718600": "SSP-Deep-DEEP2-3",
+      "HSCA00719400": "SSP-Deep-DEEP2-3",
+      "HSCA00725200": "SSP-Deep-DEEP2-3",
+      "HSCA00725400": "SSP-Deep-DEEP2-3",
+      "HSCA00726200": "SSP-Deep-DEEP2-3",
+      "HSCA00980800": "SSP-Deep-DEEP2-3",
+      "HSCA00981000": "SSP-Deep-DEEP2-3",
+      "HSCA00981800": "SSP-Deep-DEEP2-3",
+      "HSCA00964400": "SSP-Deep-DEEP2-3",
+      "HSCA00964600": "SSP-Deep-DEEP2-3",
+      "HSCA00965400": "SSP-Deep-DEEP2-3",
+      "HSCA00967000": "SSP-Deep-DEEP2-3",
+      "HSCA00967800": "SSP-Deep-DEEP2-3"
+    }
+  },
+  {
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=350.3268622%2C-1.4900380&extres=no&xyres=no&format=tsv",
+    "targets": {
+      "HSCA00642600": "SSP-Deep-DEEP2-3",
+      "HSCA00642800": "SSP-Deep-DEEP2-3",
+      "HSCA00718400": "SSP-Deep-DEEP2-3",
+      "HSCA00718600": "SSP-Deep-DEEP2-3",
+      "HSCA00725200": "SSP-Deep-DEEP2-3",
+      "HSCA00725400": "SSP-Deep-DEEP2-3",
+      "HSCA00980800": "SSP-Deep-DEEP2-3",
+      "HSCA00981000": "SSP-Deep-DEEP2-3",
+      "HSCA00964400": "SSP-Deep-DEEP2-3",
+      "HSCA00964600": "SSP-Deep-DEEP2-3",
+      "HSCA00967000": "SSP-Deep-DEEP2-3",
+      "HSCA00967800": "SSP-Deep-DEEP2-3"
+    }
+  },
+  {
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=350.3268622%2C-1.4844824&extres=no&xyres=no&format=tsv",
+    "targets": {
+      "HSCA00642600": "SSP-Deep-DEEP2-3",
+      "HSCA00642800": "SSP-Deep-DEEP2-3",
+      "HSCA00718400": "SSP-Deep-DEEP2-3",
+      "HSCA00718600": "SSP-Deep-DEEP2-3",
+      "HSCA00725200": "SSP-Deep-DEEP2-3",
+      "HSCA00725400": "SSP-Deep-DEEP2-3",
+      "HSCA00980800": "SSP-Deep-DEEP2-3",
+      "HSCA00981000": "SSP-Deep-DEEP2-3",
+      "HSCA00964400": "SSP-Deep-DEEP2-3",
+      "HSCA00964600": "SSP-Deep-DEEP2-3",
+      "HSCA00967000": "SSP-Deep-DEEP2-3",
+      "HSCA00967800": "SSP-Deep-DEEP2-3"
+    }
+  },
+  {
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=350.3768622%2C-1.4372602&extres=no&xyres=no&format=tsv",
+    "targets": {
+      "HSCA00642600": "SSP-Deep-DEEP2-3",
+      "HSCA00642800": "SSP-Deep-DEEP2-3",
+      "HSCA00643600": "SSP-Deep-DEEP2-3",
+      "HSCA00644400": "SSP-Deep-DEEP2-3",
+      "HSCA00718400": "SSP-Deep-DEEP2-3",
+      "HSCA00718600": "SSP-Deep-DEEP2-3",
+      "HSCA00719400": "SSP-Deep-DEEP2-3",
+      "HSCA00720200": "SSP-Deep-DEEP2-3",
+      "HSCA00725200": "SSP-Deep-DEEP2-3",
+      "HSCA00725400": "SSP-Deep-DEEP2-3",
+      "HSCA00726200": "SSP-Deep-DEEP2-3",
+      "HSCA00727000": "SSP-Deep-DEEP2-3",
+      "HSCA00980800": "SSP-Deep-DEEP2-3",
+      "HSCA00981000": "SSP-Deep-DEEP2-3",
+      "HSCA00981800": "SSP-Deep-DEEP2-3",
+      "HSCA00982600": "SSP-Deep-DEEP2-3",
+      "HSCA00964400": "SSP-Deep-DEEP2-3",
+      "HSCA00964600": "SSP-Deep-DEEP2-3",
+      "HSCA00965400": "SSP-Deep-DEEP2-3",
+      "HSCA00966200": "SSP-Deep-DEEP2-3",
+      "HSCA00967000": "SSP-Deep-DEEP2-3",
+      "HSCA00967800": "SSP-Deep-DEEP2-3"
+    }
+  }
+]

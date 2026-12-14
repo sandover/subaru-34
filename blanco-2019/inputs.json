@@ -1,0 +1,200 @@
+{
+  "RG158": {
+    "frames": [
+      {
+        "md5": "31e611d229e82947c7bb00a2cfd2393d",
+        "exp": 893585,
+        "hdu": 22,
+        "x": 0.07844364863268538,
+        "y": -0.08418961789628931,
+        "url": "https://astroarchive.noirlab.edu/api/retrieve/31e611d229e82947c7bb00a2cfd2393d/?hdus=22",
+        "file": "31e611d229e82947c7bb00a2cfd2393d-22.fits.fz",
+        "sha256": "76cb290e03435f6a4e6dc5b62febc5ad41d331cab0f940bdbfabb251b6d50cf4"
+      },
+      {
+        "md5": "583e4ffedd9c8ce87814b7beaabcd654",
+        "exp": 893586,
+        "hdu": 20,
+        "x": 0.14161314999773822,
+        "y": -0.08468662068591448,
+        "url": "https://astroarchive.noirlab.edu/api/retrieve/583e4ffedd9c8ce87814b7beaabcd654/?hdus=20",
+        "file": "583e4ffedd9c8ce87814b7beaabcd654-20.fits.fz",
+        "sha256": "81493159e1478bf63603c3ac4fb9bc5f88a276e538d675d6785ef96bdb477753"
+      },
+      {
+        "md5": "72c852f469426b417597900925fd44a0",
+        "exp": 893590,
+        "hdu": 22,
+        "x": 0.07823954424111434,
+        "y": -0.08433090232623797,
+        "url": "https://astroarchive.noirlab.edu/api/retrieve/72c852f469426b417597900925fd44a0/?hdus=22",
+        "file": "72c852f469426b417597900925fd44a0-22.fits.fz",
+        "sha256": "009b8d6c86f2153b0e8262360c467c0f569b59ed06e8185bd63eea2460e12cb2"
+      },
+      {
+        "md5": "90b6303d4a99ffc88893b8c9388ebade",
+        "exp": 893591,
+        "hdu": 20,
+        "x": 0.14135901596660005,
+        "y": -0.08503545988953398,
+        "url": "https://astroarchive.noirlab.edu/api/retrieve/90b6303d4a99ffc88893b8c9388ebade/?hdus=20",
+        "file": "90b6303d4a99ffc88893b8c9388ebade-20.fits.fz",
+        "sha256": "773368ff97a29bf8405aaf5f9f0b31bb679b2410ef9f6b75259f87d58f48748d"
+      }
+    ],
+    "prior_flux_zp25": 5.132913158628543,
+    "directions": [
+      {
+        "utc": "2019-09-04T06:51:24.506",
+        "radec": [
+          357.22236,
+          1.0517
+        ]
+      },
+      {
+        "utc": "2019-09-04T07:10:49.489",
+        "radec": [
+          357.22211,
+          1.05156
+        ]
+      },
+      {
+        "utc": "2019-09-04T07:17:23.775",
+        "radec": [
+          357.22202,
+          1.05151
+        ]
+      },
+      {
+        "utc": "2019-09-04T07:23:53.040",
+        "radec": [
+          357.22194,
+          1.05147
+        ]
+      },
+      {
+        "utc": "2019-09-04T07:43:17.845",
+        "radec": [
+          357.22169,
+          1.05133
+        ]
+      },
+      {
+        "utc": "2019-09-04T07:49:47.074",
+        "radec": [
+          357.2216,
+          1.05128
+        ]
+      }
+    ]
+  },
+  "candidate": {
+    "frames": [
+      {
+        "md5": "4cd5770179db068de5bc9a5283adce88",
+        "exp": 893584,
+        "hdu": 28,
+        "x": -0.04562593637393775,
+        "y": 0.07257034207312729,
+        "url": "https://astroarchive.noirlab.edu/api/retrieve/4cd5770179db068de5bc9a5283adce88/?hdus=28",
+        "file": "4cd5770179db068de5bc9a5283adce88-28.fits.fz",
+        "sha256": "a81ac0a56257a51df67c6a1c93deae6b4e3100f43bebfb33dd27dda060f2100d"
+      },
+      {
+        "md5": "f1f9a0f6bda013f0651919710de7975c",
+        "exp": 893587,
+        "hdu": 27,
+        "x": -0.013767597144578758,
+        "y": 0.06383511252424556,
+        "url": "https://astroarchive.noirlab.edu/api/retrieve/f1f9a0f6bda013f0651919710de7975c/?hdus=27",
+        "file": "f1f9a0f6bda013f0651919710de7975c-27.fits.fz",
+        "sha256": "cfc83392681ba8569b27a117980244650d7517f701771e03869f2c914d200a3e"
+      },
+      {
+        "md5": "230d49f2227001c5e99c16b1ec4c8f83",
+        "exp": 893588,
+        "hdu": 29,
+        "x": -0.07709935997445427,
+        "y": 0.06451330218229523,
+        "url": "https://astroarchive.noirlab.edu/api/retrieve/230d49f2227001c5e99c16b1ec4c8f83/?hdus=29",
+        "file": "230d49f2227001c5e99c16b1ec4c8f83-29.fits.fz",
+        "sha256": "ddc4a86e708ae4d0860ad9bea5daee1b8b9d7e2197c8a87bb7fbf5c7231aa9ed"
+      },
+      {
+        "md5": "0a7c6e4ed993f09b39128eb9615ef8b5",
+        "exp": 893589,
+        "hdu": 28,
+        "x": -0.046030066484775034,
+        "y": 0.07230648631279135,
+        "url": "https://astroarchive.noirlab.edu/api/retrieve/0a7c6e4ed993f09b39128eb9615ef8b5/?hdus=28",
+        "file": "0a7c6e4ed993f09b39128eb9615ef8b5-28.fits.fz",
+        "sha256": "e4e093756eba2053b9b6ea50bdb2e74db5022d199fbbe51f3d160fa9de174449"
+      },
+      {
+        "md5": "2eabebaf012c4767c4435bad14817af5",
+        "exp": 893592,
+        "hdu": 27,
+        "x": -0.013971465371639624,
+        "y": 0.06336019295624618,
+        "url": "https://astroarchive.noirlab.edu/api/retrieve/2eabebaf012c4767c4435bad14817af5/?hdus=27",
+        "file": "2eabebaf012c4767c4435bad14817af5-27.fits.fz",
+        "sha256": "3b45455be66f0c449abb5a8c62c755d1ae203845656454ff71283c3b2f9c0204"
+      },
+      {
+        "md5": "ddd6e25c62cc3a24c14d42d637015ecf",
+        "exp": 893593,
+        "hdu": 29,
+        "x": -0.07710209374005217,
+        "y": 0.0644918724938166,
+        "url": "https://astroarchive.noirlab.edu/api/retrieve/ddd6e25c62cc3a24c14d42d637015ecf/?hdus=29",
+        "file": "ddd6e25c62cc3a24c14d42d637015ecf-29.fits.fz",
+        "sha256": "d14c2d4904cbbb0a7c045e7864e7858c9a98a23acc6b2c263432f031781a2796"
+      }
+    ],
+    "prior_flux_zp25": 2.3813227292127572,
+    "directions": [
+      {
+        "utc": "2019-09-04T06:51:24.506",
+        "radec": [
+          357.25827406362606,
+          1.0030073420731274
+        ]
+      },
+      {
+        "utc": "2019-09-04T07:10:49.489",
+        "radec": [
+          357.2580324028554,
+          1.0029037625242456
+        ]
+      },
+      {
+        "utc": "2019-09-04T07:17:23.775",
+        "radec": [
+          357.25795064002557,
+          1.0028687021822953
+        ]
+      },
+      {
+        "utc": "2019-09-04T07:23:53.040",
+        "radec": [
+          357.2578699335152,
+          1.0028340863127914
+        ]
+      },
+      {
+        "utc": "2019-09-04T07:43:17.845",
+        "radec": [
+          357.25762853462834,
+          1.0027304929562462
+        ]
+      },
+      {
+        "utc": "2019-09-04T07:49:47.074",
+        "radec": [
+          357.25754790625996,
+          1.0026958724938166
+        ]
+      }
+    ]
+  }
+}

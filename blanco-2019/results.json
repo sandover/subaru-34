@@ -1,0 +1,330 @@
+{
+  "RG158": {
+    "box_center_deg": [
+      357.2219533333334,
+      1.0514750000000002
+    ],
+    "results": [
+      {
+        "exp": 893585,
+        "utc": "2019-09-04T06:57:52.108",
+        "stars": 59,
+        "withheld": 21,
+        "median_held_arcsec": 0.007409082866441453,
+        "max_abs_pixel_sigma": 3.7522611825391685,
+        "fixed_window_offset_en_arcsec": [
+          1.1568618946507443,
+          0.5246344545798026
+        ],
+        "peak_radec_deg": [
+          357.2222747379803,
+          1.051620731792939
+        ],
+        "snr": 7.206932586434844,
+        "peak_flux_zp25": 6.190237718539191,
+        "controls": 767,
+        "stronger": 33,
+        "recovered": 703,
+        "conditional_sigma_en_arcsec": [
+          0.12549316424082674,
+          0.11420575288878035
+        ],
+        "reject": [],
+        "offset_from_prediction_en_arcsec": [
+          -0.007502616221828767,
+          -0.11767948637073644
+        ]
+      },
+      {
+        "exp": 893586,
+        "utc": "2019-09-04T07:04:20.168",
+        "stars": 60,
+        "withheld": 22,
+        "median_held_arcsec": 0.013140732009289958,
+        "max_abs_pixel_sigma": 4.3747792322257375,
+        "fixed_window_offset_en_arcsec": [
+          1.0130806977595124,
+          0.4481850853013753
+        ],
+        "peak_radec_deg": [
+          357.2222347920325,
+          1.0515994958570283
+        ],
+        "snr": 10.360396910331184,
+        "peak_flux_zp25": 7.031919919592163,
+        "controls": 776,
+        "stronger": 20,
+        "recovered": 738,
+        "conditional_sigma_en_arcsec": [
+          0.08456806251556734,
+          0.08737242988222532
+        ],
+        "reject": [],
+        "offset_from_prediction_en_arcsec": [
+          0.14845892103678848,
+          -0.02624465484695193
+        ]
+      },
+      {
+        "exp": 893590,
+        "utc": "2019-09-04T07:30:20.853",
+        "stars": 63,
+        "withheld": 23,
+        "median_held_arcsec": 0.008866005369702295,
+        "max_abs_pixel_sigma": 252.73267185455774,
+        "fixed_window_offset_en_arcsec": [
+          2.2,
+          2.2
+        ],
+        "peak_radec_deg": [
+          357.22256454736544,
+          1.0520861111111113
+        ],
+        "snr": 6.16300603101674,
+        "peak_flux_zp25": 3.8160209831082224,
+        "controls": 741,
+        "stronger": 42,
+        "recovered": 715,
+        "conditional_sigma_en_arcsec": [
+          0.0675473716056179,
+          0.07273108590716972
+        ],
+        "reject": [
+          "boundary"
+        ],
+        "offset_from_prediction_en_arcsec": [
+          2.5475896417526527,
+          2.3858029815524873
+        ]
+      },
+      {
+        "exp": 893591,
+        "utc": "2019-09-04T07:36:49.418",
+        "stars": 61,
+        "withheld": 22,
+        "median_held_arcsec": 0.011881551968120609,
+        "max_abs_pixel_sigma": 4.193809984466683,
+        "fixed_window_offset_en_arcsec": [
+          -0.5081791891704927,
+          -0.22900994862105584
+        ],
+        "peak_radec_deg": [
+          357.22181214867373,
+          1.051411386125383
+        ],
+        "snr": 8.559834076145414,
+        "peak_flux_zp25": 5.613265067607591,
+        "controls": 748,
+        "stronger": 23,
+        "recovered": 717,
+        "conditional_sigma_en_arcsec": [
+          0.07593916248232457,
+          0.07834207232266159
+        ],
+        "reject": [],
+        "offset_from_prediction_en_arcsec": [
+          0.1395891204732528,
+          0.1249213977213337
+        ]
+      }
+    ]
+  },
+  "candidate": {
+    "box_center_deg": [
+      357.25788391348505,
+      1.0028400430904203
+    ],
+    "results": [
+      {
+        "exp": 893584,
+        "utc": "2019-09-04T06:51:24.505",
+        "stars": 56,
+        "withheld": 21,
+        "median_held_arcsec": 0.015575268480825697,
+        "max_abs_pixel_sigma": 3.5461152358904062,
+        "fixed_window_offset_en_arcsec": [
+          1.4062278729325686,
+          -0.015488673152431052
+        ],
+        "peak_radec_deg": [
+          357.25827459217936,
+          1.0028357406812114
+        ],
+        "snr": 2.939423827781495,
+        "peak_flux_zp25": 2.7724440939325867,
+        "controls": 400,
+        "stronger": 54,
+        "recovered": 165,
+        "conditional_sigma_en_arcsec": [
+          0.19334793257238136,
+          0.20810863786907105
+        ],
+        "reject": [
+          "weak peak",
+          "low recovery"
+        ],
+        "offset_from_prediction_en_arcsec": [
+          0.0019025004296280843,
+          -0.6177650108974753
+        ]
+      },
+      {
+        "exp": 893587,
+        "utc": "2019-09-04T07:10:49.489",
+        "stars": 52,
+        "withheld": 17,
+        "median_held_arcsec": 0.010680965023899,
+        "max_abs_pixel_sigma": 3.2470971945186875,
+        "fixed_window_offset_en_arcsec": [
+          0.31784575000024395,
+          -0.19971048580814274
+        ],
+        "peak_radec_deg": [
+          357.2579722174968,
+          1.0027845679554737
+        ],
+        "snr": 5.6180133476831795,
+        "peak_flux_zp25": 3.4981363099891882,
+        "controls": 487,
+        "stronger": 26,
+        "recovered": 344,
+        "conditional_sigma_en_arcsec": [
+          0.1649052495885482,
+          0.15084892828248872
+        ],
+        "reject": [],
+        "offset_from_prediction_en_arcsec": [
+          -0.2166341038543146,
+          -0.4291004475790672
+        ]
+      },
+      {
+        "exp": 893588,
+        "utc": "2019-09-04T07:17:23.776",
+        "stars": 62,
+        "withheld": 23,
+        "median_held_arcsec": 0.013271365550863357,
+        "max_abs_pixel_sigma": 3.4916347110654247,
+        "fixed_window_offset_en_arcsec": [
+          0.16890108699242265,
+          -0.2230443524695264
+        ],
+        "peak_radec_deg": [
+          357.2579308376411,
+          1.0027780863258455
+        ],
+        "snr": 2.842627067711643,
+        "peak_flux_zp25": 1.6716525586089102,
+        "controls": 466,
+        "stronger": 98,
+        "recovered": 414,
+        "conditional_sigma_en_arcsec": [
+          0.12298456335604277,
+          0.1332466649153133
+        ],
+        "reject": [
+          "weak peak"
+        ],
+        "offset_from_prediction_en_arcsec": [
+          -0.07127691839579196,
+          -0.32621676303046243
+        ]
+      },
+      {
+        "exp": 893589,
+        "utc": "2019-09-04T07:23:53.040",
+        "stars": 67,
+        "withheld": 24,
+        "median_held_arcsec": 0.009770473462589982,
+        "max_abs_pixel_sigma": 3.508541508296194,
+        "fixed_window_offset_en_arcsec": [
+          -0.25562836685311147,
+          -0.1103623297498372
+        ],
+        "peak_radec_deg": [
+          357.25781289472735,
+          1.002809386887712
+        ],
+        "snr": 4.9347372022203775,
+        "peak_flux_zp25": 2.691804446883264,
+        "controls": 383,
+        "stronger": 23,
+        "recovered": 343,
+        "conditional_sigma_en_arcsec": [
+          0.12033749266400179,
+          0.13607034221636433
+        ],
+        "reject": [],
+        "offset_from_prediction_en_arcsec": [
+          -0.2053081842316128,
+          -0.08891793028595885
+        ]
+      },
+      {
+        "exp": 893592,
+        "utc": "2019-09-04T07:43:17.845",
+        "stars": 52,
+        "withheld": 16,
+        "median_held_arcsec": 0.01069190593881725,
+        "max_abs_pixel_sigma": 3.2196597997610548,
+        "fixed_window_offset_en_arcsec": [
+          -0.9971947328001256,
+          -0.6891908210810584
+        ],
+        "peak_radec_deg": [
+          357.25760687251346,
+          1.0026486011956754
+        ],
+        "snr": 3.255171036410249,
+        "peak_flux_zp25": 2.162493502810417,
+        "controls": 470,
+        "stronger": 50,
+        "recovered": 369,
+        "conditional_sigma_en_arcsec": [
+          0.15734541396827242,
+          0.15269070158251247
+        ],
+        "reject": [
+          "weak peak"
+        ],
+        "offset_from_prediction_en_arcsec": [
+          -0.07797166871058675,
+          -0.29481033805458523
+        ]
+      },
+      {
+        "exp": 893593,
+        "utc": "2019-09-04T07:49:47.074",
+        "stars": 60,
+        "withheld": 18,
+        "median_held_arcsec": 0.011691932055274924,
+        "max_abs_pixel_sigma": 3.0428553623931074,
+        "fixed_window_offset_en_arcsec": [
+          -1.5206050176283148,
+          -0.804764066319002
+        ],
+        "peak_radec_deg": [
+          357.25746145849445,
+          1.0026164975164429
+        ],
+        "snr": 3.9421075186986805,
+        "peak_flux_zp25": 2.9413909934251214,
+        "controls": 465,
+        "stronger": 43,
+        "recovered": 243,
+        "conditional_sigma_en_arcsec": [
+          0.17767000383534892,
+          0.19155746662612408
+        ],
+        "reject": [
+          "weak peak",
+          "low recovery"
+        ],
+        "offset_from_prediction_en_arcsec": [
+          -0.3111642871463172,
+          -0.28574991854553033
+        ]
+      }
+    ]
+  }
+}

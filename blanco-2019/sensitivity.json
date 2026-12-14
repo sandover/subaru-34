@@ -1,0 +1,80 @@
+{
+  "observed_forecast_rms_arcsec": 0.4174764750017221,
+  "orders": 720,
+  "as_close_including_original": 1,
+  "next_order_rms_arcsec": 0.4357520457204274,
+  "pointing_preserving_orders": 8,
+  "as_close_within_pointings_including_original": 1,
+  "fits": [
+    {
+      "omit": null,
+      "east_north_arcsec_hour": [
+        -2.876927399832714,
+        -0.8307388010884097
+      ],
+      "retained_fit_rms_arcsec": 0.14811114466357403,
+      "retained_forecast_rms_arcsec": 0.4174764750017221,
+      "omitted_prediction_miss_arcsec": null
+    },
+    {
+      "omit": 893584,
+      "east_north_arcsec_hour": [
+        -2.777979368314925,
+        -1.0494444391604096
+      ],
+      "retained_fit_rms_arcsec": 0.13879936777091528,
+      "retained_forecast_rms_arcsec": 0.36443995798537027,
+      "omitted_prediction_miss_arcsec": 0.2944079682049284
+    },
+    {
+      "omit": 893587,
+      "east_north_arcsec_hour": [
+        -2.920379280403855,
+        -0.8406450355358748
+      ],
+      "retained_fit_rms_arcsec": 0.15213532370307933,
+      "retained_forecast_rms_arcsec": 0.40364888554567796,
+      "omitted_prediction_miss_arcsec": 0.14353587860969927
+    },
+    {
+      "omit": 893588,
+      "east_north_arcsec_hour": [
+        -2.867032108840117,
+        -0.8234185166657444
+      ],
+      "retained_fit_rms_arcsec": 0.1582669781590596,
+      "retained_forecast_rms_arcsec": 0.4322549137246089,
+      "omitted_prediction_miss_arcsec": 0.08815709998979272
+    },
+    {
+      "omit": 893589,
+      "east_north_arcsec_hour": [
+        -2.87499775930803,
+        -0.8393106970610624
+      ],
+      "retained_fit_rms_arcsec": 0.10540846722338275,
+      "retained_forecast_rms_arcsec": 0.446242488838122,
+      "omitted_prediction_miss_arcsec": 0.30222420722094423
+    },
+    {
+      "omit": 893592,
+      "east_north_arcsec_hour": [
+        -2.986881364065178,
+        -0.7778229262280895
+      ],
+      "retained_fit_rms_arcsec": 0.1397345221608193,
+      "retained_forecast_rms_arcsec": 0.43651504591214707,
+      "omitted_prediction_miss_arcsec": 0.2285700742171815
+    },
+    {
+      "omit": 893593,
+      "east_north_arcsec_hour": [
+        -2.770452311797163,
+        -0.7080983622437403
+      ],
+      "retained_fit_rms_arcsec": 0.14421695963021772,
+      "retained_forecast_rms_arcsec": 0.41647170697340313,
+      "omitted_prediction_miss_arcsec": 0.23117848292112278
+    }
+  ]
+}
