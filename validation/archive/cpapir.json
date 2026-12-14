@@ -1,0 +1,10 @@
+{
+  "source": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/OMM/C060913_MBDS2_366scan28_J_SCIRED.fits",
+  "sha256": "f67cfd1b04f1903e909e1740f1ef5a41be65fbdbf570bb657a73eb1aaacb75f0",
+  "x": 1855.916315098386,
+  "y": 251.6809997092878,
+  "header_limit": 17.3142,
+  "local_limit": 16.9174877857125,
+  "control_count": 163,
+  "target_score": 1.1614861920269777
+}

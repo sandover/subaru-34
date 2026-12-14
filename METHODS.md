@@ -41,3 +41,11 @@ In a separate test with a deeper background image, six of 48 artificial stationa
 - Astropy supplies Earth and planet positions from its built-in model. The numerical integration includes solar gravity, the eight planets, the Moon, the Sun’s acceleration and light travel time. The code uses [JPL mass parameters](https://ssd.jpl.nasa.gov/astro_par.html).
 - The fit assumes independent errors per coordinate of 0.20″ for Subaru, 0.25″ for D1–D3 and 0.35″ for D4–D7. These working weights do not capture shared errors within a night or the chance of picking the wrong dot.
 - [Results](results/orbit.json) give heliocentric position in au and velocity in au/day along equatorial ICRS axes at the stated MJD on the TDB time scale. Offsets give prediction minus observation in arcseconds, east then north. The 21-row fit puts the object 41.99 au from the Sun in September 2018. Its largest CFHT miss is 0.274″. This refit uses different weights and a fresh 2019 motion fit, so it differs slightly from the archive search forecast.
+
+## Further tests and correction, 14 December 2026
+
+The [isolated-file search](validation/search1_itf_summary.md) covers 8,875,325 positions within the date and coordinate limits of the calculation. The [catalog comparison](validation/search2_catalogs_summary.md) found no nominal match. Earlier wording overstated what that excludes. [Known-object trials](validation/checks/README.md) show why a catalog miss can occur even for an identified body.
+
+The initial two-body calculation also suggested an asteroid passed 14 arcseconds from the 2019 position. [JPL Horizons](validation/checks/anchor.json) puts it about 4,350 arcseconds away. This correction changes the interpretation of that apparent conjunction. It leaves the candidate positions and fitted orbit unchanged.
+
+[Earlier images](validation/archive/README.md) yielded no secure additional night. The [Rubin plan](rubin/README.md) separates the July search from a November check. Both July groups contribute to choosing the peak, so they do not supply two independent confirmations.

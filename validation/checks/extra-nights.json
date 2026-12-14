@@ -1,0 +1,18 @@
+{
+  "/17C56J": {
+    "object": "2017 CJ56",
+    "training_nights": 2,
+    "training_positions": 7,
+    "training_rms": 0.24902516240644987,
+    "held_out_rms": 9.026735666600464,
+    "joint_rms": 0.22702451547595762
+  },
+  "/17BN6Y": {
+    "object": "2017 BY236",
+    "training_nights": 3,
+    "training_positions": 10,
+    "training_rms": 0.1852766721461766,
+    "held_out_rms": 0.3612830749457263,
+    "joint_rms": 0.1998765941869965
+  }
+}

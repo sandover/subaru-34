@@ -1,0 +1,3421 @@
+{
+  "background_sha256": "d45c020780f4dc6cd05d3f06a5ea70ddfb01b8bb82241ee79e7041a0772d4992",
+  "background_tracks": 49097,
+  "injected_tracks": 1552,
+  "screen": {
+    "eligible_tracklets": 50649,
+    "compatible_tracklets": 13058,
+    "sky_time_pairs": 641924,
+    "pair_distance_rate_templates": 36536511,
+    "physical_pairs": 2358,
+    "physical_pair_templates": 122544,
+    "third_tracklet_templates": 2976896,
+    "three_night_links": 1679
+  },
+  "cases": {
+    "C0000": {
+      "stratum": "short",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 1
+    },
+    "C0001": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0002": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0003": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0004": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0005": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0006": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0007": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0008": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0009": {
+      "stratum": "short",
+      "eligible_triplets": 7,
+      "detected": 7,
+      "joint_pass": 7,
+      "middle_pass": 1
+    },
+    "C0010": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0011": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0012": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0013": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0014": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0015": {
+      "stratum": "short",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 1
+    },
+    "C0016": {
+      "stratum": "short",
+      "eligible_triplets": 10,
+      "detected": 10,
+      "joint_pass": 10,
+      "middle_pass": 7
+    },
+    "C0017": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0018": {
+      "stratum": "short",
+      "eligible_triplets": 3,
+      "detected": 3,
+      "joint_pass": 3,
+      "middle_pass": 3
+    },
+    "C0019": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0020": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0021": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0022": {
+      "stratum": "short",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 1
+    },
+    "C0023": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0024": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0025": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0026": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0027": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0028": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0029": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0030": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0031": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0032": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0033": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0034": {
+      "stratum": "short",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 1
+    },
+    "C0035": {
+      "stratum": "short",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 1
+    },
+    "C0036": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0037": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0038": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0039": {
+      "stratum": "short",
+      "eligible_triplets": 35,
+      "detected": 35,
+      "joint_pass": 35,
+      "middle_pass": 25
+    },
+    "C0040": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0041": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0042": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0043": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0044": {
+      "stratum": "short",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 1
+    },
+    "C0045": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0046": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0047": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0048": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0049": {
+      "stratum": "short",
+      "eligible_triplets": 3,
+      "detected": 3,
+      "joint_pass": 3,
+      "middle_pass": 3
+    },
+    "C0050": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0051": {
+      "stratum": "short",
+      "eligible_triplets": 20,
+      "detected": 20,
+      "joint_pass": 20,
+      "middle_pass": 16
+    },
+    "C0052": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0053": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0054": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0055": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0056": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0057": {
+      "stratum": "short",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 1
+    },
+    "C0058": {
+      "stratum": "short",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 1
+    },
+    "C0059": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0060": {
+      "stratum": "short",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 0
+    },
+    "C0061": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0062": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0063": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0064": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0065": {
+      "stratum": "short",
+      "eligible_triplets": 10,
+      "detected": 10,
+      "joint_pass": 10,
+      "middle_pass": 7
+    },
+    "C0066": {
+      "stratum": "short",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 1
+    },
+    "C0067": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0068": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0069": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0070": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0071": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0072": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0073": {
+      "stratum": "short",
+      "eligible_triplets": 4,
+      "detected": 4,
+      "joint_pass": 4,
+      "middle_pass": 0
+    },
+    "C0074": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0075": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0076": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0077": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0078": {
+      "stratum": "short",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 1
+    },
+    "C0079": {
+      "stratum": "short",
+      "eligible_triplets": 1,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0080": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0081": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0082": {
+      "stratum": "short",
+      "eligible_triplets": 1,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0083": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0084": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0085": {
+      "stratum": "short",
+      "eligible_triplets": 4,
+      "detected": 4,
+      "joint_pass": 4,
+      "middle_pass": 3
+    },
+    "C0086": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0087": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0088": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0089": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0090": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0091": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0092": {
+      "stratum": "short",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 1
+    },
+    "C0093": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0094": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0095": {
+      "stratum": "short",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 1
+    },
+    "C0096": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0097": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0098": {
+      "stratum": "short",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 1
+    },
+    "C0099": {
+      "stratum": "short",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 0
+    },
+    "C0100": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0101": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0102": {
+      "stratum": "short",
+      "eligible_triplets": 4,
+      "detected": 4,
+      "joint_pass": 4,
+      "middle_pass": 3
+    },
+    "C0103": {
+      "stratum": "short",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 1
+    },
+    "C0104": {
+      "stratum": "short",
+      "eligible_triplets": 35,
+      "detected": 35,
+      "joint_pass": 35,
+      "middle_pass": 22
+    },
+    "C0105": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0106": {
+      "stratum": "short",
+      "eligible_triplets": 4,
+      "detected": 4,
+      "joint_pass": 4,
+      "middle_pass": 4
+    },
+    "C0107": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0108": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0109": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0110": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0111": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0112": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0113": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0114": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0115": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0116": {
+      "stratum": "short",
+      "eligible_triplets": 9,
+      "detected": 9,
+      "joint_pass": 9,
+      "middle_pass": 9
+    },
+    "C0117": {
+      "stratum": "short",
+      "eligible_triplets": 10,
+      "detected": 10,
+      "joint_pass": 10,
+      "middle_pass": 7
+    },
+    "C0118": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0119": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0120": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0121": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0122": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0123": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0124": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0125": {
+      "stratum": "short",
+      "eligible_triplets": 2,
+      "detected": 2,
+      "joint_pass": 2,
+      "middle_pass": 2
+    },
+    "C0126": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0127": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0128": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0129": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0130": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0131": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0132": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0133": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0134": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0135": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0136": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0137": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0138": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0139": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0140": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0141": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0142": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0143": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0144": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0145": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0146": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0147": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0148": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0149": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0150": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0151": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0152": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0153": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0154": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0155": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0156": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0157": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0158": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0159": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0160": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0161": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0162": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0163": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0164": {
+      "stratum": "short",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 0
+    },
+    "C0165": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0166": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0167": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0168": {
+      "stratum": "short",
+      "eligible_triplets": 1,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0169": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0170": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0171": {
+      "stratum": "short",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 1
+    },
+    "C0172": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0173": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0174": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0175": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0176": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0177": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0178": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0179": {
+      "stratum": "short",
+      "eligible_triplets": 35,
+      "detected": 35,
+      "joint_pass": 35,
+      "middle_pass": 22
+    },
+    "C0180": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0181": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0182": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0183": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0184": {
+      "stratum": "short",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 0
+    },
+    "C0185": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0186": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0187": {
+      "stratum": "short",
+      "eligible_triplets": 4,
+      "detected": 4,
+      "joint_pass": 4,
+      "middle_pass": 4
+    },
+    "C0188": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0189": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0190": {
+      "stratum": "short",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 0
+    },
+    "C0191": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0192": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0193": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0194": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0195": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0196": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0197": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0198": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0199": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0200": {
+      "stratum": "short",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 1
+    },
+    "C0201": {
+      "stratum": "short",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 0
+    },
+    "C0202": {
+      "stratum": "short",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 0
+    },
+    "C0203": {
+      "stratum": "short",
+      "eligible_triplets": 1,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0204": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0205": {
+      "stratum": "short",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 0
+    },
+    "C0206": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0207": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0208": {
+      "stratum": "short",
+      "eligible_triplets": 4,
+      "detected": 4,
+      "joint_pass": 4,
+      "middle_pass": 0
+    },
+    "C0209": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0210": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0211": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0212": {
+      "stratum": "short",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 1
+    },
+    "C0213": {
+      "stratum": "short",
+      "eligible_triplets": 4,
+      "detected": 4,
+      "joint_pass": 4,
+      "middle_pass": 1
+    },
+    "C0214": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0215": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0216": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0217": {
+      "stratum": "short",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 1
+    },
+    "C0218": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0219": {
+      "stratum": "short",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0220": {
+      "stratum": "long",
+      "eligible_triplets": 2,
+      "detected": 2,
+      "joint_pass": 2,
+      "middle_pass": 1
+    },
+    "C0221": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0222": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0223": {
+      "stratum": "long",
+      "eligible_triplets": 8,
+      "detected": 8,
+      "joint_pass": 8,
+      "middle_pass": 2
+    },
+    "C0224": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0225": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0226": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0227": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0228": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0229": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0230": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0231": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0232": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0233": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0234": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0235": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0236": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0237": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0238": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0239": {
+      "stratum": "long",
+      "eligible_triplets": 2,
+      "detected": 2,
+      "joint_pass": 2,
+      "middle_pass": 0
+    },
+    "C0240": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0241": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0242": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0243": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0244": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0245": {
+      "stratum": "long",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 0
+    },
+    "C0246": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0247": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0248": {
+      "stratum": "long",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 0
+    },
+    "C0249": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0250": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0251": {
+      "stratum": "long",
+      "eligible_triplets": 17,
+      "detected": 17,
+      "joint_pass": 17,
+      "middle_pass": 5
+    },
+    "C0252": {
+      "stratum": "long",
+      "eligible_triplets": 8,
+      "detected": 8,
+      "joint_pass": 8,
+      "middle_pass": 4
+    },
+    "C0253": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0254": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0255": {
+      "stratum": "long",
+      "eligible_triplets": 5,
+      "detected": 5,
+      "joint_pass": 5,
+      "middle_pass": 1
+    },
+    "C0256": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0257": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0258": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0259": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0260": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0261": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0262": {
+      "stratum": "long",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 0
+    },
+    "C0263": {
+      "stratum": "long",
+      "eligible_triplets": 3,
+      "detected": 3,
+      "joint_pass": 3,
+      "middle_pass": 0
+    },
+    "C0264": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0265": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0266": {
+      "stratum": "long",
+      "eligible_triplets": 20,
+      "detected": 20,
+      "joint_pass": 20,
+      "middle_pass": 1
+    },
+    "C0267": {
+      "stratum": "long",
+      "eligible_triplets": 52,
+      "detected": 52,
+      "joint_pass": 52,
+      "middle_pass": 22
+    },
+    "C0268": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0269": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0270": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0271": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0272": {
+      "stratum": "long",
+      "eligible_triplets": 4,
+      "detected": 4,
+      "joint_pass": 4,
+      "middle_pass": 4
+    },
+    "C0273": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0274": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0275": {
+      "stratum": "long",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 1
+    },
+    "C0276": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0277": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0278": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0279": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0280": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0281": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0282": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0283": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0284": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0285": {
+      "stratum": "long",
+      "eligible_triplets": 4,
+      "detected": 4,
+      "joint_pass": 4,
+      "middle_pass": 1
+    },
+    "C0286": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0287": {
+      "stratum": "long",
+      "eligible_triplets": 610,
+      "detected": 610,
+      "joint_pass": 610,
+      "middle_pass": 115
+    },
+    "C0288": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0289": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0290": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0291": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0292": {
+      "stratum": "long",
+      "eligible_triplets": 3,
+      "detected": 3,
+      "joint_pass": 3,
+      "middle_pass": 1
+    },
+    "C0293": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0294": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0295": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0296": {
+      "stratum": "long",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 1
+    },
+    "C0297": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0298": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0299": {
+      "stratum": "long",
+      "eligible_triplets": 2,
+      "detected": 2,
+      "joint_pass": 2,
+      "middle_pass": 0
+    },
+    "C0300": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0301": {
+      "stratum": "long",
+      "eligible_triplets": 8,
+      "detected": 8,
+      "joint_pass": 8,
+      "middle_pass": 2
+    },
+    "C0302": {
+      "stratum": "long",
+      "eligible_triplets": 5,
+      "detected": 5,
+      "joint_pass": 5,
+      "middle_pass": 3
+    },
+    "C0303": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0304": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0305": {
+      "stratum": "long",
+      "eligible_triplets": 4,
+      "detected": 4,
+      "joint_pass": 4,
+      "middle_pass": 4
+    },
+    "C0306": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0307": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0308": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0309": {
+      "stratum": "long",
+      "eligible_triplets": 6,
+      "detected": 6,
+      "joint_pass": 6,
+      "middle_pass": 0
+    },
+    "C0310": {
+      "stratum": "long",
+      "eligible_triplets": 4,
+      "detected": 4,
+      "joint_pass": 4,
+      "middle_pass": 2
+    },
+    "C0311": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0312": {
+      "stratum": "long",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 0
+    },
+    "C0313": {
+      "stratum": "long",
+      "eligible_triplets": 1,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0314": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0315": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0316": {
+      "stratum": "long",
+      "eligible_triplets": 5,
+      "detected": 5,
+      "joint_pass": 5,
+      "middle_pass": 0
+    },
+    "C0317": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0318": {
+      "stratum": "long",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 1
+    },
+    "C0319": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0320": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0321": {
+      "stratum": "long",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 0
+    },
+    "C0322": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0323": {
+      "stratum": "long",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 0
+    },
+    "C0324": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0325": {
+      "stratum": "long",
+      "eligible_triplets": 69,
+      "detected": 69,
+      "joint_pass": 69,
+      "middle_pass": 45
+    },
+    "C0326": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0327": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0328": {
+      "stratum": "long",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 1
+    },
+    "C0329": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0330": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0331": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0332": {
+      "stratum": "long",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 0
+    },
+    "C0333": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0334": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0335": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0336": {
+      "stratum": "long",
+      "eligible_triplets": 38,
+      "detected": 38,
+      "joint_pass": 38,
+      "middle_pass": 7
+    },
+    "C0337": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0338": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0339": {
+      "stratum": "long",
+      "eligible_triplets": 8,
+      "detected": 8,
+      "joint_pass": 8,
+      "middle_pass": 0
+    },
+    "C0340": {
+      "stratum": "long",
+      "eligible_triplets": 2,
+      "detected": 2,
+      "joint_pass": 2,
+      "middle_pass": 0
+    },
+    "C0341": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0342": {
+      "stratum": "long",
+      "eligible_triplets": 11,
+      "detected": 11,
+      "joint_pass": 11,
+      "middle_pass": 4
+    },
+    "C0343": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0344": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0345": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0346": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0347": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0348": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0349": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0350": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0351": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0352": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0353": {
+      "stratum": "long",
+      "eligible_triplets": 17,
+      "detected": 17,
+      "joint_pass": 17,
+      "middle_pass": 1
+    },
+    "C0354": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0355": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0356": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0357": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0358": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0359": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0360": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0361": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0362": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0363": {
+      "stratum": "long",
+      "eligible_triplets": 29,
+      "detected": 6,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0364": {
+      "stratum": "long",
+      "eligible_triplets": 3,
+      "detected": 3,
+      "joint_pass": 3,
+      "middle_pass": 1
+    },
+    "C0365": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0366": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0367": {
+      "stratum": "long",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 0
+    },
+    "C0368": {
+      "stratum": "long",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 0
+    },
+    "C0369": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0370": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0371": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0372": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0373": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0374": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0375": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0376": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0377": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0378": {
+      "stratum": "long",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 1
+    },
+    "C0379": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0380": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0381": {
+      "stratum": "long",
+      "eligible_triplets": 18,
+      "detected": 18,
+      "joint_pass": 18,
+      "middle_pass": 4
+    },
+    "C0382": {
+      "stratum": "long",
+      "eligible_triplets": 2,
+      "detected": 2,
+      "joint_pass": 2,
+      "middle_pass": 1
+    },
+    "C0383": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0384": {
+      "stratum": "long",
+      "eligible_triplets": 20,
+      "detected": 18,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0385": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0386": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0387": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0388": {
+      "stratum": "long",
+      "eligible_triplets": 26,
+      "detected": 23,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0389": {
+      "stratum": "long",
+      "eligible_triplets": 8,
+      "detected": 8,
+      "joint_pass": 3,
+      "middle_pass": 0
+    },
+    "C0390": {
+      "stratum": "long",
+      "eligible_triplets": 2,
+      "detected": 2,
+      "joint_pass": 2,
+      "middle_pass": 1
+    },
+    "C0391": {
+      "stratum": "long",
+      "eligible_triplets": 71,
+      "detected": 71,
+      "joint_pass": 71,
+      "middle_pass": 16
+    },
+    "C0392": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0393": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0394": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0395": {
+      "stratum": "long",
+      "eligible_triplets": 99,
+      "detected": 99,
+      "joint_pass": 99,
+      "middle_pass": 7
+    },
+    "C0396": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0397": {
+      "stratum": "long",
+      "eligible_triplets": 2,
+      "detected": 2,
+      "joint_pass": 2,
+      "middle_pass": 0
+    },
+    "C0398": {
+      "stratum": "long",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 0
+    },
+    "C0399": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0400": {
+      "stratum": "long",
+      "eligible_triplets": 17,
+      "detected": 17,
+      "joint_pass": 17,
+      "middle_pass": 1
+    },
+    "C0401": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0402": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0403": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0404": {
+      "stratum": "long",
+      "eligible_triplets": 5,
+      "detected": 5,
+      "joint_pass": 5,
+      "middle_pass": 0
+    },
+    "C0405": {
+      "stratum": "long",
+      "eligible_triplets": 3,
+      "detected": 3,
+      "joint_pass": 3,
+      "middle_pass": 1
+    },
+    "C0406": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0407": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0408": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0409": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0410": {
+      "stratum": "long",
+      "eligible_triplets": 8,
+      "detected": 8,
+      "joint_pass": 8,
+      "middle_pass": 0
+    },
+    "C0411": {
+      "stratum": "long",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 1
+    },
+    "C0412": {
+      "stratum": "long",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 0
+    },
+    "C0413": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0414": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0415": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0416": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0417": {
+      "stratum": "long",
+      "eligible_triplets": 21,
+      "detected": 21,
+      "joint_pass": 21,
+      "middle_pass": 2
+    },
+    "C0418": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0419": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0420": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0421": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0422": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0423": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0424": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0425": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0426": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0427": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0428": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0429": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0430": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0431": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0432": {
+      "stratum": "long",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 0
+    },
+    "C0433": {
+      "stratum": "long",
+      "eligible_triplets": 36,
+      "detected": 36,
+      "joint_pass": 36,
+      "middle_pass": 13
+    },
+    "C0434": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0435": {
+      "stratum": "long",
+      "eligible_triplets": 15,
+      "detected": 15,
+      "joint_pass": 15,
+      "middle_pass": 3
+    },
+    "C0436": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    },
+    "C0437": {
+      "stratum": "long",
+      "eligible_triplets": 2,
+      "detected": 2,
+      "joint_pass": 2,
+      "middle_pass": 0
+    },
+    "C0438": {
+      "stratum": "long",
+      "eligible_triplets": 1,
+      "detected": 1,
+      "joint_pass": 1,
+      "middle_pass": 1
+    },
+    "C0439": {
+      "stratum": "long",
+      "eligible_triplets": 0,
+      "detected": 0,
+      "joint_pass": 0,
+      "middle_pass": 0
+    }
+  },
+  "mixed": [
+    {
+      "control_cases": [
+        null,
+        "C0096",
+        "C0096"
+      ],
+      "nightly_ids": [
+        "/17C56J",
+        "Z000144",
+        "Z000145"
+      ],
+      "joint_rms_arcsec": 0.22702827352289723,
+      "held_middle_rms_arcsec": 7.137557243080611
+    },
+    {
+      "control_cases": [
+        "C0205",
+        null,
+        "C0205"
+      ],
+      "nightly_ids": [
+        "Z000277",
+        "/17BN6Y",
+        "Z000278"
+      ],
+      "joint_rms_arcsec": 0.1862441094952104,
+      "held_middle_rms_arcsec": 0.5764654422029627
+    },
+    {
+      "control_cases": [
+        "C0205",
+        null,
+        "C0205"
+      ],
+      "nightly_ids": [
+        "Z000276",
+        "/17BN6Y",
+        "Z000278"
+      ],
+      "joint_rms_arcsec": 0.1967000205457286,
+      "held_middle_rms_arcsec": 5.533017004667443
+    },
+    {
+      "control_cases": [
+        "C0205",
+        "C0205",
+        null
+      ],
+      "nightly_ids": [
+        "Z000276",
+        "Z000277",
+        "/17BN6Y"
+      ],
+      "joint_rms_arcsec": 0.14005177582306175,
+      "held_middle_rms_arcsec": 1.567461393563706
+    },
+    {
+      "control_cases": [
+        "C0336",
+        "C0336",
+        null
+      ],
+      "nightly_ids": [
+        "Z000895",
+        "Z000896",
+        "H297036"
+      ],
+      "joint_rms_arcsec": 0.2942230573819057,
+      "held_middle_rms_arcsec": 1.7629956312706727
+    },
+    {
+      "control_cases": [
+        "C0336",
+        "C0336",
+        null
+      ],
+      "nightly_ids": [
+        "Z000895",
+        "Z000897",
+        "H297036"
+      ],
+      "joint_rms_arcsec": 0.2770102644102497,
+      "held_middle_rms_arcsec": 4.723511445522993
+    },
+    {
+      "control_cases": [
+        "C0336",
+        "C0336",
+        null
+      ],
+      "nightly_ids": [
+        "Z000896",
+        "Z000897",
+        "H297036"
+      ],
+      "joint_rms_arcsec": 0.2685279022253594,
+      "held_middle_rms_arcsec": 7.796146789022158
+    },
+    {
+      "control_cases": [
+        "C0318",
+        "C0336",
+        "C0336"
+      ],
+      "nightly_ids": [
+        "Z000795",
+        "Z000895",
+        "Z000896"
+      ],
+      "joint_rms_arcsec": 2.5992638672902504,
+      "held_middle_rms_arcsec": null
+    },
+    {
+      "control_cases": [
+        "C0318",
+        "C0336",
+        "C0336"
+      ],
+      "nightly_ids": [
+        "Z000795",
+        "Z000896",
+        "Z000897"
+      ],
+      "joint_rms_arcsec": 5.307076989310391,
+      "held_middle_rms_arcsec": null
+    },
+    {
+      "control_cases": [
+        "C0318",
+        "C0336",
+        "C0336"
+      ],
+      "nightly_ids": [
+        "Z000796",
+        "Z000895",
+        "Z000896"
+      ],
+      "joint_rms_arcsec": 3.9433450757315303,
+      "held_middle_rms_arcsec": null
+    },
+    {
+      "control_cases": [
+        null,
+        null,
+        "C0436"
+      ],
+      "nightly_ids": [
+        "H454157",
+        "H454156",
+        "Z001539"
+      ],
+      "joint_rms_arcsec": 5.120304947690087,
+      "held_middle_rms_arcsec": null
+    },
+    {
+      "control_cases": [
+        "C0318",
+        "C0336",
+        "C0336"
+      ],
+      "nightly_ids": [
+        "Z000797",
+        "Z000895",
+        "Z000896"
+      ],
+      "joint_rms_arcsec": 3.841197133284405,
+      "held_middle_rms_arcsec": null
+    },
+    {
+      "control_cases": [
+        "C0318",
+        "C0336",
+        "C0336"
+      ],
+      "nightly_ids": [
+        "Z000795",
+        "Z000895",
+        "Z000897"
+      ],
+      "joint_rms_arcsec": 7.407687862968402,
+      "held_middle_rms_arcsec": null
+    },
+    {
+      "control_cases": [
+        "C0318",
+        "C0318",
+        "C0336"
+      ],
+      "nightly_ids": [
+        "Z000796",
+        "Z000797",
+        "Z000897"
+      ],
+      "joint_rms_arcsec": 7.265774651465994,
+      "held_middle_rms_arcsec": null
+    },
+    {
+      "control_cases": [
+        "C0318",
+        "C0318",
+        "C0336"
+      ],
+      "nightly_ids": [
+        "Z000796",
+        "Z000797",
+        "Z000896"
+      ],
+      "joint_rms_arcsec": 8.908861864312739,
+      "held_middle_rms_arcsec": null
+    },
+    {
+      "control_cases": [
+        "C0318",
+        "C0318",
+        "C0336"
+      ],
+      "nightly_ids": [
+        "Z000796",
+        "Z000797",
+        "Z000895"
+      ],
+      "joint_rms_arcsec": 9.746723206696077,
+      "held_middle_rms_arcsec": null
+    },
+    {
+      "control_cases": [
+        "C0318",
+        "C0336",
+        "C0336"
+      ],
+      "nightly_ids": [
+        "Z000796",
+        "Z000896",
+        "Z000897"
+      ],
+      "joint_rms_arcsec": 6.967705691263083,
+      "held_middle_rms_arcsec": null
+    },
+    {
+      "control_cases": [
+        "C0013",
+        "C0013",
+        "C0202"
+      ],
+      "nightly_ids": [
+        "Z000017",
+        "Z000018",
+        "Z000272"
+      ],
+      "joint_rms_arcsec": 13.775412974869976,
+      "held_middle_rms_arcsec": null
+    },
+    {
+      "control_cases": [
+        "C0318",
+        "C0336",
+        "C0336"
+      ],
+      "nightly_ids": [
+        "Z000797",
+        "Z000896",
+        "Z000897"
+      ],
+      "joint_rms_arcsec": 7.2853000278256825,
+      "held_middle_rms_arcsec": null
+    },
+    {
+      "control_cases": [
+        "C0318",
+        "C0336",
+        "C0336"
+      ],
+      "nightly_ids": [
+        "Z000796",
+        "Z000895",
+        "Z000897"
+      ],
+      "joint_rms_arcsec": 9.880835844819153,
+      "held_middle_rms_arcsec": null
+    },
+    {
+      "control_cases": [
+        "C0208",
+        "C0208",
+        "C0202"
+      ],
+      "nightly_ids": [
+        "Z000282",
+        "Z000283",
+        "Z000272"
+      ],
+      "joint_rms_arcsec": 14.787082516644087,
+      "held_middle_rms_arcsec": null
+    },
+    {
+      "control_cases": [
+        "C0208",
+        "C0208",
+        "C0202"
+      ],
+      "nightly_ids": [
+        "Z000283",
+        "Z000284",
+        "Z000272"
+      ],
+      "joint_rms_arcsec": 17.141471071476193,
+      "held_middle_rms_arcsec": null
+    },
+    {
+      "control_cases": [
+        "C0202",
+        "C0202",
+        "C0208"
+      ],
+      "nightly_ids": [
+        "Z000270",
+        "Z000271",
+        "Z000285"
+      ],
+      "joint_rms_arcsec": 16.695933415425294,
+      "held_middle_rms_arcsec": null
+    }
+  ]
+}

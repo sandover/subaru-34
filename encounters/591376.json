@@ -1,0 +1,250 @@
+{
+  "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=591376&cov=mat&full-prec=true",
+  "response": {
+    "orbit": {
+      "condition_code": "2",
+      "sb_used": "SB441-N16",
+      "n_obs_used": 134,
+      "source": "JPL",
+      "n_dop_obs_used": null,
+      "soln_date": "2026-10-07 08:33:47",
+      "last_obs": "2025-09-03",
+      "equinox": "J2000",
+      "covariance": {
+        "elements": [
+          {
+            "sigma": 1.59130244875554e-05,
+            "units": null,
+            "name": "e",
+            "title": "eccentricity",
+            "value": ".378566337508713",
+            "label": "e"
+          },
+          {
+            "value": "24.59795606428804",
+            "label": "q",
+            "title": "perihelion distance",
+            "name": "q",
+            "units": "au",
+            "sigma": 0.000166589481246946
+          },
+          {
+            "sigma": 0.141979024185708,
+            "units": "TDB",
+            "name": "tp",
+            "label": "tp",
+            "value": "2453788.763550572633",
+            "title": "time of perihelion passage"
+          },
+          {
+            "sigma": 0.000159469449610764,
+            "units": "deg",
+            "name": "om",
+            "value": "1.926699148045841",
+            "label": "node",
+            "title": "longitude of the ascending node"
+          },
+          {
+            "units": "deg",
+            "sigma": 0.00140283528880825,
+            "title": "argument of perihelion",
+            "value": "289.6449475255391",
+            "label": "peri",
+            "name": "w"
+          },
+          {
+            "name": "i",
+            "title": "inclination",
+            "label": "i",
+            "value": "4.686219455422267",
+            "sigma": 1.78659871067262e-05,
+            "units": "deg"
+          }
+        ],
+        "epoch": "2457765.5",
+        "labels": [
+          "e",
+          "q",
+          "tp",
+          "node",
+          "peri",
+          "i"
+        ],
+        "data": [
+          [
+            "2.532243483415386E-10",
+            "2.572215465934189E-9",
+            "2.197328386779627E-6",
+            "8.3684723134356E-11",
+            "2.143621897796185E-8",
+            "3.3183388588619E-12"
+          ],
+          [
+            "2.572215465934189E-9",
+            "2.775205526212651E-8",
+            "2.362467189269446E-5",
+            "8.22961233854588E-10",
+            "2.31990730468412E-7",
+            "4.136422430104575E-11"
+          ],
+          [
+            "2.197328386779627E-6",
+            "2.362467189269446E-5",
+            ".02015804330872593",
+            "7.024141060129327E-7",
+            ".0001978185264965836",
+            "3.499584640564275E-8"
+          ],
+          [
+            "8.3684723134356E-11",
+            "8.22961233854588E-10",
+            "7.024141060129327E-7",
+            "2.543050535916004E-8",
+            "-1.84877320233273E-8",
+            "-2.517399010980992E-9"
+          ],
+          [
+            "2.143621897796185E-8",
+            "2.31990730468412E-7",
+            ".0001978185264965836",
+            "-1.84877320233273E-8",
+            "1.967946847525726E-6",
+            "2.858447646579643E-9"
+          ],
+          [
+            "3.3183388588619E-12",
+            "4.136422430104575E-11",
+            "3.499584640564275E-8",
+            "-2.517399010980992E-9",
+            "2.858447646579643E-9",
+            "3.191934952977059E-10"
+          ]
+        ]
+      },
+      "n_del_obs_used": null,
+      "first_obs": "2010-08-18",
+      "t_jup": "5.224",
+      "elements": [
+        {
+          "name": "e",
+          "value": ".3778113385980308",
+          "label": "e",
+          "title": "eccentricity",
+          "sigma": "1.6E-5",
+          "units": null
+        },
+        {
+          "title": "semi-major axis",
+          "label": "a",
+          "value": "39.62546642129895",
+          "name": "a",
+          "units": "au",
+          "sigma": ".001279"
+        },
+        {
+          "units": "au",
+          "sigma": ".00016559",
+          "label": "q",
+          "value": "24.65451591009667",
+          "title": "perihelion distance",
+          "name": "q"
+        },
+        {
+          "value": "4.683605101110221",
+          "label": "i",
+          "title": "inclination; angle with respect to x-y ecliptic plane",
+          "name": "i",
+          "units": "deg",
+          "sigma": "1.7839E-5"
+        },
+        {
+          "name": "om",
+          "value": "1.996346447047947",
+          "label": "node",
+          "title": "longitude of the ascending node",
+          "sigma": ".00015952",
+          "units": "deg"
+        },
+        {
+          "sigma": ".0013932",
+          "units": "deg",
+          "name": "w",
+          "title": "argument of perihelion",
+          "label": "peri",
+          "value": "290.1166733154352"
+        },
+        {
+          "units": "deg",
+          "sigma": ".0019627",
+          "title": "mean anomaly",
+          "label": "M",
+          "value": "29.11685834173098",
+          "name": "ma"
+        },
+        {
+          "title": "time of perihelion passage",
+          "label": "tp",
+          "value": "2453831.610900869695",
+          "name": "tp",
+          "units": "TDB",
+          "sigma": ".14177"
+        },
+        {
+          "units": "d",
+          "sigma": "4.411",
+          "label": "period",
+          "value": "91108.7331109776",
+          "title": "sidereal orbital period",
+          "name": "per"
+        },
+        {
+          "units": "deg/d",
+          "sigma": "1.913E-7",
+          "title": "mean motion",
+          "label": "n",
+          "value": ".003951322641721861",
+          "name": "n"
+        },
+        {
+          "title": "aphelion distance",
+          "label": "Q",
+          "value": "54.59641693250123",
+          "name": "ad",
+          "units": "au",
+          "sigma": ".0017622"
+        }
+      ],
+      "rms": ".57972",
+      "pe_used": "DE441",
+      "two_body": null,
+      "orbit_id": "10",
+      "moid_jup": "19.4986",
+      "model_pars": [],
+      "not_valid_before": null,
+      "moid": "23.6409",
+      "data_arc": "5495",
+      "epoch": "2461200.5",
+      "not_valid_after": null,
+      "producer": "Otto Matic",
+      "comment": null
+    },
+    "signature": {
+      "version": "1.3",
+      "source": "NASA/JPL Small-Body Database (SBDB) API"
+    },
+    "object": {
+      "des": "591376",
+      "orbit_class": {
+        "name": "TransNeptunian Object",
+        "code": "TNO"
+      },
+      "fullname": "591376 (2013 NL24)",
+      "pha": false,
+      "kind": "an",
+      "prefix": null,
+      "orbit_id": "10",
+      "neo": false,
+      "spkid": "20591376"
+    }
+  }
+}

@@ -1,0 +1,458 @@
+{
+  "rings.v3.skycell.1318.012.wrp.i.55074_48486": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.0167447&dec=-3.2967461&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F012%2Frings.v3.skycell.1318.012.wrp.i.55074_48486.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.012.wrp.r.55086_49774": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=344.8123142&dec=-3.3842508&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F012%2Frings.v3.skycell.1318.012.wrp.r.55086_49774.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.013.wrp.r.55086_49774": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=344.8123142&dec=-3.3842508&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F013%2Frings.v3.skycell.1318.013.wrp.r.55086_49774.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.012.wrp.r.55086_49863": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=344.8122989&dec=-3.3842574&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F012%2Frings.v3.skycell.1318.012.wrp.r.55086_49863.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.013.wrp.r.55086_49863": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=344.8122989&dec=-3.3842574&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F013%2Frings.v3.skycell.1318.013.wrp.r.55086_49863.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.012.wrp.r.55086_50711": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=344.812153&dec=-3.3843198&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F012%2Frings.v3.skycell.1318.012.wrp.r.55086_50711.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.013.wrp.r.55086_50711": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=344.812153&dec=-3.3843198&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F013%2Frings.v3.skycell.1318.013.wrp.r.55086_50711.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.012.wrp.r.55086_50808": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=344.8121362&dec=-3.3843269&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F012%2Frings.v3.skycell.1318.012.wrp.r.55086_50808.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.013.wrp.r.55086_50808": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=344.8121362&dec=-3.3843269&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F013%2Frings.v3.skycell.1318.013.wrp.r.55086_50808.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.012.wrp.r.55086_50897": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=344.8121209&dec=-3.3843335&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F012%2Frings.v3.skycell.1318.012.wrp.r.55086_50897.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.013.wrp.r.55092_48063": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=344.7117837&dec=-3.4283628&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F013%2Frings.v3.skycell.1318.013.wrp.r.55092_48063.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.013.wrp.r.55092_48147": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=344.7117694&dec=-3.428369&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F013%2Frings.v3.skycell.1318.013.wrp.r.55092_48147.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.013.wrp.r.55092_48940": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=344.7116355&dec=-3.4284273&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F013%2Frings.v3.skycell.1318.013.wrp.r.55092_48940.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.013.wrp.r.55102_43317": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=344.5511079&dec=-3.500542&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F013%2Frings.v3.skycell.1318.013.wrp.r.55102_43317.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.013.wrp.r.55102_43400": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=344.5510947&dec=-3.5005479&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F013%2Frings.v3.skycell.1318.013.wrp.r.55102_43400.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.013.wrp.r.55102_44150": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=344.5509758&dec=-3.5006012&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F013%2Frings.v3.skycell.1318.013.wrp.r.55102_44150.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.013.wrp.r.55102_44234": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=344.5509625&dec=-3.5006071&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F013%2Frings.v3.skycell.1318.013.wrp.r.55102_44234.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.013.wrp.r.55103_36400": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=344.5366957&dec=-3.5071402&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F013%2Frings.v3.skycell.1318.013.wrp.r.55103_36400.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.013.wrp.r.55103_37265": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=344.5365595&dec=-3.5072013&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F013%2Frings.v3.skycell.1318.013.wrp.r.55103_37265.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.013.wrp.r.55103_37396": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=344.5365388&dec=-3.5072106&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F013%2Frings.v3.skycell.1318.013.wrp.r.55103_37396.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1319.037.wrp.y.55363_60568": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=346.9334594&dec=-2.6130482&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F037%2Frings.v3.skycell.1319.037.wrp.y.55363_60568.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1319.037.wrp.y.55363_61282": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=346.9334569&dec=-2.6130421&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F037%2Frings.v3.skycell.1319.037.wrp.y.55363_61282.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1319.037.wrp.y.55375_56167": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=346.9095914&dec=-2.6127546&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F037%2Frings.v3.skycell.1319.037.wrp.y.55375_56167.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1319.037.wrp.z.55397_59247": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=346.7506173&dec=-2.6630522&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F037%2Frings.v3.skycell.1319.037.wrp.z.55397_59247.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=346.7506173&dec=-2.6630522&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F037%2Frings.v3.skycell.1319.037.wrp.z.55397_59247.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1319.038.wrp.z.55397_59247": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=346.7506173&dec=-2.6630522&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F038%2Frings.v3.skycell.1319.038.wrp.z.55397_59247.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1319.037.wrp.z.55397_60377": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=346.7504971&dec=-2.6630939&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F037%2Frings.v3.skycell.1319.037.wrp.z.55397_60377.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=346.7504971&dec=-2.6630939&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F037%2Frings.v3.skycell.1319.037.wrp.z.55397_60377.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1319.038.wrp.z.55397_60377": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=346.7504971&dec=-2.6630939&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F038%2Frings.v3.skycell.1319.038.wrp.z.55397_60377.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1319.029.wrp.i.55437_52799": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=346.1805833&dec=-2.8889803&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F029%2Frings.v3.skycell.1319.029.wrp.i.55437_52799.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1319.029.wrp.i.55437_53880": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=346.1803975&dec=-2.8890571&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F029%2Frings.v3.skycell.1319.029.wrp.i.55437_53880.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1319.029.wrp.r.55439_49367": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=346.1472573&dec=-2.9030329&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F029%2Frings.v3.skycell.1319.029.wrp.r.55439_49367.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1319.029.wrp.r.55439_50571": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=346.1470488&dec=-2.9031194&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F029%2Frings.v3.skycell.1319.029.wrp.r.55439_50571.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.020.wrp.g.55446_42575": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=346.0285646&dec=-2.9536674&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F020%2Frings.v3.skycell.1318.020.wrp.g.55446_42575.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=346.0285646&dec=-2.9536674&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F020%2Frings.v3.skycell.1318.020.wrp.g.55446_42575.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1319.029.wrp.g.55446_42575": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=346.0285646&dec=-2.9536674&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F029%2Frings.v3.skycell.1319.029.wrp.g.55446_42575.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.020.wrp.i.55465_43709": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.7085107&dec=-3.0949794&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F020%2Frings.v3.skycell.1318.020.wrp.i.55465_43709.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.020.wrp.i.55465_43907": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.708478&dec=-3.0949939&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F020%2Frings.v3.skycell.1318.020.wrp.i.55465_43907.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.020.wrp.i.55465_44954": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.7083064&dec=-3.0950703&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F020%2Frings.v3.skycell.1318.020.wrp.i.55465_44954.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.020.wrp.i.55465_45153": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.7082737&dec=-3.0950849&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F020%2Frings.v3.skycell.1318.020.wrp.i.55465_45153.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.020.wrp.r.55467_37667": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.6774997&dec=-3.1091049&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F020%2Frings.v3.skycell.1318.020.wrp.r.55467_37667.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.020.wrp.r.55467_38770": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.6773209&dec=-3.1091849&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F020%2Frings.v3.skycell.1318.020.wrp.r.55467_38770.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.021.wrp.g.55476_32328": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.5411077&dec=-3.172333&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F021%2Frings.v3.skycell.1318.021.wrp.g.55476_32328.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.010.wrp.g.55476_32391": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.5410982&dec=-3.1723374&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F010%2Frings.v3.skycell.1318.010.wrp.g.55476_32391.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.5410982&dec=-3.1723374&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F010%2Frings.v3.skycell.1318.010.wrp.g.55476_32391.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1318.011.wrp.g.55476_32391": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.5410982&dec=-3.1723374&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F011%2Frings.v3.skycell.1318.011.wrp.g.55476_32391.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.5410982&dec=-3.1723374&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F011%2Frings.v3.skycell.1318.011.wrp.g.55476_32391.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1318.020.wrp.g.55476_32391": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.5410982&dec=-3.1723374&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F020%2Frings.v3.skycell.1318.020.wrp.g.55476_32391.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.5410982&dec=-3.1723374&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F020%2Frings.v3.skycell.1318.020.wrp.g.55476_32391.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1318.021.wrp.g.55476_32391": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.5410982&dec=-3.1723374&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F021%2Frings.v3.skycell.1318.021.wrp.g.55476_32391.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.010.wrp.g.55476_32583": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.5410698&dec=-3.1723505&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F010%2Frings.v3.skycell.1318.010.wrp.g.55476_32583.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.5410698&dec=-3.1723505&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F010%2Frings.v3.skycell.1318.010.wrp.g.55476_32583.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1318.011.wrp.g.55476_32583": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.5410698&dec=-3.1723505&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F011%2Frings.v3.skycell.1318.011.wrp.g.55476_32583.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.5410698&dec=-3.1723505&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F011%2Frings.v3.skycell.1318.011.wrp.g.55476_32583.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1318.020.wrp.g.55476_32583": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.5410698&dec=-3.1723505&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F020%2Frings.v3.skycell.1318.020.wrp.g.55476_32583.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.5410698&dec=-3.1723505&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F020%2Frings.v3.skycell.1318.020.wrp.g.55476_32583.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1318.021.wrp.g.55476_32583": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.5410698&dec=-3.1723505&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F021%2Frings.v3.skycell.1318.021.wrp.g.55476_32583.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.021.wrp.g.55476_33514": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.5409315&dec=-3.1724143&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F021%2Frings.v3.skycell.1318.021.wrp.g.55476_33514.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.010.wrp.g.55476_33578": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.540922&dec=-3.1724186&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F010%2Frings.v3.skycell.1318.010.wrp.g.55476_33578.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.540922&dec=-3.1724186&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F010%2Frings.v3.skycell.1318.010.wrp.g.55476_33578.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1318.011.wrp.g.55476_33578": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.540922&dec=-3.1724186&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F011%2Frings.v3.skycell.1318.011.wrp.g.55476_33578.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.540922&dec=-3.1724186&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F011%2Frings.v3.skycell.1318.011.wrp.g.55476_33578.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1318.020.wrp.g.55476_33578": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.540922&dec=-3.1724186&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F020%2Frings.v3.skycell.1318.020.wrp.g.55476_33578.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.540922&dec=-3.1724186&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F020%2Frings.v3.skycell.1318.020.wrp.g.55476_33578.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1318.021.wrp.g.55476_33578": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.540922&dec=-3.1724186&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F021%2Frings.v3.skycell.1318.021.wrp.g.55476_33578.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.010.wrp.g.55476_33777": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.5408926&dec=-3.1724322&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F010%2Frings.v3.skycell.1318.010.wrp.g.55476_33777.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.5408926&dec=-3.1724322&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F010%2Frings.v3.skycell.1318.010.wrp.g.55476_33777.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1318.011.wrp.g.55476_33777": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.5408926&dec=-3.1724322&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F011%2Frings.v3.skycell.1318.011.wrp.g.55476_33777.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.5408926&dec=-3.1724322&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F011%2Frings.v3.skycell.1318.011.wrp.g.55476_33777.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1318.020.wrp.g.55476_33777": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.5408926&dec=-3.1724322&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F020%2Frings.v3.skycell.1318.020.wrp.g.55476_33777.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.5408926&dec=-3.1724322&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F020%2Frings.v3.skycell.1318.020.wrp.g.55476_33777.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1318.021.wrp.g.55476_33777": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.5408926&dec=-3.1724322&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F021%2Frings.v3.skycell.1318.021.wrp.g.55476_33777.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.011.wrp.z.55509_20384": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.1891696&dec=-3.3529144&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F011%2Frings.v3.skycell.1318.011.wrp.z.55509_20384.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.012.wrp.z.55509_20384": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.1891696&dec=-3.3529144&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F012%2Frings.v3.skycell.1318.012.wrp.z.55509_20384.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.011.wrp.z.55509_21462": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.1891005&dec=-3.3529551&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F011%2Frings.v3.skycell.1318.011.wrp.z.55509_21462.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.012.wrp.z.55509_21462": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.1891005&dec=-3.3529551&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F012%2Frings.v3.skycell.1318.012.wrp.z.55509_21462.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.011.wrp.z.55536_20322": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.1473985&dec=-3.4055618&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F011%2Frings.v3.skycell.1318.011.wrp.z.55536_20322.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.1473985&dec=-3.4055618&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F011%2Frings.v3.skycell.1318.011.wrp.z.55536_20322.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1318.012.wrp.z.55536_20322": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.1473985&dec=-3.4055618&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F012%2Frings.v3.skycell.1318.012.wrp.z.55536_20322.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.011.wrp.z.55536_20742": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.1474104&dec=-3.4055619&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F011%2Frings.v3.skycell.1318.011.wrp.z.55536_20742.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.1474104&dec=-3.4055619&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F011%2Frings.v3.skycell.1318.011.wrp.z.55536_20742.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1318.012.wrp.z.55536_20742": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.1474104&dec=-3.4055619&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F012%2Frings.v3.skycell.1318.012.wrp.z.55536_20742.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.011.wrp.z.55536_21841": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.1474418&dec=-3.4055621&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F011%2Frings.v3.skycell.1318.011.wrp.z.55536_21841.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.1474418&dec=-3.4055621&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F011%2Frings.v3.skycell.1318.011.wrp.z.55536_21841.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1318.012.wrp.z.55536_21841": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.1474418&dec=-3.4055621&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F012%2Frings.v3.skycell.1318.012.wrp.z.55536_21841.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.011.wrp.y.55557_22837": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.2907749&dec=-3.3734049&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F011%2Frings.v3.skycell.1318.011.wrp.y.55557_22837.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.011.wrp.y.55557_23839": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.2908762&dec=-3.3733741&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F011%2Frings.v3.skycell.1318.011.wrp.y.55557_23839.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.011.wrp.y.55568_21325": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.4235627&dec=-3.3313502&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F011%2Frings.v3.skycell.1318.011.wrp.y.55568_21325.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1318.011.wrp.y.55568_22385": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=345.4237061&dec=-3.3313016&size=184&format=fits&red=%2Frings.v3.skycell%2F1318%2F011%2Frings.v3.skycell.1318.011.wrp.y.55568_22385.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1319.044.wrp.y.55729_59679": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=348.064396&dec=-2.2163298&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F044%2Frings.v3.skycell.1319.044.wrp.y.55729_59679.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1319.045.wrp.y.55729_59679": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=348.064396&dec=-2.2163298&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F045%2Frings.v3.skycell.1319.045.wrp.y.55729_59679.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=348.064396&dec=-2.2163298&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F045%2Frings.v3.skycell.1319.045.wrp.y.55729_59679.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1319.044.wrp.y.55729_59778": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=348.0643959&dec=-2.2163289&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F044%2Frings.v3.skycell.1319.044.wrp.y.55729_59778.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1319.045.wrp.y.55729_59778": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=348.0643959&dec=-2.2163289&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F045%2Frings.v3.skycell.1319.045.wrp.y.55729_59778.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=348.0643959&dec=-2.2163289&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F045%2Frings.v3.skycell.1319.045.wrp.y.55729_59778.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1319.044.wrp.y.55729_60841": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=348.0643944&dec=-2.2163191&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F044%2Frings.v3.skycell.1319.044.wrp.y.55729_60841.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1319.045.wrp.y.55729_60841": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=348.0643944&dec=-2.2163191&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F045%2Frings.v3.skycell.1319.045.wrp.y.55729_60841.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=348.0643944&dec=-2.2163191&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F045%2Frings.v3.skycell.1319.045.wrp.y.55729_60841.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1319.044.wrp.y.55729_60939": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=348.0643943&dec=-2.2163182&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F044%2Frings.v3.skycell.1319.044.wrp.y.55729_60939.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1319.044.wrp.z.55742_60272": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=348.0387167&dec=-2.2162776&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F044%2Frings.v3.skycell.1319.044.wrp.z.55742_60272.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1319.044.wrp.z.55742_60368": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=348.0387125&dec=-2.2162784&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F044%2Frings.v3.skycell.1319.044.wrp.z.55742_60368.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1319.045.wrp.z.55742_60368": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=348.0387125&dec=-2.2162784&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F045%2Frings.v3.skycell.1319.045.wrp.z.55742_60368.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=348.0387125&dec=-2.2162784&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F045%2Frings.v3.skycell.1319.045.wrp.z.55742_60368.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1319.044.wrp.z.55742_61468": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=348.038664&dec=-2.2162886&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F044%2Frings.v3.skycell.1319.044.wrp.z.55742_61468.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1319.044.wrp.z.55742_61565": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=348.0386597&dec=-2.2162895&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F044%2Frings.v3.skycell.1319.044.wrp.z.55742_61565.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1319.045.wrp.z.55742_61565": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=348.0386597&dec=-2.2162895&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F045%2Frings.v3.skycell.1319.045.wrp.z.55742_61565.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=348.0386597&dec=-2.2162895&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F045%2Frings.v3.skycell.1319.045.wrp.z.55742_61565.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1319.036.wrp.r.55793_48331": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.4825253&dec=-2.4236685&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F036%2Frings.v3.skycell.1319.036.wrp.r.55793_48331.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1319.046.wrp.r.55793_48331": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.4825253&dec=-2.4236685&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F046%2Frings.v3.skycell.1319.046.wrp.r.55793_48331.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.4825253&dec=-2.4236685&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F046%2Frings.v3.skycell.1319.046.wrp.r.55793_48331.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1319.036.wrp.r.55793_49373": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.4823544&dec=-2.4237375&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F036%2Frings.v3.skycell.1319.036.wrp.r.55793_49373.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1319.046.wrp.r.55793_49373": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.4823544&dec=-2.4237375&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F046%2Frings.v3.skycell.1319.046.wrp.r.55793_49373.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.4823544&dec=-2.4237375&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F046%2Frings.v3.skycell.1319.046.wrp.r.55793_49373.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1319.036.wrp.i.55793_50566": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.4821581&dec=-2.4238167&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F036%2Frings.v3.skycell.1319.036.wrp.i.55793_50566.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1319.046.wrp.i.55793_50566": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.4821581&dec=-2.4238167&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F046%2Frings.v3.skycell.1319.046.wrp.i.55793_50566.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.4821581&dec=-2.4238167&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F046%2Frings.v3.skycell.1319.046.wrp.i.55793_50566.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1319.036.wrp.i.55793_51726": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.4819678&dec=-2.4238935&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F036%2Frings.v3.skycell.1319.036.wrp.i.55793_51726.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1319.046.wrp.i.55793_51726": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.4819678&dec=-2.4238935&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F046%2Frings.v3.skycell.1319.046.wrp.i.55793_51726.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.4819678&dec=-2.4238935&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F046%2Frings.v3.skycell.1319.046.wrp.i.55793_51726.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1319.046.wrp.g.55796_46885": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.4339831&dec=-2.4437357&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F046%2Frings.v3.skycell.1319.046.wrp.g.55796_46885.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.4339831&dec=-2.4437357&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F046%2Frings.v3.skycell.1319.046.wrp.g.55796_46885.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1319.036.wrp.g.55796_46959": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.4339707&dec=-2.4437407&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F036%2Frings.v3.skycell.1319.036.wrp.g.55796_46959.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1319.046.wrp.g.55796_46959": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.4339707&dec=-2.4437407&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F046%2Frings.v3.skycell.1319.046.wrp.g.55796_46959.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.4339707&dec=-2.4437407&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F046%2Frings.v3.skycell.1319.046.wrp.g.55796_46959.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1319.046.wrp.g.55796_47991": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.4337979&dec=-2.443811&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F046%2Frings.v3.skycell.1319.046.wrp.g.55796_47991.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.4337979&dec=-2.443811&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F046%2Frings.v3.skycell.1319.046.wrp.g.55796_47991.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1319.036.wrp.g.55796_48064": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.4337855&dec=-2.4438161&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F036%2Frings.v3.skycell.1319.036.wrp.g.55796_48064.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1319.046.wrp.g.55796_48064": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.4337855&dec=-2.4438161&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F046%2Frings.v3.skycell.1319.046.wrp.g.55796_48064.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.4337855&dec=-2.4438161&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F046%2Frings.v3.skycell.1319.046.wrp.g.55796_48064.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1319.036.wrp.r.55796_51262": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.4332502&dec=-2.444034&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F036%2Frings.v3.skycell.1319.036.wrp.r.55796_51262.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1319.046.wrp.r.55796_53701": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.4328417&dec=-2.4442003&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F046%2Frings.v3.skycell.1319.046.wrp.r.55796_53701.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.4328417&dec=-2.4442003&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F046%2Frings.v3.skycell.1319.046.wrp.r.55796_53701.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1319.036.wrp.r.55796_53762": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.4328316&dec=-2.4442044&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F036%2Frings.v3.skycell.1319.036.wrp.r.55796_53762.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1319.046.wrp.r.55796_53762": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.4328316&dec=-2.4442044&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F046%2Frings.v3.skycell.1319.046.wrp.r.55796_53762.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.4328316&dec=-2.4442044&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F046%2Frings.v3.skycell.1319.046.wrp.r.55796_53762.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1319.046.wrp.r.55796_54738": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.4326681&dec=-2.444271&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F046%2Frings.v3.skycell.1319.046.wrp.r.55796_54738.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.4326681&dec=-2.444271&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F046%2Frings.v3.skycell.1319.046.wrp.r.55796_54738.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1319.036.wrp.r.55796_54799": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.4326581&dec=-2.4442751&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F036%2Frings.v3.skycell.1319.036.wrp.r.55796_54799.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1319.046.wrp.r.55796_54799": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.4326581&dec=-2.4442751&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F046%2Frings.v3.skycell.1319.046.wrp.r.55796_54799.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.4326581&dec=-2.4442751&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F046%2Frings.v3.skycell.1319.046.wrp.r.55796_54799.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1319.036.wrp.g.55804_47753": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.2995761&dec=-2.5001283&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F036%2Frings.v3.skycell.1319.036.wrp.g.55804_47753.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1319.036.wrp.g.55804_48875": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.2993813&dec=-2.5002094&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F036%2Frings.v3.skycell.1319.036.wrp.g.55804_48875.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1319.036.wrp.i.55808_51811": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.2302138&dec=-2.5296812&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F036%2Frings.v3.skycell.1319.036.wrp.i.55808_51811.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1319.037.wrp.i.55808_51811": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.2302138&dec=-2.5296812&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F037%2Frings.v3.skycell.1319.037.wrp.i.55808_51811.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.2302138&dec=-2.5296812&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F037%2Frings.v3.skycell.1319.037.wrp.i.55808_51811.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1319.036.wrp.i.55808_54387": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.2297625&dec=-2.5298713&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F036%2Frings.v3.skycell.1319.036.wrp.i.55808_54387.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1319.037.wrp.i.55808_54387": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.2297625&dec=-2.5298713&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F037%2Frings.v3.skycell.1319.037.wrp.i.55808_54387.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.2297625&dec=-2.5298713&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F037%2Frings.v3.skycell.1319.037.wrp.i.55808_54387.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1319.036.wrp.i.55808_55534": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.229562&dec=-2.5299558&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F036%2Frings.v3.skycell.1319.036.wrp.i.55808_55534.fits",
+    "bytes": 149760
+  },
+  "rings.v3.skycell.1319.037.wrp.i.55808_55534": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.229562&dec=-2.5299558&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F037%2Frings.v3.skycell.1319.037.wrp.i.55808_55534.fits",
+    "error": "Command '['curl', '-fLsS', '--retry', '1', '--max-time', '12', 'https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=347.229562&dec=-2.5299558&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F037%2Frings.v3.skycell.1319.037.wrp.i.55808_55534.fits']' returned non-zero exit status 22."
+  },
+  "rings.v3.skycell.1319.029.wrp.y.55877_19583": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=346.3003399&dec=-2.971628&size=184&format=fits&red=%2Frings.v3.skycell%2F1319%2F029%2Frings.v3.skycell.1319.029.wrp.y.55877_19583.fits",
+    "bytes": 149760
+  }
+}

@@ -1,0 +1,951 @@
+{
+  "source": "https://storage.googleapis.com/asteroid-institute-public/production/rubin/mpc/obs_sbn/full/parquet/obs_sbn_X05_full.parquet?generation=1797120393723214",
+  "total_rows": 8407246,
+  "selected_time_groups": 87,
+  "selected_position_groups": 68,
+  "fetched_bytes": 185428469,
+  "checks": [
+    {
+      "visit": 2025070300615,
+      "utc": "2025-07-04T08:08:17.291",
+      "inside": false,
+      "band": "i",
+      "within_60s": 123,
+      "within_2s": 0,
+      "brightness": {
+        "same_filter": 0,
+        "with_mag": 0,
+        "expected": null,
+        "faintest": null,
+        "p95": null,
+        "as_faint": null,
+        "alternative_counts": {}
+      },
+      "nearest": [
+        {
+          "ra": 5.2293333,
+          "dec": 0.904986,
+          "seconds": 38.559,
+          "arcsec": {
+            "original_predict_new": 13022.382779974634,
+            "through_2018": 13019.433005972254,
+            "through_2019": 13022.089970020103
+          },
+          "band": "Li",
+          "mag": "22.375"
+        }
+      ],
+      "matches_90arcsec": []
+    },
+    {
+      "visit": 2025070300635,
+      "utc": "2025-07-04T08:21:20.945",
+      "inside": true,
+      "band": "i",
+      "within_60s": 230,
+      "within_2s": 104,
+      "brightness": {
+        "same_filter": 104,
+        "with_mag": 104,
+        "expected": null,
+        "faintest": 22.866,
+        "p95": 22.64645,
+        "as_faint": null,
+        "alternative_counts": {}
+      },
+      "nearest": [
+        {
+          "ra": 6.809447,
+          "dec": 6.088717,
+          "seconds": -38.285,
+          "arcsec": {
+            "original_predict_new": 6588.015416682569,
+            "through_2018": 6590.27586462742,
+            "through_2019": 6588.413759406026
+          },
+          "band": "Li",
+          "mag": "22.481"
+        }
+      ],
+      "matches_90arcsec": []
+    },
+    {
+      "visit": 2025070700614,
+      "utc": "2025-07-08T08:03:27.314",
+      "inside": true,
+      "band": "y",
+      "within_60s": 110,
+      "within_2s": 31,
+      "brightness": {
+        "same_filter": 31,
+        "with_mag": 31,
+        "expected": null,
+        "faintest": 21.601,
+        "p95": 21.445,
+        "as_faint": null,
+        "alternative_counts": {}
+      },
+      "nearest": [
+        {
+          "ra": 6.1394141,
+          "dec": 3.8064333,
+          "seconds": 0.0,
+          "arcsec": {
+            "original_predict_new": 2237.4581554531615,
+            "through_2018": 2233.73214189202,
+            "through_2019": 2237.3485659272374
+          },
+          "band": "Ly",
+          "mag": "21.387"
+        }
+      ],
+      "matches_90arcsec": []
+    },
+    {
+      "visit": 2025070700650,
+      "utc": "2025-07-08T08:29:35.825",
+      "inside": true,
+      "band": "z",
+      "within_60s": 393,
+      "within_2s": 88,
+      "brightness": {
+        "same_filter": 88,
+        "with_mag": 88,
+        "expected": null,
+        "faintest": 22.826,
+        "p95": 22.5445,
+        "as_faint": null,
+        "alternative_counts": {}
+      },
+      "nearest": [
+        {
+          "ra": 6.1415968,
+          "dec": 3.8077617,
+          "seconds": -0.001,
+          "arcsec": {
+            "original_predict_new": 2228.797979744801,
+            "through_2018": 2225.07423681062,
+            "through_2019": 2228.687617256029
+          },
+          "band": "Lz",
+          "mag": "19.838"
+        }
+      ],
+      "matches_90arcsec": []
+    },
+    {
+      "visit": 2025070800518,
+      "utc": "2025-07-09T08:22:05.010",
+      "inside": false,
+      "band": "z",
+      "within_60s": 653,
+      "within_2s": 233,
+      "brightness": {
+        "same_filter": 233,
+        "with_mag": 233,
+        "expected": null,
+        "faintest": 22.526,
+        "p95": 22.3346,
+        "as_faint": null,
+        "alternative_counts": {}
+      },
+      "nearest": [
+        {
+          "ra": 6.7031626,
+          "dec": 3.9771303,
+          "seconds": -0.001,
+          "arcsec": {
+            "original_predict_new": 1247.8113971839584,
+            "through_2018": 1248.0472215044135,
+            "through_2019": 1247.2259796393705
+          },
+          "band": "Lz",
+          "mag": "18.467"
+        }
+      ],
+      "matches_90arcsec": []
+    },
+    {
+      "visit": 2025070800523,
+      "utc": "2025-07-09T08:25:21.224",
+      "inside": true,
+      "band": "z",
+      "within_60s": 403,
+      "within_2s": 152,
+      "brightness": {
+        "same_filter": 152,
+        "with_mag": 152,
+        "expected": null,
+        "faintest": 21.877,
+        "p95": 21.69405,
+        "as_faint": null,
+        "alternative_counts": {}
+      },
+      "nearest": [
+        {
+          "ra": 6.2313037,
+          "dec": 4.1821435,
+          "seconds": 0.0,
+          "arcsec": {
+            "original_predict_new": 1166.6827022648404,
+            "through_2018": 1162.5881106833237,
+            "through_2019": 1166.899725852639
+          },
+          "band": "Lz",
+          "mag": "21.018"
+        }
+      ],
+      "matches_90arcsec": []
+    },
+    {
+      "visit": 2025070800542,
+      "utc": "2025-07-09T08:37:45.014",
+      "inside": false,
+      "band": "z",
+      "within_60s": 648,
+      "within_2s": 229,
+      "brightness": {
+        "same_filter": 229,
+        "with_mag": 229,
+        "expected": null,
+        "faintest": 22.209,
+        "p95": 21.9842,
+        "as_faint": null,
+        "alternative_counts": {}
+      },
+      "nearest": [
+        {
+          "ra": 6.2327707,
+          "dec": 4.183054,
+          "seconds": -0.001,
+          "arcsec": {
+            "original_predict_new": 1160.6569593334948,
+            "through_2018": 1156.5629449181347,
+            "through_2019": 1160.8746864661507
+          },
+          "band": "Lz",
+          "mag": "21.205"
+        }
+      ],
+      "matches_90arcsec": []
+    },
+    {
+      "visit": 2025070900608,
+      "utc": "2025-07-10T07:08:42.224",
+      "inside": true,
+      "band": "z",
+      "within_60s": 1195,
+      "within_2s": 476,
+      "brightness": {
+        "same_filter": 476,
+        "with_mag": 476,
+        "expected": null,
+        "faintest": 22.762,
+        "p95": 22.408,
+        "as_faint": null,
+        "alternative_counts": {}
+      },
+      "nearest": [
+        {
+          "ra": 6.5768028,
+          "dec": 4.3415954,
+          "seconds": -0.001,
+          "arcsec": {
+            "original_predict_new": 247.28030009326542,
+            "through_2018": 250.75051896409383,
+            "through_2019": 247.46905212803196
+          },
+          "band": "Lz",
+          "mag": "21.090"
+        }
+      ],
+      "matches_90arcsec": []
+    },
+    {
+      "visit": 2025070900656,
+      "utc": "2025-07-10T07:42:27.278",
+      "inside": true,
+      "band": "i",
+      "within_60s": 1101,
+      "within_2s": 420,
+      "brightness": {
+        "same_filter": 420,
+        "with_mag": 420,
+        "expected": null,
+        "faintest": 24.634,
+        "p95": 22.93805,
+        "as_faint": null,
+        "alternative_counts": {}
+      },
+      "nearest": [
+        {
+          "ra": 6.5822402,
+          "dec": 4.3422319,
+          "seconds": 0.0,
+          "arcsec": {
+            "original_predict_new": 260.07458999983476,
+            "through_2018": 263.6691786225779,
+            "through_2019": 260.22953823603575
+          },
+          "band": "Li",
+          "mag": "22.285"
+        }
+      ],
+      "matches_90arcsec": []
+    },
+    {
+      "visit": 2025071000604,
+      "utc": "2025-07-11T07:38:44.400",
+      "inside": false,
+      "band": "z",
+      "within_60s": 509,
+      "within_2s": 113,
+      "brightness": {
+        "same_filter": 113,
+        "with_mag": 113,
+        "expected": null,
+        "faintest": 24.228,
+        "p95": 22.3172,
+        "as_faint": null,
+        "alternative_counts": {}
+      },
+      "nearest": [
+        {
+          "ra": 6.7689568,
+          "dec": 4.2879518,
+          "seconds": 38.179,
+          "arcsec": {
+            "original_predict_new": 823.0044229806249,
+            "through_2018": 826.7866380677762,
+            "through_2019": 822.6329382408467
+          },
+          "band": "Lz",
+          "mag": "20.196"
+        }
+      ],
+      "matches_90arcsec": []
+    },
+    {
+      "visit": 2025071000605,
+      "utc": "2025-07-11T07:39:22.580",
+      "inside": true,
+      "band": "z",
+      "within_60s": 593,
+      "within_2s": 268,
+      "brightness": {
+        "same_filter": 268,
+        "with_mag": 268,
+        "expected": null,
+        "faintest": 22.565,
+        "p95": 22.383,
+        "as_faint": null,
+        "alternative_counts": {}
+      },
+      "nearest": [
+        {
+          "ra": 6.7689568,
+          "dec": 4.2879518,
+          "seconds": -0.001,
+          "arcsec": {
+            "original_predict_new": 823.005733114279,
+            "through_2018": 826.7879492650626,
+            "through_2019": 822.6342480776141
+          },
+          "band": "Lz",
+          "mag": "20.196"
+        }
+      ],
+      "matches_90arcsec": []
+    },
+    {
+      "visit": 2025071000606,
+      "utc": "2025-07-11T07:40:01.981",
+      "inside": false,
+      "band": "z",
+      "within_60s": 660,
+      "within_2s": 212,
+      "brightness": {
+        "same_filter": 212,
+        "with_mag": 212,
+        "expected": null,
+        "faintest": 22.536,
+        "p95": 22.364449999999998,
+        "as_faint": null,
+        "alternative_counts": {}
+      },
+      "nearest": [
+        {
+          "ra": 6.7689568,
+          "dec": 4.2879518,
+          "seconds": -39.402,
+          "arcsec": {
+            "original_predict_new": 823.0070863434738,
+            "through_2018": 826.7893035922284,
+            "through_2019": 822.635601000522
+          },
+          "band": "Lz",
+          "mag": "20.196"
+        }
+      ],
+      "matches_90arcsec": []
+    },
+    {
+      "visit": 2025071200632,
+      "utc": "2025-07-13T07:03:24.679",
+      "inside": true,
+      "band": "i",
+      "within_60s": 1362,
+      "within_2s": 485,
+      "brightness": {
+        "same_filter": 485,
+        "with_mag": 485,
+        "expected": null,
+        "faintest": 23.51,
+        "p95": 22.2864,
+        "as_faint": null,
+        "alternative_counts": {}
+      },
+      "nearest": [
+        {
+          "ra": 6.5703751,
+          "dec": 4.3222109,
+          "seconds": 0.0,
+          "arcsec": {
+            "original_predict_new": 182.04849624053114,
+            "through_2018": 185.79145724284703,
+            "through_2019": 182.16076273348605
+          },
+          "band": "Li",
+          "mag": "22.413"
+        }
+      ],
+      "matches_90arcsec": []
+    },
+    {
+      "visit": 2025071200680,
+      "utc": "2025-07-13T07:37:15.534",
+      "inside": true,
+      "band": "z",
+      "within_60s": 1234,
+      "within_2s": 457,
+      "brightness": {
+        "same_filter": 457,
+        "with_mag": 457,
+        "expected": null,
+        "faintest": 23.069,
+        "p95": 22.2254,
+        "as_faint": null,
+        "alternative_counts": {}
+      },
+      "nearest": [
+        {
+          "ra": 6.5733825,
+          "dec": 4.3227932,
+          "seconds": -0.001,
+          "arcsec": {
+            "original_predict_new": 190.79703587036158,
+            "through_2018": 194.60149038493978,
+            "through_2019": 190.88743875740803
+          },
+          "band": "Lz",
+          "mag": "22.300"
+        }
+      ],
+      "matches_90arcsec": []
+    },
+    {
+      "visit": 2025071800387,
+      "utc": "2025-07-19T06:45:31.806",
+      "inside": true,
+      "band": "r",
+      "within_60s": 393,
+      "within_2s": 169,
+      "brightness": {
+        "same_filter": 169,
+        "with_mag": 169,
+        "expected": 23.895411051198362,
+        "faintest": 23.866,
+        "p95": 23.3846,
+        "as_faint": 0,
+        "alternative_counts": {
+          "2017-11-15": 5,
+          "2018-09-17": 1
+        }
+      },
+      "nearest": [
+        {
+          "ra": 5.7077725,
+          "dec": 5.0029371,
+          "seconds": 39.706,
+          "arcsec": {
+            "original_predict_new": 3919.880893186829,
+            "through_2018": 3918.2306931322933,
+            "through_2019": 3920.476893018431
+          },
+          "band": "Lr",
+          "mag": "22.989"
+        }
+      ],
+      "matches_90arcsec": []
+    },
+    {
+      "visit": 2025071900531,
+      "utc": "2025-07-20T06:43:05.173",
+      "inside": true,
+      "band": "r",
+      "within_60s": 511,
+      "within_2s": 181,
+      "brightness": {
+        "same_filter": 181,
+        "with_mag": 181,
+        "expected": 23.894394777787824,
+        "faintest": 23.735,
+        "p95": 23.563,
+        "as_faint": 0,
+        "alternative_counts": {
+          "2017-11-15": 9,
+          "2018-09-17": 0
+        }
+      },
+      "nearest": [
+        {
+          "ra": 6.2532129,
+          "dec": 3.5994186,
+          "seconds": -0.001,
+          "arcsec": {
+            "original_predict_new": 2621.4667331675655,
+            "through_2018": 2618.4683125391193,
+            "through_2019": 2621.175901069682
+          },
+          "band": "Lr",
+          "mag": "23.467"
+        }
+      ],
+      "matches_90arcsec": []
+    },
+    {
+      "visit": 2025072100580,
+      "utc": "2025-07-22T08:06:04.071",
+      "inside": true,
+      "band": "r",
+      "within_60s": 603,
+      "within_2s": 312,
+      "brightness": {
+        "same_filter": 312,
+        "with_mag": 312,
+        "expected": 23.892316059035775,
+        "faintest": 23.71,
+        "p95": 23.237750000000002,
+        "as_faint": 0,
+        "alternative_counts": {
+          "2017-11-15": 5,
+          "2018-09-17": 0
+        }
+      },
+      "nearest": [
+        {
+          "ra": 7.0482333,
+          "dec": 4.8996254,
+          "seconds": -38.075,
+          "arcsec": {
+            "original_predict_new": 2964.779727275841,
+            "through_2018": 2968.5591049178247,
+            "through_2019": 2964.8810658176235
+          },
+          "band": "Lr",
+          "mag": "20.635"
+        }
+      ],
+      "matches_90arcsec": []
+    },
+    {
+      "visit": 2025072200452,
+      "utc": "2025-07-23T06:59:45.787",
+      "inside": true,
+      "band": "i",
+      "within_60s": 851,
+      "within_2s": 325,
+      "brightness": {
+        "same_filter": 325,
+        "with_mag": 325,
+        "expected": null,
+        "faintest": 22.92,
+        "p95": 22.6686,
+        "as_faint": null,
+        "alternative_counts": {}
+      },
+      "nearest": [
+        {
+          "ra": 6.5518569,
+          "dec": 4.2817981,
+          "seconds": -0.001,
+          "arcsec": {
+            "original_predict_new": 167.03769235756903,
+            "through_2018": 171.09328397942318,
+            "through_2019": 166.75485820346347
+          },
+          "band": "Li",
+          "mag": "22.483"
+        }
+      ],
+      "matches_90arcsec": []
+    },
+    {
+      "visit": 2025072200530,
+      "utc": "2025-07-23T08:07:16.888",
+      "inside": true,
+      "band": "r",
+      "within_60s": 321,
+      "within_2s": 234,
+      "brightness": {
+        "same_filter": 234,
+        "with_mag": 234,
+        "expected": 23.891313308960864,
+        "faintest": 23.397,
+        "p95": 22.950499999999998,
+        "as_faint": 0,
+        "alternative_counts": {
+          "2017-11-15": 0,
+          "2018-09-17": 0
+        }
+      },
+      "nearest": [
+        {
+          "ra": 6.5558666,
+          "dec": 4.2827811,
+          "seconds": 0.0,
+          "arcsec": {
+            "original_predict_new": 182.8003727522292,
+            "through_2018": 186.8589633376597,
+            "through_2019": 182.519295542496
+          },
+          "band": "Lr",
+          "mag": "22.884"
+        }
+      ],
+      "matches_90arcsec": []
+    },
+    {
+      "visit": 2025072300432,
+      "utc": "2025-07-24T07:11:29.580",
+      "inside": true,
+      "band": "r",
+      "within_60s": 138,
+      "within_2s": 89,
+      "brightness": {
+        "same_filter": 89,
+        "with_mag": 89,
+        "expected": 23.89035572639266,
+        "faintest": 23.695,
+        "p95": 23.4488,
+        "as_faint": 0,
+        "alternative_counts": {
+          "2017-11-15": 2,
+          "2018-09-17": 0
+        }
+      },
+      "nearest": [
+        {
+          "ra": 6.3328899,
+          "dec": 5.0098874,
+          "seconds": -39.983,
+          "arcsec": {
+            "original_predict_new": 2730.283429730151,
+            "through_2018": 2731.1559222900178,
+            "through_2019": 2730.822416754753
+          },
+          "band": "Lr",
+          "mag": "21.804"
+        }
+      ],
+      "matches_90arcsec": []
+    },
+    {
+      "visit": 2025110800149,
+      "utc": "2025-11-09T02:34:00.483",
+      "inside": false,
+      "band": "g",
+      "within_60s": 1697,
+      "within_2s": 655,
+      "brightness": {
+        "same_filter": 655,
+        "with_mag": 655,
+        "expected": null,
+        "faintest": 24.439,
+        "p95": 23.9756,
+        "as_faint": null,
+        "alternative_counts": {}
+      },
+      "nearest": [
+        {
+          "ra": 4.7157517,
+          "dec": 3.390866,
+          "seconds": 0.0,
+          "arcsec": {
+            "original_predict_new": 570.0755930813435,
+            "through_2018": 566.7242990584447,
+            "through_2019": 569.9875803536763
+          },
+          "band": "Lg",
+          "mag": "23.229"
+        }
+      ],
+      "matches_90arcsec": []
+    },
+    {
+      "visit": 2025110800150,
+      "utc": "2025-11-09T02:34:38.237",
+      "inside": false,
+      "band": "g",
+      "within_60s": 1377,
+      "within_2s": 660,
+      "brightness": {
+        "same_filter": 660,
+        "with_mag": 660,
+        "expected": null,
+        "faintest": 24.554,
+        "p95": 23.94305,
+        "as_faint": null,
+        "alternative_counts": {}
+      },
+      "nearest": [
+        {
+          "ra": 4.7157517,
+          "dec": 3.390866,
+          "seconds": -37.754,
+          "arcsec": {
+            "original_predict_new": 570.0541229862602,
+            "through_2018": 566.7028660580285,
+            "through_2019": 569.9660977727766
+          },
+          "band": "Lg",
+          "mag": "23.229"
+        }
+      ],
+      "matches_90arcsec": []
+    },
+    {
+      "visit": 2025110800153,
+      "utc": "2025-11-09T02:36:40.194",
+      "inside": true,
+      "band": "g",
+      "within_60s": 696,
+      "within_2s": 304,
+      "brightness": {
+        "same_filter": 304,
+        "with_mag": 304,
+        "expected": null,
+        "faintest": 24.787,
+        "p95": 24.427599999999998,
+        "as_faint": null,
+        "alternative_counts": {}
+      },
+      "nearest": [
+        {
+          "ra": 4.9377533,
+          "dec": 3.3411479,
+          "seconds": 37.879,
+          "arcsec": {
+            "original_predict_new": 781.0426496958996,
+            "through_2018": 781.7541631526126,
+            "through_2019": 780.3981409417089
+          },
+          "band": "Lg",
+          "mag": "23.904"
+        }
+      ],
+      "matches_90arcsec": []
+    },
+    {
+      "visit": 2025110800154,
+      "utc": "2025-11-09T02:37:18.074",
+      "inside": true,
+      "band": "g",
+      "within_60s": 685,
+      "within_2s": 324,
+      "brightness": {
+        "same_filter": 324,
+        "with_mag": 324,
+        "expected": null,
+        "faintest": 24.779,
+        "p95": 24.513849999999998,
+        "as_faint": null,
+        "alternative_counts": {}
+      },
+      "nearest": [
+        {
+          "ra": 4.9377533,
+          "dec": 3.3411479,
+          "seconds": -0.001,
+          "arcsec": {
+            "original_predict_new": 781.0469008561835,
+            "through_2018": 781.758528144547,
+            "through_2019": 780.4023887005841
+          },
+          "band": "Lg",
+          "mag": "23.904"
+        }
+      ],
+      "matches_90arcsec": []
+    },
+    {
+      "visit": 2025110800159,
+      "utc": "2025-11-09T02:40:36.241",
+      "inside": true,
+      "band": "g",
+      "within_60s": 980,
+      "within_2s": 442,
+      "brightness": {
+        "same_filter": 442,
+        "with_mag": 442,
+        "expected": null,
+        "faintest": 24.749,
+        "p95": 24.026600000000002,
+        "as_faint": null,
+        "alternative_counts": {}
+      },
+      "nearest": [
+        {
+          "ra": 4.7385834,
+          "dec": 3.4735337,
+          "seconds": 0.0,
+          "arcsec": {
+            "original_predict_new": 304.45922238632915,
+            "through_2018": 300.68138232747395,
+            "through_2019": 304.61849698230867
+          },
+          "band": "Lg",
+          "mag": "23.136"
+        }
+      ],
+      "matches_90arcsec": []
+    },
+    {
+      "visit": 2025110800160,
+      "utc": "2025-11-09T02:41:14.095",
+      "inside": true,
+      "band": "g",
+      "within_60s": 1207,
+      "within_2s": 430,
+      "brightness": {
+        "same_filter": 430,
+        "with_mag": 430,
+        "expected": null,
+        "faintest": 24.699,
+        "p95": 24.00285,
+        "as_faint": null,
+        "alternative_counts": {}
+      },
+      "nearest": [
+        {
+          "ra": 4.7385834,
+          "dec": 3.4735337,
+          "seconds": -37.854,
+          "arcsec": {
+            "original_predict_new": 304.4350794786159,
+            "through_2018": 300.6572447068493,
+            "through_2019": 304.59434936048586
+          },
+          "band": "Lg",
+          "mag": "23.136"
+        }
+      ],
+      "matches_90arcsec": []
+    },
+    {
+      "visit": 2026062800786,
+      "utc": "2026-06-29T09:34:32.764",
+      "inside": false,
+      "band": "z",
+      "within_60s": 0,
+      "within_2s": 0,
+      "brightness": {
+        "same_filter": 0,
+        "with_mag": 0,
+        "expected": null,
+        "faintest": null,
+        "p95": null,
+        "as_faint": null,
+        "alternative_counts": {}
+      },
+      "nearest": [],
+      "matches_90arcsec": []
+    },
+    {
+      "visit": 2026062800808,
+      "utc": "2026-06-29T09:53:31.096",
+      "inside": false,
+      "band": "i",
+      "within_60s": 0,
+      "within_2s": 0,
+      "brightness": {
+        "same_filter": 0,
+        "with_mag": 0,
+        "expected": null,
+        "faintest": null,
+        "p95": null,
+        "as_faint": null,
+        "alternative_counts": {}
+      },
+      "nearest": [],
+      "matches_90arcsec": []
+    },
+    {
+      "visit": 2026062800836,
+      "utc": "2026-06-29T10:25:25.434",
+      "inside": true,
+      "band": "i",
+      "within_60s": 0,
+      "within_2s": 0,
+      "brightness": {
+        "same_filter": 0,
+        "with_mag": 0,
+        "expected": null,
+        "faintest": null,
+        "p95": null,
+        "as_faint": null,
+        "alternative_counts": {}
+      },
+      "nearest": [],
+      "matches_90arcsec": []
+    },
+    {
+      "visit": 2026062800838,
+      "utc": "2026-06-29T10:26:57.583",
+      "inside": false,
+      "band": "i",
+      "within_60s": 0,
+      "within_2s": 0,
+      "brightness": {
+        "same_filter": 0,
+        "with_mag": 0,
+        "expected": null,
+        "faintest": null,
+        "p95": null,
+        "as_faint": null,
+        "alternative_counts": {}
+      },
+      "nearest": [],
+      "matches_90arcsec": []
+    },
+    {
+      "visit": 2026062800839,
+      "utc": "2026-06-29T10:27:39.986",
+      "inside": true,
+      "band": "i",
+      "within_60s": 0,
+      "within_2s": 0,
+      "brightness": {
+        "same_filter": 0,
+        "with_mag": 0,
+        "expected": null,
+        "faintest": null,
+        "p95": null,
+        "as_faint": null,
+        "alternative_counts": {}
+      },
+      "nearest": [],
+      "matches_90arcsec": []
+    }
+  ]
+}

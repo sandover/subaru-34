@@ -13,7 +13,17 @@ Subaru took the original images. COIAS contributors reported the moving points. 
 | 23 July 2015 | H495294 | 4 |
 | 7 September 2016 | H489648 | 2 |
 
-On 13 December 2026 the Minor Planet Center (MPC) listed [all 14 measurements](data/subaru.json) as isolated and returned no designation. Another team may already know this object or have proposed the same link. **Subaru 34** refers to entry 34 in my search. It has no official standing. This release documents my analysis. Formal discovery credit remains open. The brightness lets us estimate a range of sizes. We lack direct measurements of diameter and shape, and the evidence cannot establish dwarf planet status.
+On [13 December](data/subaru.json) and [14 December 2026](validation/wamo_2026-12-14.txt), the Minor Planet Center (MPC) listed all 14 measurements as isolated and returned no designation. Another team may already know this object or have proposed the same link. **Subaru 34** refers to entry 34 in my search. It has no official standing. This release documents my analysis. Formal discovery credit remains open. The brightness lets us estimate a range of sizes. We lack direct measurements of diameter and shape, and the evidence cannot establish dwarf planet status.
+
+## Could this be a known object?
+
+I found **no matching orbit** in the [catalog searches](validation/search2_catalogs_summary.md). I also compared the proposed path directly with [15,655 measurements of 465 known objects](validation/checks/README.md). None matched. An object with only a few nights of observations can have an unreliable catalog orbit. In a test with 170 such objects, the search missed two known identities. A prior discovery remains possible.
+
+The [search of 8.88 million isolated measurements](validation/search1_itf_summary.md) recovered the four original groups and found no fifth group. [Earlier photographs](validation/archive/README.md) cover the predicted location as far back as 2002, but the images lack the sensitivity to settle the question.
+
+## What would convince me?
+
+**Find the point again where the orbit predicts it should move.** Five Rubin exposures from July 2025 could show it crossing 86 arcseconds of sky in five days. The [prediction and test procedure](rubin/README.md) record where to look before examining the pixels. Four November exposures offer a separate check. I have tested the procedure on simulated images only.
 
 ## A possible encounter with Neptune
 
@@ -27,9 +37,9 @@ On 13 December 2026 the Minor Planet Center (MPC) listed [all 14 measurements](d
 | [How unusual is this orbit?](population/README.md) | Of 8,482 comparable JPL catalog orbits, 32 fell within our broad limits for size, shape and tilt. The count depends on those limits and where surveys looked. |
 | [How large might it be?](size/README.md) | The brightness suggests a diameter of 110 km if the red geometric albedo is 0.10. A darker surface could imply 156 km and a brighter one 78 km. |
 
-Two calculations agree on the predicted pass. Both depend on the proposed link. A sighting on a new night, at a position we predict before inspecting the image, would test that link.
+Two calculations agree on the predicted pass. Both depend on the proposed link. In a [century of simulated encounters](encounters/README.md), eight catalog orbits come closer. Observations of each span at most 29 days, so their future paths remain uncertain.
 
-## A prediction we can check
+## A possible sighting in 2012
 
 ![Four CFHT exposures from July 2012 with circles marking the orbit prediction](figures/cfht.png)
 
@@ -54,7 +64,6 @@ The September pair matters. A nearby star complicates one measurement, and I use
 - [Methods and failure tests](METHODS.md) explain how I chose the points and where a false match could enter.
 - [Sky positions](data/positions.csv) and [22 detector downloads](data/images.csv) let others check the measurements.
 - [Orbit results](results/orbit.json) include the position and velocity of the candidate and the error at each observation.
-- [First validation pass](validation/search1_itf_summary.md) searched the Minor Planet Center's full Isolated Tracklet File (8,875,325 observations, 14 December 2026) and found no fifth tracklet for this orbit. A [catalog cross-match](validation/search2_catalogs_summary.md) against all 1,599,614 designated objects in MPCORB and the 1,257 objects in OSSOS VII found no prior designation. These are scoped negatives. They rule out an existing designation under another name in the catalogs checked. They do not prove the object is real. On 14 December 2026 the MPC still listed all 14 Subaru measurements as isolated, with no designation.
 
 To repeat the fits from the table, use Python 3.14 in a fresh environment.
 
@@ -75,6 +84,6 @@ The [size estimate](size/README.md) uses the base environment above. For the [ca
 python -m pip install -r requirements-analysis.txt
 ```
 
-[Version 1.0.0](https://github.com/sandover/subaru-34/releases/tag/v1.0.0) preserves the original claim. Version 1.1.0 adds these analyses using the same observations.
+[Version 1.0.0](https://github.com/sandover/subaru-34/releases/tag/v1.0.0) preserves the original claim. Version 1.1.0 adds the size, population and gravity analyses. The current branch also includes the catalog tests, earlier image checks and Rubin forecast.
 
 **Citation** · Harvey, Brandon (2026). *Subaru 34 · A candidate world beyond Neptune*. [Evidence release 1.1.0](https://github.com/sandover/subaru-34/releases/tag/v1.1.0).

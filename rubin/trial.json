@@ -1,0 +1,22 @@
+{
+  "blank": {
+    "trials": 250,
+    "passed": 0,
+    "within_04_arcsec": null
+  },
+  "23.56": {
+    "trials": 250,
+    "passed": 250,
+    "within_04_arcsec": 249
+  },
+  "23.89": {
+    "trials": 250,
+    "passed": 249,
+    "within_04_arcsec": 249
+  },
+  "24.39": {
+    "trials": 250,
+    "passed": 146,
+    "within_04_arcsec": 146
+  }
+}

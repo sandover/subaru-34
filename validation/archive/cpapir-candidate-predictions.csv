@@ -1,0 +1,2 @@
+image,camera,index_utc,station,filter,seconds,ra_deg,dec_deg,sigma_minor_arcsec,sigma_major_arcsec,max_alternate_shift_arcsec,screen_radius_arcsec,through_2019_ra,through_2019_dec,through_2018_ra,through_2018_dec,original_predict_new_ra,original_predict_new_dec
+C060913_MBDS2_366scan28_J_SCIRED,CPAPIR,2006-09-14T05:33:33.998400,807,J,97.416,341.5421456,-4.5122951,0.287118,3.3717859,4.6649308,15.2802884,341.5422689,-4.5121171,341.5408895,-4.5126285,341.5421119,-4.5123048
