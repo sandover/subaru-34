@@ -54,6 +54,7 @@ The September pair matters. A nearby star complicates one measurement, and I use
 - [Methods and failure tests](METHODS.md) explain how I chose the points and where a false match could enter.
 - [Sky positions](data/positions.csv) and [22 detector downloads](data/images.csv) let others check the measurements.
 - [Orbit results](results/orbit.json) include the position and velocity of the candidate and the error at each observation.
+- [First validation pass](validation/search1_itf_summary.md) searched the Minor Planet Center's full Isolated Tracklet File (8,875,325 observations, 14 December 2026) and found no fifth tracklet for this orbit. A [catalog cross-match](validation/search2_catalogs_summary.md) against all 1,599,614 designated objects in MPCORB and the 1,257 objects in OSSOS VII found no prior designation. These are scoped negatives. They rule out an existing designation under another name in the catalogs checked. They do not prove the object is real. On 14 December 2026 the MPC still listed all 14 Subaru measurements as isolated, with no designation.
 
 To repeat the fits from the table, use Python 3.14 in a fresh environment.
 
