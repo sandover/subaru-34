@@ -2,13 +2,36 @@
 
 **Brandon Harvey · First published 13 December 2026 · Updated 14 December 2026 · Proposed linkage, awaiting independent review**
 
-I propose that four Subaru Hyper Suprime-Cam tracklets reported through COIAS (H495293, H430117, H495294 and H489648; 14 positions in 2015–16) belong to one trans-Neptunian object. Searching where the Subaru-based orbit pointed, I found seven more positions in archival DECam images from 2017–21. The fit to these 21 positions on 11 nights gives the barycentric elements below, with the object 41.99 au from the Sun on 17 September 2018. A possible CFHT detection from 18 July 2012 lies outside the fit.
+Can one orbit explain a faint point of light on 11 nights over six years? Four short sequences of Subaru observations and seven later positions from Chile fit an orbit beyond Neptune. Four possible sightings in Hawaii from 2012 would extend the span to nine years. I left them out of the fit.
+
+![Six fields from 2012 to 2021 with predicted positions and measured centers](figures/guide.png)
+
+*Each panel shows a different patch of sky around the measured position. Cyan rings mark the orbit prediction and gold ticks mark the measured center. The bright neighbor near D5 complicates that measurement. The fit uses all five Chilean nights shown here. Only C1 tests an earlier year.* [Without markers](figures/fields.png) · [Exposures and processing](REVIEW.md)
+
+[Download fit positions](astrometry/primary.psv) · [Check the evidence](REVIEW.md) · [Plan a follow-up](FOLLOWUP.md)
+
+## Independent verification
+
+Use Python 3.13 from the repository root. After installation the check runs offline.
+
+```sh
+python3.13 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+python verify.py
+```
+
+About 40 seconds. The 21-position fit should give maximum errors of 0.203″ for Subaru and 0.274″ for CFHT. The code repeats four orbit fits from positions. Timings come from one local run. The check verifies [input hashes](SHA256SUMS) and leaves the original detector measurements untouched.
+
+## Orbit and uncertainty
+
+I propose that four Subaru Hyper Suprime-Cam tracklets (short sequences of positions) reported through COIAS (H495293, H430117, H495294 and H489648; 14 positions in 2015–16) belong to one trans-Neptunian object. Searching where the Subaru-based orbit pointed, I found seven more positions in archival DECam images from 2017–21. The fit to these 21 positions on 11 nights gives the barycentric elements below, with the object 41.99 au from the Sun on 17 September 2018. A possible CFHT detection from 18 July 2012 lies outside the fit.
 
 | a (au) | e | q (au) | i | Period | H_r |
 |---:|---:|---:|---:|---:|---:|
 | 58.69 | 0.475 | 30.84 | 4.46° | 449 yr | 7.71 |
 
-The largest residual among the 14 Subaru positions is 0.20″. The held-out CFHT positions fall within 0.27″ of the prediction. [Orbit results](results/orbit.json) · [Elements in both frames](population/README.md)
+The largest residual (angular error) among the 14 Subaru positions is 0.20″. The held-out CFHT positions fall within 0.275″ of the prediction. [Orbit results](results/orbit.json) · [Elements in both frames](population/README.md)
 
 Subaru took the original images, and COIAS contributors reported the moving sources. My contribution is the proposed linkage, the archival search and the orbit analysis. I used OpenAI Codex to help search the archives, write and run the analysis, and prepare this record. On [13 December](data/subaru.json) and [14 December 2026](validation/wamo_2026-12-14.txt) the Minor Planet Center (MPC) listed all 14 Subaru positions as isolated, with no designation. Another team may already have linked these tracklets.
 
@@ -32,6 +55,8 @@ I submitted only the four CFHT measurements to the MPC. I have not submitted the
 [All positions](data/positions.csv) · [Detector downloads](data/images.csv) · [Timeline and MPC filing](cfht/TIMELINE.md) · [Methods](METHODS.md)
 
 ## Selection and its limits
+
+In a [repeat with one exposure per night](REVIEW.md), 193 of 5,000 randomized sets of sky patches predicted the Subaru positions at least as closely as the target. This comparison starts at the measured locations and omits the initial search.
 
 The Subaru tracklets alone do not determine a bound orbit, so the DECam positions carry the distance and the orbit shape. I chose where to look in the DECam images using the Subaru-based prediction, and that choice gives every cross-telescope test a head start:
 
@@ -73,7 +98,7 @@ Five Rubin r-band visits from 19–24 July 2025 should show the object moving 86
 
 ## Reproduce the fits
 
-These steps reproduce the reference output with Python 3.15 and the pinned packages in requirements.txt.
+These steps reproduce the reference output with Python 3.13 and the pinned packages in requirements.txt.
 
 ```sh
 python3 -m venv .venv
