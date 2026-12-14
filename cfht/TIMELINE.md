@@ -21,7 +21,7 @@ We used the Subaru trail to choose where to search in Chile. Agreement across te
 
 ## The best fresh tests
 
-- **Subaru, 18 September 2014.** Seek raw visit 6428 on detector 9, 21 minutes before the point in visit 6436. The released detector catalog rules out the planned six-image September 22 test. No listed chip covers the October 1 forecast.
+- **Subaru, September 2014.** We recovered four [detector 9 images](https://github.com/sandover/subaru-34/tree/main/hsc-2014) from an earlier release. Subaru flags both predicted locations in all four as NO_DATA. They cannot establish motion. The October 1 forecast misses the listed PDR3 chips.
 - **Rubin, July 2025.** Five red exposures could show 86″ of motion over five days. Check the two early and three late exposures separately. Save November for a second test. We lack the images.
 
 One arcsecond (″) spans 1/3,600 of a degree. One arcminute spans 60 arcseconds. A point that stays put while the forecast moves suggests a background source. A blank image only counts against the orbit if the detector covers the prediction and recovers artificial points at the expected brightness.

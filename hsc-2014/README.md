@@ -23,15 +23,22 @@ The original forecast assumed 09:58:23 UTC. The image header records the midpoin
 
 The [Canadian archive index](camera.json) suggested 19 possible exposures. Subaru's [detector corners](detectors.csv) put only one prediction inside a listed chip across 22 visits. The revised Deep image request returned 62 cutouts across several years. Five match the 2014 list. Visits 6428, 6444, 7194 and 7262 have no finite variance anywhere in their cutouts. No October visit appears. The catalog rules out the planned September 22 six-image test in this release.
 
-**The missing detector could hold a second exposure.** Subaru lists 103 science chips per visit and omits number 9 throughout. Four [estimates of its location](missing.csv) place both forecasts on that chip for visits 6426, 6428, 6444, 7184, 7186, 7252 and 7254. None places October's target on it. These estimates use neighboring detector corners and camera symmetry. They cannot establish image quality.
+## Correction · We recovered the detector files on December 14
 
-[Subaru's instrument log](https://subarutelescope.org/Instruments/HSC/hsc_ccd_anomaly.html) records saturation in channels 1 and 2 by September 2014. It lists problems in channels 3 and 4 starting in 2017. Prioritize raw visit 6428, roughly 21 minutes before 6436. Check the channel and calibration first. Visit 6444 lies close to the boundary between halves. Only another exposure can test the roughly one arcsecond of predicted motion on either side of 6436. [NAOJ announced a temporary suspension of the SMOKA raw archive](https://www.adc.nao.ac.jp/) on December 1, 2026.
+We previously inferred that the missing chip could record the object 21 minutes earlier. **That inference was wrong.** We assumed that the [instrument log's channel numbers](https://subarutelescope.org/Instruments/HSC/hsc_ccd_anomaly.html) mapped directly onto the processed image from left to right. The [preview of 6428](https://hsc-release.mtk.nao.ac.jp/archive/filetree/pdr2_dud/00991/HSC-Y/thumbs/flattened-0006428-009.png) shows stars on the left and a blank right half. The forecast falls on the right, near column 1597 of 2048. The image quality flags settle the question for this file.
 
-### Which part of detector 9?
+PDR3 omits chip 9 from all 22 visits. The earlier PDR2 archive retains individual full-resolution images in the parent corr directory even when the sky tile lacks a calibrated copy. [Our earlier reconstruction](missing.csv) correctly suggested where the chip lay. We now use each file's own sky coordinates and mask. The files contain processed detector data. The raw electronics readout could answer a different question about the original failure.
 
-The [camera model](https://github.com/lsst/obs_subaru/blob/main/hsc/camera/camera.py#L242-L283) gives chips 8, 9 and 15 nearly identical orientations. The [amplifier map](https://github.com/lsst/obs_subaru/blob/main/hsc/camera/1_47.fits) and [raw header example](https://subarutelescope.org/Instruments/HSC/hsc_header_v1.txt) put channels 1 and 2 at low detector x. The catalog corners on adjacent chips put low x toward the south. This suggests that the southern half suffered saturation.
+| UTC date | Visit and PDR2 download | What the quality flags show near the main forecast |
+|---|---|---|
+| Sep 18 | [6428](https://hsc-release.mtk.nao.ac.jp/archive/filetree/pdr2_dud/00991/HSC-Y/corr/CORR-0006428-009.fits) | All 441 pixels carry BAD, INTRP and NO_DATA. Software filled in the values. |
+| Sep 18 | [6444](https://hsc-release.mtk.nao.ac.jp/archive/filetree/pdr2_dud/00991/HSC-Y/corr/CORR-0006444-009.fits) | All 441 carry NO_DATA. 399 also carry BAD and INTRP. |
+| Sep 22 | [7186](https://hsc-release.mtk.nao.ac.jp/archive/filetree/pdr2_dud/00995/HSC-R/corr/CORR-0007186-009.fits) | All 441 carry NO_DATA. None carry BAD or INTRP. |
+| Sep 22 | [7254](https://hsc-release.mtk.nao.ac.jp/archive/filetree/pdr2_dud/00995/HSC-I/corr/CORR-0007254-009.fits) | All 441 carry NO_DATA. None carry BAD or INTRP. |
 
-Across four estimates and two forecasts, 6428 lands 77–79% of the way from south to north, in channel 4. Look for [detector 009, identifier 1_47](https://subarutelescope.org/Instruments/HSC/ccd.html) in visit 6428 (expected raw frame HSCA00642947). For 6444 the estimate spans 49.6–51.9%. Visits 7186 and 7254 land around 37–40%, likely on saturated channel 2. Verify the actual orientation and masks in the raw files before interpreting brightness.
+The table uses 21 × 21 pixel boxes. We repeated the check for both forecasts and expanded each box to 61 and 129 pixels per side. [Every box](chip9.csv) carries NO_DATA throughout. We count no brightness measurement or evidence of absence. For September 22, require a documented explanation of the flags and independent calibration before testing any apparent light.
+
+Download the four files with an HSC account. From this folder run `python3 chip9.py /path/to/downloads` and compare the output with [chip9.csv](chip9.csv). [SHA-256 hashes](chip9.sha256) identify our copies. To check the frame ID use `SELECT frame_id FROM pdr2_dud.frame WHERE visit=6428 AND ccd=9` on PDR2. The result is HSCA00642947.
 
 ## Reproduce the checks
 
