@@ -1,0 +1,194 @@
+[
+  {
+    "file": "1549790p03.fits.fz",
+    "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1549790p.fits.fz?cutout=%5B4%5D",
+    "utc": "2012-07-18T10:45:35.612",
+    "jd": 2456126.948328848,
+    "nominal_offset_seconds": 0.6124600339077801,
+    "header": {
+      "DATE-OBS": "2012-07-18",
+      "MJD-OBS": 56126.4464764,
+      "UTC-OBS": "10:42:55.56",
+      "EXPTIME": 320.103,
+      "RUNID": "12BF03",
+      "PI_NAME": "Florence Durret",
+      "OBSERVER": "QSO Team",
+      "OBJECT": "RXCJ 2315-0222",
+      "INSTRUME": "MegaPrime",
+      "TELESCOP": "CFHT 3.6m"
+    },
+    "position_deg": [
+      349.073943652168,
+      -1.848110525095595
+    ],
+    "measured": false
+  },
+  {
+    "file": "1549791p04.fits.fz",
+    "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1549791p.fits.fz?cutout=%5B5%5D",
+    "utc": "2012-07-18T10:51:43.567",
+    "jd": 2456126.9525875803,
+    "nominal_offset_seconds": 0.5669200704371491,
+    "header": {
+      "DATE-OBS": "2012-07-18",
+      "MJD-OBS": 56126.4507353,
+      "UTC-OBS": "10:49:03.53",
+      "EXPTIME": 320.074,
+      "RUNID": "12BF03",
+      "PI_NAME": "Florence Durret",
+      "OBSERVER": "QSO Team",
+      "OBJECT": "RXCJ 2315-0222",
+      "INSTRUME": "MegaPrime",
+      "TELESCOP": "CFHT 3.6m"
+    },
+    "position_deg": [
+      349.0739030569855,
+      -1.848124655257894
+    ],
+    "measured": false
+  },
+  {
+    "file": "1549792p05.fits.fz",
+    "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1549792p.fits.fz?cutout=%5B6%5D",
+    "utc": "2012-07-18T10:57:51.744",
+    "jd": 2456126.9568488915,
+    "nominal_offset_seconds": 0.7442397999671613,
+    "header": {
+      "DATE-OBS": "2012-07-18",
+      "MJD-OBS": 56126.4549966,
+      "UTC-OBS": "10:55:11.71",
+      "EXPTIME": 320.076,
+      "RUNID": "12BF03",
+      "PI_NAME": "Florence Durret",
+      "OBSERVER": "QSO Team",
+      "OBJECT": "RXCJ 2315-0222",
+      "INSTRUME": "MegaPrime",
+      "TELESCOP": "CFHT 3.6m"
+    },
+    "position_deg": [
+      349.0738624301044,
+      -1.848138786928306
+    ],
+    "measured": false
+  },
+  {
+    "file": "1549796p02.fits.fz",
+    "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1549796p.fits.fz?cutout=%5B3%5D",
+    "utc": "2012-07-18T11:24:16.624",
+    "jd": 2456126.9751924034,
+    "nominal_offset_seconds": 0.6236397913939484,
+    "header": {
+      "DATE-OBS": "2012-07-18",
+      "MJD-OBS": 56126.4733401,
+      "UTC-OBS": "11:21:36.58",
+      "EXPTIME": 320.078,
+      "RUNID": "12BF03",
+      "PI_NAME": "Florence Durret",
+      "OBSERVER": "QSO Team",
+      "OBJECT": "RXCJ 2315-0222",
+      "INSTRUME": "MegaPrime",
+      "TELESCOP": "CFHT 3.6m"
+    },
+    "position_deg": [
+      349.0736871028995,
+      -1.8481996696780154
+    ],
+    "measured": false
+  },
+  {
+    "file": "1549798p03.fits.fz",
+    "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1549798p.fits.fz?cutout=%5B4%5D",
+    "utc": "2012-07-18T11:39:03.390",
+    "jd": 2456126.9854558976,
+    "nominal_offset_seconds": 0.38953981662395165,
+    "header": {
+      "DATE-OBS": "2012-07-18",
+      "MJD-OBS": 56126.4836036,
+      "UTC-OBS": "11:36:23.35",
+      "EXPTIME": 320.077,
+      "RUNID": "12BF03",
+      "PI_NAME": "Florence Durret",
+      "OBSERVER": "QSO Team",
+      "OBJECT": "RXCJ 2315-0222",
+      "INSTRUME": "MegaPrime",
+      "TELESCOP": "CFHT 3.6m"
+    },
+    "position_deg": [
+      349.07359347843095,
+      -1.848252766228451
+    ],
+    "measured": true
+  },
+  {
+    "file": "1549799p04.fits.fz",
+    "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1549799p.fits.fz?cutout=%5B5%5D",
+    "utc": "2012-07-18T11:45:11.463",
+    "jd": 2456126.9897160106,
+    "nominal_offset_seconds": 0.4633200797693249,
+    "header": {
+      "DATE-OBS": "2012-07-18",
+      "MJD-OBS": 56126.4878638,
+      "UTC-OBS": "11:42:31.43",
+      "EXPTIME": 320.062,
+      "RUNID": "12BF03",
+      "PI_NAME": "Florence Durret",
+      "OBSERVER": "QSO Team",
+      "OBJECT": "RXCJ 2315-0222",
+      "INSTRUME": "MegaPrime",
+      "TELESCOP": "CFHT 3.6m"
+    },
+    "position_deg": [
+      349.0735481889414,
+      -1.8482611163336125
+    ],
+    "measured": true
+  },
+  {
+    "file": "1549800p05.fits.fz",
+    "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1549800p.fits.fz?cutout=%5B6%5D",
+    "utc": "2012-07-18T11:51:26.226",
+    "jd": 2456126.9940535454,
+    "nominal_offset_seconds": 0.22632027791527065,
+    "header": {
+      "DATE-OBS": "2012-07-18",
+      "MJD-OBS": 56126.4922013,
+      "UTC-OBS": "11:48:46.19",
+      "EXPTIME": 320.068,
+      "RUNID": "12BF03",
+      "PI_NAME": "Florence Durret",
+      "OBSERVER": "QSO Team",
+      "OBJECT": "RXCJ 2315-0222",
+      "INSTRUME": "MegaPrime",
+      "TELESCOP": "CFHT 3.6m"
+    },
+    "position_deg": [
+      349.07351659051125,
+      -1.8482990995837307
+    ],
+    "measured": true
+  },
+  {
+    "file": "1549806p02.fits.fz",
+    "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1549806p.fits.fz?cutout=%5B3%5D",
+    "utc": "2012-07-18T12:26:56.683",
+    "jd": 2456127.0187116107,
+    "nominal_offset_seconds": 0.6831598957479201,
+    "header": {
+      "DATE-OBS": "2012-07-18",
+      "MJD-OBS": 56126.5168594,
+      "UTC-OBS": "12:24:16.66",
+      "EXPTIME": 320.062,
+      "RUNID": "12BF03",
+      "PI_NAME": "Florence Durret",
+      "OBSERVER": "QSO Team",
+      "OBJECT": "RXCJ 2315-0222",
+      "INSTRUME": "MegaPrime",
+      "TELESCOP": "CFHT 3.6m"
+    },
+    "position_deg": [
+      349.07329870554594,
+      -1.8484041959062627
+    ],
+    "measured": true
+  }
+]

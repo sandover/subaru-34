@@ -1,0 +1,226 @@
+{
+  "1549790p03.fits.fz": {
+    "image": "",
+    "extension": "1549790p03.fits.fz",
+    "x": "1699.1",
+    "y": "200.7",
+    "index_utc": "2012-07-18 10:45:35",
+    "filter": "G.MP9401",
+    "seconds": "320",
+    "ra": "349.075741",
+    "dec": "-1.847448",
+    "target": "RXCJ 2315-0222",
+    "camera": "CFHT/MegaCam",
+    "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1549790p.fits.fz?cutout=%5B4%5D",
+    "station": "568",
+    "midpoint": "2012-07-18T10:45:35.000",
+    "combined": [
+      349.073943652168,
+      -1.848110525095595
+    ],
+    "through_2019": [
+      349.07395757848855,
+      -1.8480506470692333
+    ],
+    "through_2018": [
+      349.0737197792236,
+      -1.8481469525137528
+    ]
+  },
+  "1549791p04.fits.fz": {
+    "image": "",
+    "extension": "1549791p04.fits.fz",
+    "x": "1870.8",
+    "y": "1496.2",
+    "index_utc": "2012-07-18 10:51:43",
+    "filter": "G.MP9401",
+    "seconds": "320",
+    "ra": "349.075701",
+    "dec": "-1.847462",
+    "target": "RXCJ 2315-0222",
+    "camera": "CFHT/MegaCam",
+    "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1549791p.fits.fz?cutout=%5B5%5D",
+    "station": "568",
+    "midpoint": "2012-07-18T10:51:43.000",
+    "combined": [
+      349.0739030569855,
+      -1.848124655257894
+    ],
+    "through_2019": [
+      349.07391698397606,
+      -1.8480647770949306
+    ],
+    "through_2018": [
+      349.0736791818123,
+      -1.8481610835149276
+    ]
+  },
+  "1549792p05.fits.fz": {
+    "image": "",
+    "extension": "1549792p05.fits.fz",
+    "x": "1409.2",
+    "y": "2772.6",
+    "index_utc": "2012-07-18 10:57:51",
+    "filter": "G.MP9401",
+    "seconds": "320",
+    "ra": "349.075662",
+    "dec": "-1.847476",
+    "target": "RXCJ 2315-0222",
+    "camera": "CFHT/MegaCam",
+    "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1549792p.fits.fz?cutout=%5B6%5D",
+    "station": "568",
+    "midpoint": "2012-07-18T10:57:51.000",
+    "combined": [
+      349.0738624301044,
+      -1.848138786928306
+    ],
+    "through_2019": [
+      349.0738763577654,
+      -1.8480789086287517
+    ],
+    "through_2018": [
+      349.07363855270063,
+      -1.848175216024278
+    ]
+  },
+  "1549796p02.fits.fz": {
+    "image": "",
+    "extension": "1549796p02.fits.fz",
+    "x": "1495.6",
+    "y": "841.8",
+    "index_utc": "2012-07-18 11:24:16",
+    "filter": "G.MP9401",
+    "seconds": "320",
+    "ra": "349.075491",
+    "dec": "-1.847537",
+    "target": "RXCJ 2315-0222",
+    "camera": "CFHT/MegaCam",
+    "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1549796p.fits.fz?cutout=%5B3%5D",
+    "station": "568",
+    "midpoint": "2012-07-18T11:24:16.000",
+    "combined": [
+      349.0736871028995,
+      -1.8481996696780154
+    ],
+    "through_2019": [
+      349.07370103345283,
+      -1.8481397907903083
+    ],
+    "through_2018": [
+      349.07346321586994,
+      -1.8482361023880338
+    ]
+  },
+  "1549798p03.fits.fz": {
+    "image": "",
+    "extension": "1549798p03.fits.fz",
+    "x": "1694.3",
+    "y": "205.1",
+    "index_utc": "2012-07-18 11:39:03",
+    "filter": "R.MP9601",
+    "seconds": "320",
+    "ra": "349.075395",
+    "dec": "-1.847571",
+    "target": "RXCJ 2315-0222",
+    "camera": "CFHT/MegaCam",
+    "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1549798p.fits.fz?cutout=%5B4%5D",
+    "station": "568",
+    "midpoint": "2012-07-18T11:39:03.000",
+    "combined": [
+      349.07358875810735,
+      -1.8482337524016828
+    ],
+    "through_2019": [
+      349.0736026902824,
+      -1.8481738731849593
+    ],
+    "through_2018": [
+      349.0733648656789,
+      -1.848270187134652
+    ]
+  },
+  "1549799p04.fits.fz": {
+    "image": "",
+    "extension": "1549799p04.fits.fz",
+    "x": "1865.3",
+    "y": "1500.3",
+    "index_utc": "2012-07-18 11:45:11",
+    "filter": "R.MP9601",
+    "seconds": "320",
+    "ra": "349.075355",
+    "dec": "-1.847585",
+    "target": "RXCJ 2315-0222",
+    "camera": "CFHT/MegaCam",
+    "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1549799p.fits.fz?cutout=%5B5%5D",
+    "station": "568",
+    "midpoint": "2012-07-18T11:45:11.000",
+    "combined": [
+      349.0735479122137,
+      -1.8482478950240053
+    ],
+    "through_2019": [
+      349.0735618450622,
+      -1.8481880156708097
+    ],
+    "through_2018": [
+      349.07332401754303,
+      -1.8482843305963497
+    ]
+  },
+  "1549800p05.fits.fz": {
+    "image": "",
+    "extension": "1549800p05.fits.fz",
+    "x": "1398.9",
+    "y": "2776.7",
+    "index_utc": "2012-07-18 11:51:26",
+    "filter": "R.MP9601",
+    "seconds": "320",
+    "ra": "349.075315",
+    "dec": "-1.847600",
+    "target": "RXCJ 2315-0222",
+    "camera": "CFHT/MegaCam",
+    "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1549800p.fits.fz?cutout=%5B6%5D",
+    "station": "568",
+    "midpoint": "2012-07-18T11:51:26.000",
+    "combined": [
+      349.0735062638308,
+      -1.8482623080413838
+    ],
+    "through_2019": [
+      349.07352019736595,
+      -1.8482024285491394
+    ],
+    "through_2018": [
+      349.07328236687385,
+      -1.848298744469121
+    ]
+  },
+  "1549806p02.fits.fz": {
+    "image": "",
+    "extension": "1549806p02.fits.fz",
+    "x": "1484.4",
+    "y": "845.3",
+    "index_utc": "2012-07-18 12:26:56",
+    "filter": "R.MP9601",
+    "seconds": "320",
+    "ra": "349.075085",
+    "dec": "-1.847681",
+    "target": "RXCJ 2315-0222",
+    "camera": "CFHT/MegaCam",
+    "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1549806p.fits.fz?cutout=%5B3%5D",
+    "station": "568",
+    "midpoint": "2012-07-18T12:26:56.000",
+    "combined": [
+      349.07326925730797,
+      -1.8483441995891523
+    ],
+    "through_2019": [
+      349.0732831947491,
+      -1.8482843193075285
+    ],
+    "through_2018": [
+      349.07304534734243,
+      -1.8483806408764667
+    ]
+  }
+}

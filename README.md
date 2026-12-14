@@ -4,6 +4,8 @@
 
 I propose that four groups of Subaru observations trace **one object about 42 times as far from the Sun as Earth**. I also identify possible sightings in images from two other telescopes. If all the matches hold, the observations span July 2012 to November 2021.
 
+[**Observation timeline and MPC filing**](cfht/TIMELINE.md) · [Check the four July 2012 measurements](cfht/README.md) · [Reproduce the orbit](METHODS.md)
+
 Subaru took the original images. COIAS contributors reported the moving points. My contribution is the proposed link between those reports, the orbit analysis and the search for additional sightings. I used OpenAI Codex to help search the archives, write and run the analysis, and prepare this record.
 
 | Subaru night (UTC) | Original report | Positions |
@@ -46,6 +48,8 @@ I split the observations into [two groups of six nights](robustness/README.md). 
 *Canada–France–Hawaii Telescope, 18 July 2012. Each circle marks where the orbit puts the object. The gray pixels come from the telescope. Credit goes to the CFHT QSO Team, Florence Durret’s program 12BF03 and CADC.*
 
 I left these images out of the orbit fit. Over 48 minutes the faint point moved **1.19 arcseconds southwest**. The forecast called for **1.22 arcseconds**. An arcsecond spans 1/3,600 of a degree. Noise can mimic motion this small, so I treat this as a possible earlier sighting.
+
+On 14 December 2026 I submitted [four remeasurements of this night](cfht/cfht-report/README.md) to the Minor Planet Center. Its status service listed all four in the processing queue. I have no official identification linking the years.
 
 I also [subtracted the pictures in two separate pairs](new-pixels/README.md). Both pairs show the change in light expected from a moving point. One of 176 nearby comparison paths scored as well on the joint test. The result falls short of the threshold I chose before running this test.
 
