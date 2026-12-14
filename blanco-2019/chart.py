@@ -30,13 +30,13 @@ def point(east, north):
 blue = "#80d1ff"
 gold = "#ffcc73"
 text(
-    42, 36, "BLANCO TELESCOPE     /     4 SEPTEMBER 2019     /     58 MINUTES", 14, blue
+    42, 36, "BLANCO / DECAM     /     4 SEPTEMBER 2019     /     SIX EXPOSURES IN 58 MINUTES", 14, blue
 )
-text(42, 79, "Six peaks follow the path, all slightly south of it", 32)
+text(42, 79, "Measured peaks against the predicted track", 32)
 text(
     42,
     111,
-    "North is up. West is to the right. Each square spans half an arcsecond.",
+    "North up, west right, grid 0.5″. All six peaks lie slightly south of the prediction.",
     17,
 )
 for i in range(-3, 4):
@@ -70,7 +70,7 @@ for i, row in enumerate(rows):
 line(42, 513, 898, 513)
 text(44, 545, "○  Predicted position", 18, blue)
 text(265, 545, "●  Measured peak, UTC", 18, gold)
-text(514, 545, "Rings mark the two peaks that passed", 17)
-text(514, 568, "our individual measurement checks.", 17)
+text(514, 545, "Ringed: the two peaks that pass the", 17)
+text(514, 568, "single-exposure position checks.", 17)
 add("</g></svg>")
 (here / "motion.svg").write_text("\n".join(lines) + "\n")

@@ -1,10 +1,10 @@
-# Did the Minor Planet Center record another night?
+# Search of the MPC isolated tracklet file
 
-**The search recovered the four Subaru groups we started with. It found no additional measurement within 60 arcseconds of the predicted path.** That leaves the proposed link open. It gives us no new night.
+The search recovered the four Subaru groups I started with. It found no additional measurement within 60 arcseconds of the predicted path. That leaves the proposed link open. It gives me no new night.
 
 The [repeat search](checks/expanded.md) uses a later snapshot with a wider date range and stricter coordinate checks. It also finds only the original groups.
 
-A tracklet is a short series of measurements of a moving dot. The MPC keeps groups that lack an identification in its [Isolated Tracklet File](https://minorplanetcenter.net/iau/ITF/itf.txt.gz). The 14 December 2026 download contained 8,933,159 lines (129,200,162 compressed bytes).
+The MPC keeps tracklets that lack an identification in its [Isolated Tracklet File](https://minorplanetcenter.net/iau/ITF/itf.txt.gz). The 14 December 2026 download contained 8,933,159 lines (129,200,162 compressed bytes).
 
 | Selection | Rows |
 |---|---:|

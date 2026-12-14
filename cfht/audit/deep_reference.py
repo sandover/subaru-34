@@ -183,7 +183,7 @@ def plot_red(data, weights, predicted, fitted, stamps):
         ax.set(xlim=(-4.2, 3.6), ylim=(-3.7, 3.7))
     fig.supxlabel("East offset (arcseconds)   •   Gold: forecast   •   Cyan: fitted red track")
     fig.supylabel("North offset (arcseconds)")
-    fig.suptitle("July 18, 2012   |   A red point remains after subtracting the static sky")
+    fig.suptitle("18 July 2012   |   r-band residual after static-sky subtraction")
     fig.savefig(HERE / "july18-deep-reference.png", dpi=170)
     plt.close(fig)
 

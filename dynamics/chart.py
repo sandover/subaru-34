@@ -27,18 +27,18 @@ def X(year):
 blue = "#66e0eb"
 gold = "#ffca74"
 gray = "#b5c9da"
-text(62, 60, "SUBARU 34    /    ORBIT PREDICTION", 19, blue, 700)
-text(60, 120, "What happens when Neptune pulls?", 48, weight=700)
+text(62, 60, "SUBARU 34    /    NOMINAL ORBIT", 19, blue, 700)
+text(60, 120, "Neptune encounter in 2051", 48, weight=700)
 text(
     62,
     163,
-    "If the proposed sightings belong together, the closest pass comes in 2051.",
+    "Integration of the nominal orbit. The result assumes the proposed linkage is correct.",
     25,
     gray,
 )
 for top, title, ticks, limits in [
-    (245, "Distance to Neptune  (AU)", [0, 5, 10, 15, 20], (0, 22)),
-    (535, "Change in orbit size  (AU)", [0, -0.4, -0.8, -1.2], (-1.4, 0.15)),
+    (245, "Distance from Neptune  (au)", [0, 5, 10, 15, 20], (0, 22)),
+    (535, "Change in semimajor axis  (au)", [0, -0.4, -0.8, -1.2], (-1.4, 0.15)),
 ]:
     text(62, top - 18, title, 24, weight=700)
 
@@ -63,20 +63,20 @@ for top, title, ticks, limits in [
         )
 for y in range(2020, 2101, 10):
     text(X(y), 753, str(y), 19, gray, anchor="middle")
-text(518, 388, "1.86 AU", 23, blue, 700)
+text(518, 388, "1.86 au", 23, blue, 700)
 text(695, 548, "Without Neptune’s gravity", 21, gold, 700)
 text(785, 663, "With Neptune’s gravity", 21, blue, 700)
 text(
     62,
     805,
-    "One AU spans the average Earth–Sun distance. Orbit size means half the long axis of the orbit.",
+    "Nominal state vector at the 2018 epoch  ·  REBOUND with JPL DE440s planetary positions",
     20,
     gray,
 )
 text(
     62,
     836,
-    "Brandon Harvey  ·  Simulations from the 2018 fit  ·  REBOUND / JPL DE440s",
+    "Brandon Harvey",
     17,
     gray,
 )

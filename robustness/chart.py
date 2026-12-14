@@ -14,8 +14,8 @@ svg = [
 <title>One orbit per group, then a check against the other six nights</title>
 <rect width="740" height="592" fill="#f7f6f2"/>
 <g font-family="sans-serif" fill="#182a36">
-<text x="24" y="36" font-size="23" font-weight="bold">How far did each forecast miss?</text>
-<text x="24" y="64" font-size="15">Each bar shows the largest miss on one night, in arcseconds.</text>"""
+<text x="24" y="36" font-size="23" font-weight="bold">Two-group split: largest miss per night</text>
+<text x="24" y="64" font-size="15">Each bar is the largest residual on one night, predicted by the other group (″).</text>"""
 ]
 for i in range(5):
     x = 170 + 110 * i
@@ -49,6 +49,6 @@ for k, (group, color, title) in enumerate(
             f'<path d="M170 {y}h{440 * d:.2f}" stroke="{color}" stroke-width="12"/>'
         )
         svg.append(f'<text x="{180 + 440 * d:.2f}" y="{y + 5}">{d:.3f}″</text>')
-svg.append("""<text x="24" y="573" font-size="14">The original search used clues across nights. This test checks agreement.</text>
+svg.append("""<text x="24" y="573" font-size="14">Both groups share the original search's selection, so this tests internal consistency only.</text>
 </g></svg>""")
 (here / "misses.svg").write_text("\n".join(svg) + "\n")

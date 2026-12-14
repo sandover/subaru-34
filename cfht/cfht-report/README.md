@@ -1,6 +1,6 @@
-# July 18, 2012 reporting decision
+# 18 July 2012 reporting decision
 
-**Four red images give a consistent trail.** We chose the complete red sequence for the report. The green sequence supplies supporting evidence but only its last frame passed the individual image test. The report omits all green points and all predicted coordinates. The main orbit still uses 21 positions.
+Four red images give a consistent trail. I chose the complete red sequence for the report. The green sequence supplies supporting evidence but only its last frame passed the individual image test. The report omits all green points and all predicted coordinates. The main orbit still uses 21 positions.
 
 | Check | Result |
 |---|---|
@@ -10,11 +10,11 @@
 | [Stationary-source challenge](../cfht-motion/README.md) | The eight exposures favor motion even when a fixed point can vary. Removing the last red image erases the red-only advantage. |
 | [Duplicate check](duplicates.json) | No match within 10″ and 60 seconds for the five surviving measurements under T14, 568 or 267. The known control returned correctly. |
 
-Astrometry measures a position on the sky. B. Harvey submitted the four red positions on 14 December 2026. The MPC alone determines whether to accept the measurements. The chain of identifications across years remains a hypothesis. All our 2012 tests share photons and use a search region that we chose from the proposed path.
+I submitted the four red positions on 14 December 2026. The MPC alone decides whether to accept the measurements. The chain of identifications across years remains a hypothesis. All my 2012 tests share photons and use a search region that I chose from the proposed path.
 
 ## Independent coordinate check
 
-We retrieved 590 Gaia DR3 sources from NASA IRSA and corrected their positions from the 2016 reference epoch to July 2012 using their catalog motions. We measured usable stars within 300″ of the target, excluding saturated pixels and mismatches over 0.6″. The [comparison](plate-check.json) measures the local systematic offset of the Pan-STARRS solution. The two catalogs can include the same stars. Subtracting the Gaia offsets changes the red motion from 1.35″ west and 0.60″ south per hour to 1.35″ west and 0.61″ south. We kept the original Pan-STARRS measurements. The errors in the report assume the correct source and do not include all possible shared calibration errors.
+I retrieved 590 Gaia DR3 sources from NASA IRSA and corrected their positions from the 2016 reference epoch to July 2012 using their catalog motions. I measured usable stars within 300″ of the target, excluding saturated pixels and mismatches over 0.6″. The [comparison](plate-check.json) measures the local systematic offset of the Pan-STARRS solution. The two catalogs can include the same stars. Subtracting the Gaia offsets changes the motion of the four remeasured red centers from 1.35″ west and 0.60″ south per hour to 1.35″ west and 0.61″ south. I kept the original Pan-STARRS measurements. The errors in the report assume the correct source and do not include all possible shared calibration errors.
 
 ## Reproduce
 

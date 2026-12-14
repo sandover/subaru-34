@@ -1,4 +1,4 @@
-# July 18 red motion test
+# 18 July red motion test
 
 Use the four CFHT red images and the fixed 2015–2021 forecast. Sort by time and pair the first exposure with the third and the second with the fourth. Align the four images on the sky with the saved stellar plate solutions and brightness scale. Match the width of the stellar profiles within each pair, then subtract the early image from the late image.
 

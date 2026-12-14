@@ -1,5 +1,5 @@
 # 2014 Subaru test, 14 December 2026
 
-We checked the release inventory and quality masks before inspecting the light. The revised Deep delivery gives us only visit 6436 on September 18. September 22 has no usable image here. October 1 remains untested.
+I checked the release inventory and quality masks before inspecting the light. The revised Deep delivery gives me only visit 6436 on 18 September. 22 September has no usable image here. 1 October remains untested.
 
 Use both original predictions (all and no_2021), allowing 1.3 arcseconds around each. Compare the maximum over both circles to the same search at offsets on a 30 pixel grid, keeping circles away from the edges. Subtract a median of other years in the same filter. Smooth with a Gaussian of width 2 pixels (standard deviation). Estimate noise with 1.4826 times the median absolute deviation away from the target. Require five times that noise and a score above 99% of control searches for an interesting single image. Inject model stars of magnitudes 23, 24 and 25 at comparison positions to check sensitivity. A single image cannot establish motion. Require the same offset within 0.6 arcseconds on at least two independent exposures before proposing a new night. Keep October separate.

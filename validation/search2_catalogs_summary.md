@@ -1,8 +1,8 @@
-# Could Subaru 34 already have a name?
+# Catalog orbit searches
 
-**I found no matching catalog orbit. A prior identification remains possible.** The [MPC response on 14 December 2026](wamo_2026-12-14.txt) lists all 14 Subaru positions as isolated. That tells us how the MPC recorded these measurements. Another observer could have reported the same object on different nights.
+I found no matching catalog orbit. A prior identification remains possible. The [MPC response on 14 December 2026](wamo_2026-12-14.txt) lists all 14 Subaru positions as isolated. That tells me how the MPC recorded these measurements. Another observer could have reported the same object on different nights.
 
-## Three dates on one path
+## Orbit catalogs tested at three dates
 
 I compared predicted positions with [C1, H430117-6 and D3](../data/positions.csv) on 18 July 2012, 22 July 2015 and 4 September 2019. A match needs to explain the motion across years.
 
@@ -12,7 +12,7 @@ I compared predicted positions with [C1, H430117-6 and D3](../data/positions.csv
 | [JPL comparison](../encounters/matches.csv), 8,482 usable distant orbits | I included giant-planet gravity from the start, skipping the two-degree filter. Even the closest competitor by worst miss, 2015 NU61, missed one date by 3,479 arcseconds. |
 | [OSSOS VII](https://arxiv.org/abs/1805.11740), 1,257 entries | The [two-body calculation](ossos_xmatch.py) put the nearest object 3.35° away at its closest of the three dates. In a check against the catalog’s own discovery positions, the largest error was 424 arcseconds, about 0.12°. |
 
-The [direct test of original measurements](checks/README.md) matters because an orbit based on a few days of observations can give a poor prediction. In comparable tests, the catalog search missed two known identities among 170 objects with short histories. These counts cannot tell us the probability that Subaru 34 is new.
+The [direct test of original measurements](checks/README.md) matters because an orbit based on a few days of observations can give a poor prediction. In comparable tests, the catalog search missed two known identities among 170 objects with short histories. These counts cannot tell me the probability that Subaru 34 is new.
 
 ## Correction to the 2019 asteroid comparison
 

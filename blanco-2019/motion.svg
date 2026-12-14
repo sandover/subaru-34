@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 585" width="940" height="585">
 <rect width="940" height="585" fill="#0d1d31"/>
 <g font-family="Helvetica,Arial,sans-serif" fill="#ecf4ff">
-<text x="42" y="36" font-size="14" fill="#80d1ff" text-anchor="start">BLANCO TELESCOPE     /     4 SEPTEMBER 2019     /     58 MINUTES</text>
-<text x="42" y="79" font-size="32" fill="#ecf4ff" text-anchor="start">Six peaks follow the path, all slightly south of it</text>
-<text x="42" y="111" font-size="17" fill="#ecf4ff" text-anchor="start">North is up. West is to the right. Each square spans half an arcsecond.</text>
+<text x="42" y="36" font-size="14" fill="#80d1ff" text-anchor="start">BLANCO / DECAM     /     4 SEPTEMBER 2019     /     SIX EXPOSURES IN 58 MINUTES</text>
+<text x="42" y="79" font-size="32" fill="#ecf4ff" text-anchor="start">Measured peaks against the predicted track</text>
+<text x="42" y="111" font-size="17" fill="#ecf4ff" text-anchor="start">North up, west right, grid 0.5″. All six peaks lie slightly south of the prediction.</text>
 <path d="M803.0 135 L803.0 503" stroke="#304660" stroke-width="1"/>
 <path d="M692.0 135 L692.0 503" stroke="#304660" stroke-width="1"/>
 <path d="M581.0 135 L581.0 503" stroke="#304660" stroke-width="1"/>
@@ -43,6 +43,6 @@
 <path d="M42 513 L898 513" stroke="#304660" stroke-width="1"/>
 <text x="44" y="545" font-size="18" fill="#80d1ff" text-anchor="start">○  Predicted position</text>
 <text x="265" y="545" font-size="18" fill="#ffcc73" text-anchor="start">●  Measured peak, UTC</text>
-<text x="514" y="545" font-size="17" fill="#ecf4ff" text-anchor="start">Rings mark the two peaks that passed</text>
-<text x="514" y="568" font-size="17" fill="#ecf4ff" text-anchor="start">our individual measurement checks.</text>
+<text x="514" y="545" font-size="17" fill="#ecf4ff" text-anchor="start">Ringed: the two peaks that pass the</text>
+<text x="514" y="568" font-size="17" fill="#ecf4ff" text-anchor="start">single-exposure position checks.</text>
 </g></svg>

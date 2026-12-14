@@ -1,6 +1,4 @@
-# How to test the link
-
-[2019 individual positions](blanco-2019/README.md) · [Multi-year false trail tests](chain-test/README.md) · [2014 camera coverage](hsc-2014/README.md)
+# Methods
 
 ## Start with the public observations
 
@@ -23,9 +21,9 @@ I searched the MPC’s [isolated observations](https://docs.minorplanetcenter.ne
 - **D1–D2, 2017–18.** I aligned the images to Gaia DR3 stars and fit a common position offset across three filters per night. Each frame had its own brightness and sloping background. The four-minute sequences cannot establish motion. A stationary fit moved each center by less than 0.02″.
 - **D3, 2019.** I matched the sharpness of three image pairs, subtracted each repeat and fit a common moving point to all three differences. The best motion ran 3.11″ west and 1.12″ south per hour. Six of 26 nearby comparison patches scored at least as well when I let the speed and direction vary.
 - **D4–D5, September 2021.** I matched the star profiles and subtracted the other night’s image at each location. A point remained on each night. A nearby star affects the second position.
-- **D6–D7, November 2021.** These matches carry less weight as evidence. The three exposures on November 26 slightly favor a stationary point. Compare the five-night and seven-night fits to see their influence.
+- **D6–D7, November 2021.** These matches carry less weight as evidence. The three exposures on 26 November 2021 slightly favor a stationary point. Compare the five-night and seven-night fits to see their influence.
 
-To test how much the initial search helped, I kept each dot’s distance from the search center and randomized its direction. In 4,961 of 100,000 approximate five-night trials, the largest Subaru miss matched or beat 0.681″. This test assumes a dot at every radius and omits the wider orbit search. It cannot give a probability that the object exists. This package reports the control counts from the search. The orbit script repeats only the fits.
+To test how much the initial search helped, I kept each detection’s distance from the search center and randomized its direction. In 4,961 of 100,000 approximate five-night trials, the largest Subaru miss matched or beat 0.681″. This test assumes a detection at every radius and omits the wider orbit search. It cannot give a probability that the object exists. This package reports the control counts from the search. The orbit script repeats only the fits.
 
 ### CFHT in Hawaii
 
@@ -33,7 +31,7 @@ I saved [the initial prediction](data/cfht-forecast.csv) before checking the ima
 
 I aligned each detector to Pan-STARRS DR2 stars and fit a point plus a sloping background in the same 2.6″ square on each red exposure. The four centers C1–C4 miss the corrected forecast by 0.07″, 0.05″, 0.14″ and 0.24″. To check motion, subtract C1 from C4, multiply the right ascension difference by the cosine of declination and convert both components to arcseconds.
 
-In a separate test with a deeper background image, six of 48 artificial stationary points gained at least as much from a free motion fit as the candidate did. The green images from July 16 offer no secure second night.
+In a separate test with a deeper background image, six of 48 artificial stationary points gained at least as much from a free motion fit as the candidate did. The green images from 16 July 2012 offer no secure second night.
 
 ## Repeat the orbit fits
 
@@ -41,8 +39,12 @@ In a separate test with a deeper background image, six of 48 artificial stationa
 
 - The site codes in [sites.txt](data/sites.txt) give MPC longitude and parallax constants for Cerro Tololo (807), Subaru (T09) and the Maunakea approximation for CFHT (568).
 - Astropy supplies Earth and planet positions from its built-in model. The numerical integration includes solar gravity, the eight planets, the Moon, the Sun’s acceleration and light travel time. The code uses [JPL mass parameters](https://ssd.jpl.nasa.gov/astro_par.html).
-- The fit assumes independent errors per coordinate of 0.20″ for Subaru, 0.25″ for D1–D3 and 0.35″ for D4–D7. These working weights do not capture shared errors within a night or the chance of picking the wrong dot.
+- The fit assumes independent errors per coordinate of 0.20″ for Subaru, 0.25″ for D1–D3 and 0.35″ for D4–D7. These working weights do not capture shared errors within a night or the chance of picking the wrong detection.
 - [Results](results/orbit.json) give heliocentric position in au and velocity in au/day along equatorial ICRS axes at the stated MJD on the TDB time scale. Offsets give prediction minus observation in arcseconds, east then north. The 21-row fit puts the object 41.99 au from the Sun in September 2018. Its largest CFHT miss is 0.274″. This refit uses different weights and a fresh 2019 motion fit, so it differs slightly from the archive search forecast.
+
+## Test plans
+
+Several folders hold a plan.md that I wrote before running the test it describes. I committed each plan together with its results, so git cannot confirm their order. The Rubin prediction is the exception: I committed it before anyone examined the images.
 
 ## Further tests and correction, 14 December 2026
 
@@ -51,3 +53,5 @@ The [isolated-file search](validation/search1_itf_summary.md) covers 8,875,325 p
 The initial two-body calculation also suggested an asteroid passed 14 arcseconds from the 2019 position. [JPL Horizons](validation/checks/anchor.json) puts it about 4,350 arcseconds away. This correction changes the interpretation of that apparent conjunction. It leaves the candidate positions and fitted orbit unchanged.
 
 [Earlier images](validation/archive/README.md) yielded no secure additional night. The [Rubin plan](rubin/README.md) separates the July search from a November check. Both July groups contribute to choosing the peak, so they do not supply two independent confirmations.
+
+Related pages: [2019 single-exposure positions](blanco-2019/README.md) · [Multi-year false-track tests](chain-test/README.md) · [2014 camera coverage](hsc-2014/README.md)

@@ -1,6 +1,6 @@
-# Would the search recognize a known object?
+# Known-object trials
 
-**The search can miss known objects.** I tested it on real observations whose identities the MPC already knew. A few days of measurements can pin down where an object appeared while leaving its orbit uncertain.
+The search can miss known objects. I tested it on real observations whose identities the MPC already knew. A few days of measurements can pin down where an object appeared while leaving its orbit uncertain.
 
 | Objects with comparable apparent motion | Tested | Within two degrees on three dates | Within 3 arcseconds at every measured position after refinement |
 |---|---:|---:|---:|
@@ -17,7 +17,7 @@ The proposed path missed all **15,655 optical positions for 465 known objects** 
 
 Run `python direct.py` here to recompute [the comparison](direct.json) from the saved [MPC observations](https://docs.minorplanetcenter.net/mpc-ops-docs/apis/get-obs/). The script uses optical C and B records between modified Julian dates 45000 and 61600. [A separate check](../../encounters/README.md) examines seven specific names, including other neighbors. The samples overlap.
 
-## Could we link the right nights?
+## Linking trials
 
 I removed the names from 1,552 nightly groups and mixed them with 49,097 isolated groups. Of the 440 controls, 114 had three nights close enough in time and sky position for the original search. It linked 109 correctly. Of those, 72 also passed a test that predicted the middle night from the outer two to within 0.75 arcseconds.
 

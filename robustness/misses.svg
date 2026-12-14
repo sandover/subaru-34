@@ -2,8 +2,8 @@
 <title>One orbit per group, then a check against the other six nights</title>
 <rect width="740" height="592" fill="#f7f6f2"/>
 <g font-family="sans-serif" fill="#182a36">
-<text x="24" y="36" font-size="23" font-weight="bold">How far did each forecast miss?</text>
-<text x="24" y="64" font-size="15">Each bar shows the largest miss on one night, in arcseconds.</text>
+<text x="24" y="36" font-size="23" font-weight="bold">Two-group split: largest miss per night</text>
+<text x="24" y="64" font-size="15">Each bar is the largest residual on one night, predicted by the other group (″).</text>
 <path d="M170 106V540" stroke="#c9cdcf" />
 <text x="170" y="98" text-anchor="middle">0″</text>
 <path d="M280 106V540" stroke="#c9cdcf" />
@@ -54,5 +54,5 @@
 <text x="24" y="528">2019-09-04</text>
 <path d="M170 523h80.04" stroke="#874320" stroke-width="12"/>
 <text x="260.04" y="528">0.182″</text>
-<text x="24" y="573" font-size="14">The original search used clues across nights. This test checks agreement.</text>
+<text x="24" y="573" font-size="14">Both groups share the original search's selection, so this tests internal consistency only.</text>
 </g></svg>

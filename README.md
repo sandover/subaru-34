@@ -1,89 +1,75 @@
-# Subaru 34 · A candidate world beyond Neptune
+# Subaru 34 · A proposed trans-Neptunian orbit from four Subaru tracklets
 
-[Replay the MegaCam calibration offline](cfht/Calibration.ipynb) · [Archive search and methods](cfht/METHOD.md)
+**Brandon Harvey · First published 13 December 2026 · Updated 14 December 2026 · Proposed linkage, awaiting independent review**
 
-**Brandon Harvey · First published 13 December 2026 · Updated 14 December 2026 · Proposed orbit, awaiting independent review**
+I propose that four Subaru Hyper Suprime-Cam tracklets reported through COIAS (H495293, H430117, H495294 and H489648; 14 positions in 2015–16) belong to one trans-Neptunian object. Searching where the Subaru-based orbit pointed, I found seven more positions in archival DECam images from 2017–21. The fit to these 21 positions on 11 nights gives the barycentric elements below, with the object 41.99 au from the Sun on 17 September 2018. A possible CFHT detection from 18 July 2012 lies outside the fit.
 
-I propose that four groups of Subaru observations trace **one object about 42 times as far from the Sun as Earth**. I also identify possible sightings in images from two other telescopes. If all the matches hold, the observations span July 2012 to November 2021.
+| a (au) | e | q (au) | i | Period | H_r |
+|---:|---:|---:|---:|---:|---:|
+| 58.69 | 0.475 | 30.84 | 4.46° | 449 yr | 7.71 |
 
-[**Observation timeline and MPC filing**](cfht/TIMELINE.md) · [Check the four July 2012 measurements](cfht/README.md) · [Reproduce the orbit](METHODS.md)
+The largest residual among the 14 Subaru positions is 0.20″. The held-out CFHT positions fall within 0.27″ of the prediction. [Orbit results](results/orbit.json) · [Elements in both frames](population/README.md)
 
-Subaru took the original images. COIAS contributors reported the moving points. My contribution is the proposed link between those reports, the orbit analysis and the search for additional sightings. I used OpenAI Codex to help search the archives, write and run the analysis, and prepare this record.
+Subaru took the original images, and COIAS contributors reported the moving sources. My contribution is the proposed linkage, the archival search and the orbit analysis. I used OpenAI Codex to help search the archives, write and run the analysis, and prepare this record. On [13 December](data/subaru.json) and [14 December 2026](validation/wamo_2026-12-14.txt) the Minor Planet Center (MPC) listed all 14 Subaru positions as isolated, with no designation. "Subaru 34" is my working label (entry 34 in my search) and has no official standing. Another team may already have linked these tracklets.
 
-| Subaru night (UTC) | Original report | Positions |
-|---|---|---:|
-| 15 July 2015 | H495293 | 3 |
-| 22 July 2015 | H430117 | 5 |
-| 23 July 2015 | H495294 | 4 |
-| 7 September 2016 | H489648 | 2 |
+## Observations
 
-On [13 December](data/subaru.json) and [14 December 2026](validation/wamo_2026-12-14.txt), the Minor Planet Center (MPC) listed all 14 measurements as isolated and returned no designation. Another team may already know this object or have proposed the same link. **Subaru 34** refers to entry 34 in my search. It has no official standing. This release documents my analysis. Formal discovery credit remains open. The brightness lets us estimate a range of sizes. We lack direct measurements of diameter and shape, and the evidence cannot establish dwarf planet status.
+| UTC date | Telescope | Positions | Role |
+|---|---|---:|---|
+| 18 Jul 2012 | CFHT/MegaCam | 4 | Held out. Four r-band detections move 1.19″ in 48 minutes against a forecast of 1.22″. I reported remeasured positions to the MPC under code T14 on 14 December 2026. [Details](cfht/README.md) |
+| 18 Sep 2014 | Subaru/HSC | 0 | Not used. One exposure shows a 5.2σ peak 0.11″ from the forecast, but 2 of 110 control searches scored higher, which misses the threshold I set. [Details](hsc-2014/README.md) |
+| 15, 22, 23 Jul 2015 | Subaru/HSC (COIAS) | 3, 5, 4 | Fitted |
+| 7 Sep 2016 | Subaru/HSC (COIAS) | 2 | Fitted |
+| 15 Nov 2017, 17 Sep 2018 | Blanco/DECam | 1 each | Fitted. Four-minute sequences cannot show motion on their own. [Figure](figures/blanco-2017-18.png) |
+| 4 Sep 2019 | Blanco/DECam | 1 | Fitted. One joint position from six exposures. Only two single-exposure positions pass my screen. [Details](blanco-2019/README.md) |
+| 11, 13 Sep 2021 | Blanco/DECam | 1 each | Fitted. A nearby star affects the second position. [Figure](figures/blanco-2021.png) |
+| 26, 27 Nov 2021 | Blanco/DECam | 1 each | Fitted. Weak. The 26 November exposures slightly favor a stationary source. |
 
-## Could this be a known object?
+[All positions](data/positions.csv) · [Detector downloads](data/images.csv) · [Timeline and MPC filing](cfht/TIMELINE.md) · [Methods](METHODS.md)
 
-I found **no matching orbit** in the [catalog searches](validation/search2_catalogs_summary.md). I also compared the proposed path directly with [44,296 measurements of 2,008 known objects](validation/checks/expanded.md). None matched. An object with only a few nights of observations can have an unreliable catalog orbit. In a test with 170 such objects, the search missed two known identities. A prior discovery remains possible.
+## Selection and its limits
 
-The [search of 8.8 million isolated measurements](validation/checks/expanded.md) recovered the four original groups and found no fifth group. [Earlier photographs](validation/archive/README.md) cover the predicted location as far back as 2002, but the images lack the sensitivity to settle the question.
+The Subaru tracklets alone do not determine a bound orbit, so the DECam positions carry the distance and the orbit shape. I chose where to look in the DECam images using the Subaru-based prediction, and that choice gives every cross-telescope test a head start:
 
-## What would convince me?
+- An orbit fitted to the five Blanco nights from 2017 to September 2021 predicts all 14 Subaru positions within 0.68″. When I kept each DECam detection's distance from its search center and randomized its direction, 5% of trials (4,961 of 100,000) did as well. Adding November 2021 brings the largest miss to 0.61″. With only 2017–19 it reaches 38.8″.
+- For 4 September 2019, a joint moving-source fit to three difference images scored well, but 6 of 26 nearby comparison patches scored at least as well. A later single-exposure test found that the six peaks trace the forecast more closely than any of 860 shifted comparison tracks. All six fall slightly south of the forecast.
+- Splitting the data into two groups of six nights tests internal consistency. Group A holds the four Subaru nights, CFHT 2012 and Blanco 2019. Group B holds the other six Blanco nights. A predicts the six Blanco positions in B within 0.33″. B predicts the 14 Subaru positions within 0.62″ and the CFHT positions within 1.05″. Both groups inherit the original selection. [Details](robustness/README.md) · [Multi-year false-track tests](chain-test/README.md)
 
-**Find the point again where the orbit predicts it should move.** Five Rubin exposures from July 2025 could show it crossing 86 arcseconds of sky in five days. The [prediction and test procedure](rubin/README.md) record where to look before examining the pixels. Four November exposures offer a separate check. I have tested the procedure on simulated images only.
+## Known-object checks
 
-One [September 18, 2014 Subaru image](hsc-2014/README.md) shows light within a pixel of the prediction. Two of 110 nearby searches found stronger peaks. I left it out of the orbit. I retrieved the exposure 21 minutes earlier. Subaru flags every pixel around the prediction as bad and interpolated, so it cannot test motion.
+No catalog orbit matches. Every orbit in MPCORB (1.6 million entries), the 8,482 JPL trans-Neptunian orbits and the OSSOS catalog misses at least one position by more than 3,000″. Compared directly against 44,296 MPC positions of 2,008 known objects, mostly with short arcs, the closest record lies 518″ from the predicted path. The same catalog search missed 2 of 170 known short-arc objects, so a prior identification remains possible. A search of 8.8 million isolated MPC positions recovered the four Subaru tracklets and no fifth. [Catalog searches](validation/search2_catalogs_summary.md) · [Direct comparisons](validation/checks/expanded.md) · [Isolated-file search](validation/search1_itf_summary.md) · [Images before 2012](validation/archive/README.md)
 
-## What did the 2019 photographs add?
+## Decisive test
 
-![Six positions measured one at a time compared with the predicted motion](blanco-2019/motion.svg)
+Five Rubin r-band visits from 19–24 July 2025 should show the object moving 86″. I committed the prediction and scoring procedure on 14 December 2026 (commit 86b0428), before anyone had examined those pixels. Of all the tests here, only this one has timing that git can verify. Four visits on 9 November 2025 serve as a separate check. I have tested the procedure on simulated images only. [Prediction and procedure](rubin/README.md)
 
-The [six brightest peaks in a small search window](blanco-2019/README.md) trace the forecast more closely than any of 860 nearby comparison trails. They all sit slightly south of it. Only two pass individual position checks, so I kept one joint position in the orbit and held the 2019 report.
+## Consequences if the linkage holds
 
-A [test across four years](chain-test/README.md) shows why the search window matters. An earlier orbit based only on Subaru and 2021 points about 0.6″ away from the 2012 signal. Allowing that small shift changes the result substantially. The estimated orbit uncertainty accommodates the shift. These tests reuse the original nights.
-
-## A possible encounter with Neptune
-
-**If the sightings belong together, Subaru 34 will pass about 279 million km from Neptune in early 2051.** Even across that gap, Neptune’s gravity could shorten the time the object takes to orbit the Sun by about 14 Earth years. The four Subaru nights alone leave too much uncertainty to predict the encounter.
-
-![Neptune’s gravitational effect on the proposed orbit over a century](dynamics/neptune.png)
-
-| Question | What the evidence suggests |
+| Topic | Result |
 |---|---|
-| [Will Neptune keep it in a repeating rhythm?](dynamics/README.md) | In a ten-million-year simulation, all 17 trial orbits changed size substantially. None showed a consistent long-term lock in the patterns we tested. |
-| [How unusual is this orbit?](population/README.md) | Of 8,482 comparable JPL catalog orbits, 32 fell within our broad limits for size, shape and tilt. The count depends on those limits and where surveys looked. |
-| [How large might it be?](size/README.md) | The brightness suggests a diameter of 110 km if the red geometric albedo is 0.10. A darker surface could imply 156 km and a brighter one 78 km. |
+| [Neptune encounter](dynamics/README.md) | The nominal orbit passes 1.86 au from Neptune, about 2.4 Hill radii, in early 2051. In the model, a then falls by 1.2 au over the next century (period 449 → 436 yr), as expected for a scattering object with q near 31 au. Without the DECam positions, the Subaru data cannot predict the pass. |
+| [Resonance](dynamics/README.md) | None of 17 trial orbits stays locked in the 5:2, 8:3, 11:4, 19:7 or 30:11 resonance for 2 Myr. All change a by more than 1.5 au within 1.23 Myr. |
+| [Catalog context](population/README.md) | 32 of 8,482 JPL trans-Neptunian orbits fall within broad limits on a, q and i. [Other close Neptune approaches](encounters/README.md) |
+| [Size](size/README.md) | H_r = 7.71 gives D ≈ 110 km for an r-band geometric albedo p_r = 0.10, and 78–156 km for p_r = 0.20–0.05. |
 
-I split the observations into [two groups of six nights](robustness/README.md). Each group predicts the same 2051 pass. One group predicts the other six nights to within a third of an arcsecond. Both groups share the original selection process, so the agreement tests how well the orbit holds together. In a [century of simulated encounters](encounters/README.md), eight catalog orbits come closer. Observations of each span at most 29 days, so their future paths remain uncertain.
+## Repository layout
 
-## A possible sighting in 2012
+| Folder | Contents |
+|---|---|
+| [data](data), [results](results), [orbit.py](orbit.py) | Positions, image index, site codes and the orbit fits |
+| [cfht](cfht/README.md) | 2012 CFHT detections, controls, MPC report and the [timeline](cfht/TIMELINE.md) |
+| [blanco-2019](blanco-2019/README.md) | Single-exposure test of 4 September 2019 |
+| [new-pixels](new-pixels/README.md) | 2012 CFHT motion in two disjoint image pairs |
+| [hsc-2014](hsc-2014/README.md) | 2014 Subaru exposure and detector coverage |
+| [chain-test](chain-test/README.md), [robustness](robustness/README.md) | False-track tests and the two-group split |
+| [validation](validation/search2_catalogs_summary.md) | MPC and catalog searches, known-object trials, pre-2012 images |
+| [rubin](rubin/README.md) | 2025 Rubin prediction and scoring procedure |
+| [dynamics](dynamics/README.md), [encounters](encounters/README.md), [population](population/README.md) | Neptune encounter, resonance tests and catalog comparison |
+| [size](size/README.md) | Photometry and diameter estimate |
 
-![Four CFHT exposures from July 2012 with circles marking the orbit prediction](figures/cfht.png)
+## Reproduce the fits
 
-*Canada–France–Hawaii Telescope, 18 July 2012. Each circle marks where the orbit puts the object. The gray pixels come from the telescope. Credit goes to the CFHT QSO Team, Florence Durret’s program 12BF03 and CADC.*
-
-I left these images out of the orbit fit. Over 48 minutes the faint point moved **1.19 arcseconds southwest**. The forecast called for **1.22 arcseconds**. An arcsecond spans 1/3,600 of a degree. Noise can mimic motion this small, so I treat this as a possible earlier sighting.
-
-On 14 December 2026 I submitted [four remeasurements of this night](cfht/cfht-report/README.md) to the Minor Planet Center. Its status service listed all four in the processing queue. I have no official identification linking the years.
-
-I also [subtracted the pictures in two separate pairs](new-pixels/README.md). Both pairs show the change in light expected from a moving point. One of 176 nearby comparison paths scored as well on the joint test. The result falls short of the threshold I chose before running this test.
-
-## Can the Chilean observations predict the Subaru positions?
-
-I fit an orbit using only positions from the Blanco telescope in Chile, then ran the orbit backward. The largest miss among the 14 Subaru positions tells us how much the answer depends on which nights we trust.
-
-| Blanco nights in the fit | Largest miss at Subaru |
-|---|---:|
-| [2017 and 2018](figures/blanco-2017-18.png) plus [2019](figures/blanco-2019.png) | 38.80″ |
-| Add [two September 2021 nights](figures/blanco-2021.png) | 0.68″ |
-| Add two weaker November 2021 nights | 0.61″ |
-
-The September pair matters. A nearby star complicates one measurement, and I used Subaru to choose where to look in Chile. That gives the backward test a head start. A strong next test would use a new night, with a prediction on record before anyone inspects the images. A clear moving source on an incompatible path would challenge the proposed match.
-
-## Check the evidence
-
-- [Methods and failure tests](METHODS.md) explain how I chose the points and where a false match could enter.
-- [Sky positions](data/positions.csv) and [22 detector downloads](data/images.csv) let others check the measurements.
-- [Orbit results](results/orbit.json) include the position and velocity of the candidate and the error at each observation.
-
-To repeat the fits from the table, use Python 3.14 in a fresh environment.
+These steps reproduce the reference output with Python 3.15 and the pinned packages in requirements.txt.
 
 ```sh
 python3 -m venv .venv
@@ -92,16 +78,10 @@ python -m pip install -r requirements.txt
 python orbit.py > check.json
 ```
 
-Compare the four maxima for Subaru and CFHT with [the reference output](results/orbit.json). Allow for small numerical differences. The script starts from sky positions. It does not repeat the archive search or measure the images.
+For each of the four runs, compare `max_subaru_arcsec` and `max_cfht_arcsec` with [the reference output](results/orbit.json), allowing for small numerical differences. The script starts from sky positions and does not repeat the image measurements. The [population](population/README.md) and [dynamics](dynamics/README.md) analyses also need `pip install -r requirements-analysis.txt` and the [JPL DE440s kernel](https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440s.bsp). The dynamics chart needs `rsvg-convert`. Scripts that refresh archive data call `curl`. Each folder lists its own inputs and commands.
 
-## Repeat the follow-up analyses
+## Versions and citation
 
-The [size estimate](size/README.md) uses the base environment above. For the [catalog comparison](population/README.md) and [gravity calculations](dynamics/README.md), install the additional packages and download the [JPL planetary positions](https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440s.bsp). Each analysis includes its inputs or source links, commands and numerical results.
+[Version 1.0.0](https://github.com/sandover/subaru-34/releases/tag/v1.0.0) preserves the original claim. Version 1.1.0 added the size, population and gravity analyses. Version 1.2.0 adds the catalog tests, the CFHT remeasurement, the earlier-image checks and the Rubin prediction.
 
-```sh
-python -m pip install -r requirements-analysis.txt
-```
-
-[Version 1.0.0](https://github.com/sandover/subaru-34/releases/tag/v1.0.0) preserves the original claim. Version 1.1.0 adds the size, population and gravity analyses. The current branch also includes the catalog tests, earlier image checks and Rubin forecast.
-
-**Citation** · Harvey, Brandon (2026). *Subaru 34 · A candidate world beyond Neptune*. [Evidence release 1.1.0](https://github.com/sandover/subaru-34/releases/tag/v1.1.0).
+**Citation** · Harvey, Brandon (2026). *Subaru 34 · A proposed trans-Neptunian orbit from four Subaru tracklets*. [Evidence release 1.2.0](https://github.com/sandover/subaru-34/releases/tag/v1.2.0).

@@ -1,6 +1,6 @@
-# How far back can we see it?
+# Images before 2012
 
-**No convincing sighting emerged before 2012.** An image can cover the right place and still miss the object. A larger magnitude number means fainter light. To test the prediction, the image needs to reach at least the expected magnitude.
+No convincing sighting emerged before 2012. An image can cover the right place and still miss the object. To test the prediction, the image needs to reach at least the expected magnitude.
 
 | Images | Measured sensitivity | What the orbit and brightness suggest |
 |---|---|---|
