@@ -10,7 +10,9 @@ I propose that four Subaru Hyper Suprime-Cam tracklets reported through COIAS (H
 
 The largest residual among the 14 Subaru positions is 0.20″. The held-out CFHT positions fall within 0.27″ of the prediction. [Orbit results](results/orbit.json) · [Elements in both frames](population/README.md)
 
-Subaru took the original images, and COIAS contributors reported the moving sources. My contribution is the proposed linkage, the archival search and the orbit analysis. I used OpenAI Codex to help search the archives, write and run the analysis, and prepare this record. On [13 December](data/subaru.json) and [14 December 2026](validation/wamo_2026-12-14.txt) the Minor Planet Center (MPC) listed all 14 Subaru positions as isolated, with no designation. "Subaru 34" is my working label (entry 34 in my search) and has no official standing. Another team may already have linked these tracklets.
+Subaru took the original images, and COIAS contributors reported the moving sources. My contribution is the proposed linkage, the archival search and the orbit analysis. I used OpenAI Codex to help search the archives, write and run the analysis, and prepare this record. On [13 December](data/subaru.json) and [14 December 2026](validation/wamo_2026-12-14.txt) the Minor Planet Center (MPC) listed all 14 Subaru positions as isolated, with no designation. Another team may already have linked these tracklets.
+
+**Why “Subaru 34”?** My [initial search](METHODS.md#start-with-the-public-observations) found 128 possible three-night links. Of those, 55 joined different report IDs, including 54 from Subaru. Four predicted the middle night within 0.75″ root mean square error. Entry 34 was one of those four. The number is my search label, with no official standing.
 
 ## Observations
 
@@ -43,7 +45,7 @@ No catalog orbit matches. Every orbit in MPCORB (1.6 million entries), the 8,482
 
 ## Decisive test
 
-Five Rubin r-band visits from 19–24 July 2025 should show the object moving 86″. I committed the prediction and scoring procedure on 14 December 2026 (commit 86b0428). Git records the forecast and scoring rule. It cannot tell us who viewed the images or when. Four visits on 9 November 2025 serve as a separate check. I have tested the procedure on simulated images only. [Prediction and procedure](rubin/README.md)
+Five Rubin r-band visits from 19–24 July 2025 should show the object moving 86″. I recorded the [prediction and scoring procedure](https://github.com/sandover/subaru-34/tree/86b0428df644f001d33124b9d087ea9f0b583caf/rubin) on 14 December 2026 in commit 86b0428. As of that date, I had not inspected the Rubin pixels. Git cannot tell us who viewed the images or when. Four visits on 9 November 2025 serve as a separate check. I have tested the procedure on simulated images only. [Prediction and procedure](rubin/README.md)
 
 ## Consequences if the linkage holds
 
