@@ -1,0 +1,24 @@
+parsed 8933159 lines
+unparseable coordinate rows: 37185
+parser validation: 14 Subaru positions reproduced, worst coordinate difference 0.0000 arcsec
+rows inside ephemeris range (MJD 43850-61380): 8875325 of 8933159
+coarse hits within 900 arcsec: 977
+control offset (+2, +0) deg hits: 639
+control offset (+0, -2) deg hits: 281
+tracklet groups among hits: 283
+tightest 15 groups by max separation:
+  H489648        n=2 nights=1 maxsep=    0.17" span=   0.98h mjd 57638.36 obs=T09
+  H495293        n=3 nights=1 maxsep=    0.18" span=   0.50h mjd 57218.58 obs=T09
+  H495294        n=4 nights=1 maxsep=    0.19" span=   1.05h mjd 57226.57 obs=T09
+  H430117        n=5 nights=1 maxsep=    0.27" span=   1.40h mjd 57225.55 obs=T09
+  H489651        n=2 nights=1 maxsep=   68.20" span=   0.45h mjd 57636.37 obs=T09
+  H430096        n=3 nights=1 maxsep=   68.73" span=   0.50h mjd 57218.58 obs=T09
+  H489652        n=2 nights=1 maxsep=   76.28" span=   0.39h mjd 57636.35 obs=T09
+  H365468        n=3 nights=1 maxsep=   94.60" span=   1.30h mjd 57928.56 obs=T09
+  H489598        n=2 nights=1 maxsep=  117.02" span=   0.67h mjd 57628.39 obs=T09
+  H430093        n=3 nights=1 maxsep=  153.90" span=   0.75h mjd 57218.57 obs=T09
+  H495634        n=3 nights=1 maxsep=  200.16" span=   0.50h mjd 57218.58 obs=T09
+  P115YEJ        n=3 nights=1 maxsep=  205.68" span=   0.53h mjd 59106.53 obs=F51
+  H430099        n=3 nights=1 maxsep=  208.37" span=   0.50h mjd 57218.57 obs=T09
+  P11jN9P        n=3 nights=1 maxsep=  208.76" span=   0.55h mjd 59456.57 obs=F51
+  H232892        n=4 nights=1 maxsep=  209.91" span=   1.32h mjd 57636.33 obs=T09

@@ -1,3 +1,7 @@
 .venv/
 __pycache__/
 .DS_Store
+validation/downloads/
+validation/itf.txt
+validation/itf_obs.npz
+validation/ossos_seps.npz
