@@ -2,7 +2,7 @@
 
 ## Start with the public observations
 
-I searched the MPC’s [isolated observations](https://docs.minorplanetcenter.net/mpc-ops-docs/identifications/) for groups with compatible motion. The search tested trial distances of 24–200 astronomical units (au) and gaps of 2–45 days. It yielded a July 2015 link. A longer search added the September 2016 pair. I then used trial orbits to select archive images and search positions. This selection matters for every test below.
+I searched the MPC’s [isolated observations](https://docs.minorplanetcenter.net/mpc-ops-docs/identifications/) for groups with compatible motion. The search tested trial distances of 24–200 astronomical units (au) and gaps of 2–45 days. The December 11 search found 128 possible three-night links. Of these, 55 joined different report IDs, including 54 from Subaru. Fifteen of the 55 fit bound orbits with a root mean square error below 1″. Four predicted the middle night within 0.75″ by the same measure. Entry 34 was one of those four, linking July 15, 22 and 23 of 2015. A longer search added the September 2016 pair. I then used trial orbits to select archive images and search positions. This selection matters for every test below.
 
 [COIAS](https://web-coias.u-aizu.ac.jp/details/procedure) assigns the H identifiers. To check current status, query the MPC’s [Where Are My Observations API](https://docs.minorplanetcenter.net/mpc-ops-docs/apis/wamo/) with the following request body.
 
@@ -44,7 +44,7 @@ In a separate test with a deeper background image, six of 48 artificial stationa
 
 ## Test plans
 
-Several folders hold a plan.md that I wrote before running the test it describes. I committed each plan together with its results, so git cannot confirm their order. The Rubin prediction is the exception: I committed it before anyone examined the images.
+Several folders hold a plan.md that I wrote before running the test it describes. I committed each plan together with its results, so git cannot confirm their order. Commit 86b0428 records the Rubin prediction and scoring rule. The project records document only tests on simulated images.
 
 ## Further tests and correction, 14 December 2026
 

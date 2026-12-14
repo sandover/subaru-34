@@ -25,6 +25,8 @@ Subaru took the original images, and COIAS contributors reported the moving sour
 | 11, 13 Sep 2021 | Blanco/DECam | 1 each | Fitted. A nearby star affects the second position. [Figure](figures/blanco-2021.png) |
 | 26, 27 Nov 2021 | Blanco/DECam | 1 each | Fitted. Weak. The 26 November exposures slightly favor a stationary source. |
 
+I submitted only the four CFHT measurements to the MPC. I have not submitted the seven DECam positions.
+
 [All positions](data/positions.csv) · [Detector downloads](data/images.csv) · [Timeline and MPC filing](cfht/TIMELINE.md) · [Methods](METHODS.md)
 
 ## Selection and its limits
@@ -41,7 +43,7 @@ No catalog orbit matches. Every orbit in MPCORB (1.6 million entries), the 8,482
 
 ## Decisive test
 
-Five Rubin r-band visits from 19–24 July 2025 should show the object moving 86″. I committed the prediction and scoring procedure on 14 December 2026 (commit 86b0428), before anyone had examined those pixels. Of all the tests here, only this one has timing that git can verify. Four visits on 9 November 2025 serve as a separate check. I have tested the procedure on simulated images only. [Prediction and procedure](rubin/README.md)
+Five Rubin r-band visits from 19–24 July 2025 should show the object moving 86″. I committed the prediction and scoring procedure on 14 December 2026 (commit 86b0428). Git records the forecast and scoring rule. It cannot tell us who viewed the images or when. Four visits on 9 November 2025 serve as a separate check. I have tested the procedure on simulated images only. [Prediction and procedure](rubin/README.md)
 
 ## Consequences if the linkage holds
 
@@ -83,3 +85,9 @@ For each of the four runs, compare `max_subaru_arcsec` and `max_cfht_arcsec` wit
 ## Citation
 
 Harvey, Brandon (2026). *Subaru 34 · A proposed trans-Neptunian orbit from four Subaru tracklets*. https://github.com/sandover/subaru-34
+
+## Credit and reuse
+
+Please [cite Brandon Harvey](CITATION.cff) for the proposed four-tracklet linkage, DECam measurements and orbit analysis. Credit the original observers, reporting teams and data providers separately.
+
+© 2026 Brandon Harvey. I license my code under [MIT](LICENSE) and my original text, figures and tables under [CC BY 4.0](LICENSE-CC-BY-4.0.txt). When sharing that content, credit me, link to [this repository](https://github.com/sandover/subaru-34) and the [license](https://creativecommons.org/licenses/by/4.0/), and indicate any changes. Third-party images, catalog records and other source materials retain their own terms.

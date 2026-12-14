@@ -21,7 +21,7 @@ I used the Subaru tracklets to choose where to search in Chile, so agreement acr
 ## Fresh tests
 
 - **Subaru, September 2014.** I recovered four [detector 9 images](../hsc-2014/README.md) from an earlier release. Subaru flags both predicted locations in all four as NO_DATA, so they cannot test motion. The 1 October 2014 forecast falls outside the listed PDR3 chips.
-- **Rubin, July 2025.** Five r-band visits could show 86″ of motion over five days. Score the two early and three late visits separately and keep November for a second test. I committed this [prediction](../rubin/README.md) before anyone examined the images.
+- **Rubin, July 2025.** Five r-band visits could show 86″ of motion over five days. Score the two early and three late visits separately and keep November for a second test. Brandon Harvey recorded the forecast and scoring rule in commit 86b0428 on 14 December 2026. The project records document only tests on simulated images.
 
 A source that stays put while the forecast moves suggests a background object. A blank image counts against the orbit only if the detector covers the prediction and recovers artificial sources at the expected brightness.
 
