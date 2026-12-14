@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 592" role="img">
+<title>One orbit per group, then a check against the other six nights</title>
+<rect width="740" height="592" fill="#f7f6f2"/>
+<g font-family="sans-serif" fill="#182a36">
+<text x="24" y="36" font-size="23" font-weight="bold">How far did each forecast miss?</text>
+<text x="24" y="64" font-size="15">Each bar shows the largest miss on one night, in arcseconds.</text>
+<path d="M170 106V540" stroke="#c9cdcf" />
+<text x="170" y="98" text-anchor="middle">0″</text>
+<path d="M280 106V540" stroke="#c9cdcf" />
+<text x="280" y="98" text-anchor="middle">0.25″</text>
+<path d="M390 106V540" stroke="#c9cdcf" />
+<text x="390" y="98" text-anchor="middle">0.5″</text>
+<path d="M500 106V540" stroke="#c9cdcf" />
+<text x="500" y="98" text-anchor="middle">0.75″</text>
+<path d="M610 106V540" stroke="#c9cdcf" />
+<text x="610" y="98" text-anchor="middle">1″</text>
+<rect x="15" y="109" width="700" height="31" fill="#f7f6f2"/>
+<text x="24" y="130" font-weight="bold" fill="#156763">Subaru, CFHT and 2019 Blanco predict the other Blanco nights</text>
+<text x="24" y="164">2017-11-15</text>
+<path d="M170 159h94.95" stroke="#156763" stroke-width="12"/>
+<text x="274.95" y="164">0.216″</text>
+<text x="24" y="193">2018-09-17</text>
+<path d="M170 188h13.43" stroke="#156763" stroke-width="12"/>
+<text x="193.43" y="193">0.031″</text>
+<text x="24" y="222">2021-09-11</text>
+<path d="M170 217h22.85" stroke="#156763" stroke-width="12"/>
+<text x="202.85" y="222">0.052″</text>
+<text x="24" y="251">2021-09-13</text>
+<path d="M170 246h12.71" stroke="#156763" stroke-width="12"/>
+<text x="192.71" y="251">0.029″</text>
+<text x="24" y="280">2021-11-26</text>
+<path d="M170 275h146.55" stroke="#156763" stroke-width="12"/>
+<text x="326.55" y="280">0.333″</text>
+<text x="24" y="309">2021-11-27</text>
+<path d="M170 304h57.29" stroke="#156763" stroke-width="12"/>
+<text x="237.29" y="309">0.130″</text>
+<rect x="15" y="328" width="700" height="31" fill="#f7f6f2"/>
+<text x="24" y="349" font-weight="bold" fill="#874320">The six other Blanco nights predict Subaru, CFHT and 2019 Blanco</text>
+<text x="24" y="383">2012-07-18</text>
+<path d="M170 378h460.41" stroke="#874320" stroke-width="12"/>
+<text x="640.41" y="383">1.046″</text>
+<text x="24" y="412">2015-07-15</text>
+<path d="M170 407h247.92" stroke="#874320" stroke-width="12"/>
+<text x="427.92" y="412">0.563″</text>
+<text x="24" y="441">2015-07-22</text>
+<path d="M170 436h271.85" stroke="#874320" stroke-width="12"/>
+<text x="451.85" y="441">0.618″</text>
+<text x="24" y="470">2015-07-23</text>
+<path d="M170 465h216.20" stroke="#874320" stroke-width="12"/>
+<text x="396.20" y="470">0.491″</text>
+<text x="24" y="499">2016-09-07</text>
+<path d="M170 494h159.47" stroke="#874320" stroke-width="12"/>
+<text x="339.47" y="499">0.362″</text>
+<text x="24" y="528">2019-09-04</text>
+<path d="M170 523h80.04" stroke="#874320" stroke-width="12"/>
+<text x="260.04" y="528">0.182″</text>
+<text x="24" y="573" font-size="14">The original search used clues across nights. This test checks agreement.</text>
+</g></svg>

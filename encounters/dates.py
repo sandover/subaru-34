@@ -39,3 +39,8 @@ with open("at_observation.csv", "w") as stream:
     w.writerow(["separation_arcsec", "name", "date_noon", "arc_days"])
     for d, name, day, arc in sorted(matches)[:30]:
         w.writerow([round(d, 3), name, day, arc])
+
+# The MPC observations API could not resolve this short-arc designation.
+for d, name, day, arc in matches:
+    if name == "2026 RY158":
+        print(name, day, round(d / 3600, 3), "deg (nominal only)")

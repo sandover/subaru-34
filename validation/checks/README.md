@@ -9,7 +9,9 @@
 
 I chose three nights near the start, middle and end of each object's observed span. I then checked the catalog's best orbit against the observations. The three-arcsecond threshold summarizes this experiment. It does not measure the probability of a prior identity for Subaru 34. [Full sample and selection](identity.json) · [Two failures checked again](forced-refinement.json)
 
-## Compare the measurements directly
+## First comparison with original measurements
+
+The [expanded test](expanded.md) now covers 2,008 names, including this sample.
 
 The proposed path missed all **15,655 optical positions for 465 known objects** in this sample. The nearest came from 2015 NS61, 595 arcseconds away. The sample combines [440 controls](observations.json.gz) with [32 short histories](subaru-months.json) whose first or last measurement fell in July 2015 or September 2016. Seven names overlap. The latter group includes all entries in the [JPL snapshot](../../population/README.md) with those endpoints and a reported span of 30 days or less.
 

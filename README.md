@@ -17,9 +17,9 @@ On [13 December](data/subaru.json) and [14 December 2026](validation/wamo_2026-1
 
 ## Could this be a known object?
 
-I found **no matching orbit** in the [catalog searches](validation/search2_catalogs_summary.md). I also compared the proposed path directly with [15,655 measurements of 465 known objects](validation/checks/README.md). None matched. An object with only a few nights of observations can have an unreliable catalog orbit. In a test with 170 such objects, the search missed two known identities. A prior discovery remains possible.
+I found **no matching orbit** in the [catalog searches](validation/search2_catalogs_summary.md). I also compared the proposed path directly with [44,296 measurements of 2,008 known objects](validation/checks/expanded.md). None matched. An object with only a few nights of observations can have an unreliable catalog orbit. In a test with 170 such objects, the search missed two known identities. A prior discovery remains possible.
 
-The [search of 8.88 million isolated measurements](validation/search1_itf_summary.md) recovered the four original groups and found no fifth group. [Earlier photographs](validation/archive/README.md) cover the predicted location as far back as 2002, but the images lack the sensitivity to settle the question.
+The [search of 8.8 million isolated measurements](validation/checks/expanded.md) recovered the four original groups and found no fifth group. [Earlier photographs](validation/archive/README.md) cover the predicted location as far back as 2002, but the images lack the sensitivity to settle the question.
 
 ## What would convince me?
 
@@ -37,7 +37,7 @@ The [search of 8.88 million isolated measurements](validation/search1_itf_summar
 | [How unusual is this orbit?](population/README.md) | Of 8,482 comparable JPL catalog orbits, 32 fell within our broad limits for size, shape and tilt. The count depends on those limits and where surveys looked. |
 | [How large might it be?](size/README.md) | The brightness suggests a diameter of 110 km if the red geometric albedo is 0.10. A darker surface could imply 156 km and a brighter one 78 km. |
 
-Two calculations agree on the predicted pass. Both depend on the proposed link. In a [century of simulated encounters](encounters/README.md), eight catalog orbits come closer. Observations of each span at most 29 days, so their future paths remain uncertain.
+I split the observations into [two groups of six nights](robustness/README.md). Each group predicts the same 2051 pass. One group predicts the other six nights to within a third of an arcsecond. Both groups share the original selection process, so the agreement tests how well the orbit holds together. In a [century of simulated encounters](encounters/README.md), eight catalog orbits come closer. Observations of each span at most 29 days, so their future paths remain uncertain.
 
 ## A possible sighting in 2012
 
@@ -46,6 +46,8 @@ Two calculations agree on the predicted pass. Both depend on the proposed link. 
 *Canada–France–Hawaii Telescope, 18 July 2012. Each circle marks where the orbit puts the object. The gray pixels come from the telescope. Credit goes to the CFHT QSO Team, Florence Durret’s program 12BF03 and CADC.*
 
 I left these images out of the orbit fit. Over 48 minutes the faint point moved **1.19 arcseconds southwest**. The forecast called for **1.22 arcseconds**. An arcsecond spans 1/3,600 of a degree. Noise can mimic motion this small, so I treat this as a possible earlier sighting.
+
+I also [subtracted the pictures in two separate pairs](new-pixels/README.md). Both pairs show the change in light expected from a moving point. One of 176 nearby comparison paths scored as well on the joint test. The result falls short of the threshold I chose before running this test.
 
 ## Can the Chilean observations predict the Subaru positions?
 
