@@ -11,6 +11,7 @@
 | UTC date | What the telescope saw | Role in the main orbit |
 |---|---|---|
 | 18 Jul 2012 | Canada–France–Hawaii Telescope (CFHT). Four red images show about 1.19″ of movement southwest in 48 minutes. The orbit predicts 1.22″. | Outside the fit. The last red image carries much of the evidence for motion. |
+| 18 Sep 2014 | [Subaru](https://github.com/sandover/subaru-34/tree/main/hsc-2014). One image shows light within a pixel of the prediction. Two of 110 control searches scored higher. | Outside the fit. The result missed our threshold and gives no motion. |
 | 27–28 Oct 2014 | Blanco in Chile. Weak light at two predicted locations. We lack an independent measurement of motion. | Outside the fit. Follow-up lead only. |
 | 15, 22, 23 Jul 2015 and 7 Sep 2016 | Subaru in Hawaii. COIAS contributors reported four groups of moving points. Brandon Harvey proposes that the groups belong together. | 14 positions on four nights. The MPC listed all 14 separately on 14 December. |
 | 15 Nov 2017, 17 Sep 2018 and 4 Sep 2019 | Blanco. Possible returns at the predicted locations. The short visits in 2017 and 2018 cannot establish motion on their own. | Three positions on three nights. |
@@ -20,7 +21,7 @@ We used the Subaru trail to choose where to search in Chile. Agreement across te
 
 ## The best fresh tests
 
-- **Subaru, 22 September and 1 October 2014.** The [exact camera check](https://github.com/sandover/subaru-34/tree/main/hsc-2014) retained six and five long exposures respectively. The predicted shifts span 8.87″ and 15.82″. October relies on one late green image. First check whether the target falls on working detectors. Then look for motion within each night and roughly 10 arcminutes of travel between nights. We have the pointings only.
+- **Subaru, 18 September 2014.** Seek raw visit 6428 on detector 9, 21 minutes before the point in visit 6436. The released detector catalog rules out the planned six-image September 22 test. No listed chip covers the October 1 forecast.
 - **Rubin, July 2025.** Five red exposures could show 86″ of motion over five days. Check the two early and three late exposures separately. Save November for a second test. We lack the images.
 
 One arcsecond (″) spans 1/3,600 of a degree. One arcminute spans 60 arcseconds. A point that stays put while the forecast moves suggests a background source. A blank image only counts against the orbit if the detector covers the prediction and recovers artificial points at the expected brightness.

@@ -27,7 +27,7 @@ The [search of 8.8 million isolated measurements](validation/checks/expanded.md)
 
 **Find the point again where the orbit predicts it should move.** Five Rubin exposures from July 2025 could show it crossing 86 arcseconds of sky in five days. The [prediction and test procedure](rubin/README.md) record where to look before examining the pixels. Four November exposures offer a separate check. I have tested the procedure on simulated images only.
 
-Six long [Subaru exposures from September 22, 2014](hsc-2014/README.md) offer another test. The predicted position moves 8.87″ in three hours. The camera index covers the position. We still need to check the individual detectors.
+One [September 18, 2014 Subaru image](hsc-2014/README.md) shows light within a pixel of the prediction. Two of 110 nearby searches found stronger peaks. I left it out of the orbit. An exposure 21 minutes earlier could test for motion if the missing detector recorded usable light.
 
 ## What did the 2019 photographs add?
 

@@ -1,38 +1,50 @@
-# Where Subaru could have caught the object in 2014
+# September 18, 2014 · One point of light, no motion test
 
-**Start with September 22.** The Canadian Astronomy Data Centre (CADC) lists all six long exposures at the predicted positions that night. On October 1 only five of eight long exposures survive the same check. Across three nights, 14 long exposures and five short ones remain worth checking. We have no 2014 Subaru pixels or new sightings.
+**Subaru recorded light less than one pixel from our prediction. Two of 110 nearby searches found stronger peaks.** The result misses our [advance test](test-plan.md). We keep it outside the orbit. One exposure cannot tell us whether the point moved.
 
-## What changed on December 14, 2026
+## What the photographs show
 
-The earlier search allowed 180 arcseconds of extra sky around the path. We queried the [CADC fixed-position index](https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/ssois/documentation.html) at the exact prediction for each image without that margin. A nearby [control position](https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=350.48458%2C-1.415318&extres=no&xyres=no&format=tsv) returns all 22 archive IDs with target name `SSP-Deep-DEEP2-3`. That identifies the survey and field. Subaru's Strategic Program Deep archive is the place to look.
+The Hyper Suprime-Cam Subaru Strategic Program took a 270-second near-infrared exposure of the DEEP2-3 field on September 18. Visit 6436, detector 15, contains the expected location. We subtracted the median sky from nine later exposures with some usable area, requiring at least three references at each pixel. We then searched two circles of radius 1.3 arcseconds, one for each [forecast](predictions.csv). The two forecasts differ in whether they use the proposed 2021 sightings.
 
-| UTC night | Long visits at their predicted positions | Predicted shift from first to last |
-|---|---|---:|
-| September 18 | y 6428, 6436, 6444 | 2.05″ |
-| September 22 | r 7186, 7194, 7202 and i 7254, 7262, 7270 | 8.87″ |
-| October 1 | z 9646, 9654, 9670, 9678 and g 9810 | 15.82″ |
+| Test | Result |
+|---|---|
+| Peak near the forecast including 2021 | 5.23 times the local noise, 0.112″ from the forecast |
+| Peak near the forecast omitting 2021 | 0.81 times the noise |
+| Same search at nearby locations | 108 of 110 scored lower. Our rule required at least 109. |
+| Artificial stars in the comparison patches | We recovered 59 of 110 at magnitude 23 and none at 24 or 25. Larger numbers mean fainter stars. |
 
-The letters indicate filters. A visit means one camera exposure. We count 180 and 270 seconds as long. Each filter also has one 30-second visit. The table excludes those shorter images. An arcsecond (″) spans 1/3,600 of a degree.
+The [measurement](measurement.json) uses 319 of 349 search pixels after quality cuts. Real sky features can leave strong residuals, so the noise score alone overstates the case. The control rank cannot tell us the probability that this point belongs to Subaru 34.
 
-**October depends heavily on a single green image.** The index omits 9662, 9818 and 9826 at their own predictions. The original 17.14″ span included 9826. The four remaining z exposures cover only 3.83″ without the later green exposure. Moving the query 10″ east brings 9818 back into the index. All three missing visits return at a nearby control position. Small changes in telescope aim matter near a field edge.
+**Two follow-up checks use the same light.** We summed a three-pixel radius around the selected peak before subtraction and estimated the sky six to ten pixels away. The [2014 aperture](persistence.csv) scores 5.75 times the scatter of nearby apertures. All six usable later images from 2015–2019 score between −0.20 and 0.90. A steady source of similar brightness looks less likely. Noise, an image defect or an unrelated temporary source could still explain the light.
 
-The index returns −9999 for detector number and pixel coordinates. It cannot tell us whether a working detector covered the target or whether Subaru includes each visit in its processed release. We need the images and masks to settle this. An image missing from the index tells us nothing about the object's brightness.
+The original forecast assumed 09:58:23 UTC. The image header records the midpoint in atomic time. Converting it to UTC gives 09:55:40.389, about 163 seconds earlier. At that time the 21-position orbit predicts pixel (266.915, 267.220), just 0.040″ from the winning pixel (267, 267) on a grid of 0.168″ pixels. This measures the distance to a pixel center. It gives no precision estimate for the object's position. We kept the original score and decision.
 
-## Check the archive and retrieve individual images
+## Why the other pictures matter
 
-1. Use [Subaru's data access page](https://hsc-release.mtk.nao.ac.jp/doc/index.php/data-access__pdr3/). On December 14 the [registration form](https://hsc-release.mtk.nao.ac.jp/datasearch/new_user/new) offered Amateur and Astronomical Research. The [Deep + UltraDeep directory](https://hsc-release.mtk.nao.ac.jp/archive/filetree/pdr3_dud/) and individual image service both require sign-in.
-2. In [Catalog Archive Server](https://hsc-release.mtk.nao.ac.jp/datasearch/), select PDR3 and run [frames.sql](frames.sql). Check timestamps and filters against [the predictions](predictions.csv). The [frame table](https://hsc-release.mtk.nao.ac.jp/schema/schemata/pdr3.pdr3_dud.frame.json) gives a row per detector with four sky corners. The query checks all 22 visits, including the three uncertain ones. We verified column names against the live schema and tested the visit selection locally. We lack a live query result.
-3. Obtain [Subaru's downloadCutout.py](https://hsc-gitlab.mtk.nao.ac.jp/ssp-software/data-access-tools/-/tree/master/pdr3/downloadCutout/) and run the command below in this folder. It requests one sky box per filter, including masks and noise estimates. The service can return other dates. Keep only the matching visits. Subaru calls each single exposure on a common sky grid a [warp](https://hsc-release.mtk.nao.ac.jp/doc/index.php/available-data__pdr3/). Combining many nights into one image can erase the moving dot.
+The [Canadian archive index](camera.json) suggested 19 possible exposures. Subaru's [detector corners](detectors.csv) put only one prediction inside a listed chip across 22 visits. The revised Deep image request returned 62 cutouts across several years. Five match the 2014 list. Visits 6428, 6444, 7194 and 7262 have no finite variance anywhere in their cutouts. No October visit appears. The catalog rules out the planned September 22 six-image test in this release.
+
+**The missing detector could hold a second exposure.** Subaru lists 103 science chips per visit and omits number 9 throughout. Four [estimates of its location](missing.csv) place both forecasts on that chip for visits 6426, 6428, 6444, 7184, 7186, 7252 and 7254. None places October's target on it. These estimates use neighboring detector corners and camera symmetry. They cannot establish image quality.
+
+[Subaru's instrument log](https://subarutelescope.org/Instruments/HSC/hsc_ccd_anomaly.html) records saturation in channels 1 and 2 by September 2014. It lists problems in channels 3 and 4 starting in 2017. Prioritize raw visit 6428, roughly 21 minutes before 6436. Check the channel and calibration first. Visit 6444 lies close to the boundary between halves. Only another exposure can test the roughly one arcsecond of predicted motion on either side of 6436. [NAOJ announced a temporary suspension of the SMOKA raw archive](https://www.adc.nao.ac.jp/) on December 1, 2026.
+
+### Which part of detector 9?
+
+The [camera model](https://github.com/lsst/obs_subaru/blob/main/hsc/camera/camera.py#L242-L283) gives chips 8, 9 and 15 nearly identical orientations. The [amplifier map](https://github.com/lsst/obs_subaru/blob/main/hsc/camera/1_47.fits) and [raw header example](https://subarutelescope.org/Instruments/HSC/hsc_header_v1.txt) put channels 1 and 2 at low detector x. The catalog corners on adjacent chips put low x toward the south. This suggests that the southern half suffered saturation.
+
+Across four estimates and two forecasts, 6428 lands 77–79% of the way from south to north, in channel 4. Look for [detector 009, identifier 1_47](https://subarutelescope.org/Instruments/HSC/ccd.html) in visit 6428 (expected raw frame HSCA00642947). For 6444 the estimate spans 49.6–51.9%. Visits 7186 and 7254 land around 37–40%, likely on saturated channel 2. Verify the actual orientation and masks in the raw files before interpreting brightness.
+
+## Reproduce the checks
+
+Use the [HSC public archive](https://hsc-release.mtk.nao.ac.jp/doc/index.php/data-access__pdr3/) with a registered account. In CAS Search run [frames.sql](frames.sql) on PDR3 Citus and save the gzip CSV as frames.csv.gz. In Image cutout upload [cutouts.txt](cutouts.txt), select warp, PDR3 u/deep (revised), 45asec for each half-size, image, mask and variance. Leave Permit no-data area off. Save the tar as images.tar. The archive supplies single exposures on a common sky grid. Credit the [HSC collaboration and Subaru Telescope](https://hsc-release.mtk.nao.ac.jp/doc/index.php/acknowledging-hsc__pdr3/).
+
+Run from this folder with NumPy, SciPy and Astropy. The last command also needs the public orbit repository root as its second argument and its analysis dependencies.
 
 ```sh
-python3 downloadCutout.py --list=cutouts.txt --type=warp --rerun=pdr3_dud \
-  --sw=45arcsec --sh=45arcsec --image=true --mask=true --variance=true
+python3 detectors.py frames.csv.gz
+python3 missing.py frames.csv.gz
+python3 measure.py images.tar
+python3 persistence.py images.tar
+python3 midpoint.py images.tar ..
 ```
 
-We checked all five [requests](cutouts.txt) with Subaru's own file parser offline. This test checks input syntax only. Before viewing the target, verify timestamps, detector coverage and usable pixels. Set the search radius, detection threshold and comparison paths using local noise. Test September 22 first, compare the two filters separately and reserve October 1 for a prediction without further tuning.
-
-## Repeat the camera check
-
-From this directory run `python3 -B coverage.py` and `python3 -B boundary.py`. These read [the per-visit results](camera.json) and [control searches](boundary.json). Add `--refresh` to either command to repeat its public CADC queries with curl and replace its saved results. Each record includes its exact query URL. The coverage test also checks filter, integration time and midpoint against the forecast. The boundary test varies the October coordinates by 10″ along each axis and by 180″ along both axes.
-
-The forecasts use the earlier orbit including the provisional 2021 measurements, before we added 2017 and 2018. We use the `all` coordinate columns. The shifts above use the difference in right ascension times the cosine of declination, combined with the declination change by Pythagoras. These shifts describe the expected motion only.
+Positive margins indicate positions inside a detector. Negative values measure a violation of a straight edge, not necessarily distance to the nearest corner. The [original index check](coverage.py) and [edge tests](boundary.py) use the saved CADC responses. Run each without arguments to review the earlier selection.
