@@ -2,7 +2,9 @@
 
 [Primary fit](astrometry/primary.psv) · [Original positions](astrometry/original.psv) · [Original 80-column records](astrometry/original.obs) · [Follow-up](FOLLOWUP.md)
 
-For an independent orbit, load the primary file into [Find_Orb](https://www.projectpluto.com/fo.htm). The [ADES](https://docs.minorplanetcenter.net/mpc-ops-docs/observations/ades-format/) pipe-separated rows give UTC, observatory code and decimal degrees. A common local label groups the proposed object. The original records preserve the individual report IDs. Each file stands alone. Combining overlapping files would double-count observations.
+For an independent orbit calculation, read the primary table as pipe-separated text. Run `python check_tables.py` to compare times, station codes and angles with the fit inputs and original 80-column records. The [ADES](https://docs.minorplanetcenter.net/mpc-ops-docs/observations/ades-format/) pipe-separated rows give UTC, observatory code and decimal degrees. A common local label groups the proposed object. The original records preserve the individual report IDs. Each file stands alone. Combining overlapping files would double-count observations.
+
+**Independent format check.** I parsed each file in `astrometry/*.psv` with Project Pluto’s [adestest](https://github.com/Bill-Gray/lunar/tree/110ab53d46e3e5f1952318360e7bb01cb4884674). From that source tree, run `make adestest`, then pass one PSV file to the executable. Observation counts, labels and stations matched. Times agreed within one millisecond and coordinates within 0.000000011 degrees after conversion. This checks the reader. An independent orbit solution would also test the dynamics and weighting.
 
 These are analysis exports. They omit submission metadata and uncertainty weights. UNK leaves the reference catalog unspecified in this simplified export. Extra digits preserve the input coordinates through conversion. They do not measure precision. Different weights, observatory models and gravitational forces can change the fit.
 
@@ -27,6 +29,12 @@ All target peaks exceed three. I chose this diagnostic after seeing the data. Th
 
 ## Which positions matter?
 
-[Original table](data/positions.csv) · [Seven DECam positions](astrometry/additional.psv) · [Four held-out CFHT positions](astrometry/excluded.psv)
+[Original table](data/positions.csv) · [Seven DECam positions](astrometry/additional.psv) · [Earlier CFHT comparison, site approximation 568](astrometry/excluded.psv) · [Filed CFHT remeasurements, T14](astrometry/filed-2012.psv)
 
 The primary file combines 14 Subaru and seven DECam positions. Several DECam positions summarize sequences at a reference time. Preserve the assigned weights from the CSV to reproduce the published fit. The excluded file keeps the original 568 approximation. The [MPC filing](cfht/README.md) used remeasured centers and T14.
+
+**Count the 2012 exposures once.** The T14 file reproduces the astrometry and photometry sent to the MPC. It contains the four R rows with empty rejection lists in the [measurement results](cfht/cfht-centers/results.json), rounded for filing. Match by UTC. The earlier file uses different centers on those same images. Neither file enters the 21-position orbit.
+
+For the reference fit, join [positions.csv](data/positions.csv) by UTC and station. Divide each east and north residual by its row's `sigma_arcsec` before squaring. Subaru uses 0.20″ per axis, D1–D3 use 0.25″ and D4–D7 use 0.35″. Station 807 represents Cerro Tololo in this calculation. The measurements from combined exposures are analysis inputs only.
+
+For the 2012 image in the opening figure, DATE-OBS gives only the calendar day. Use MJD-OBS for the start or combine DATE-OBS with UTC-OBS, then add half the exposure duration. A date-only interpretation can trigger a FITS time warning. The plotted C1 midpoint is 11:39:03.390 UTC.

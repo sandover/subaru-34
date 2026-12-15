@@ -26,3 +26,6 @@ for n in (3, 5, 7, 21):
         round(actual["max_cfht_arcsec"], 3),
         flush=True,
     )
+
+from check_tables import check as check_exports
+check_exports()

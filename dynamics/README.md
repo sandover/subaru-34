@@ -29,7 +29,7 @@ All 17 paths change semimajor axis by more than 1.5 au from their starting value
 
 ## Reproduce
 
-Install the [analysis dependencies](../README.md#repeat-the-follow-up-analyses). This release includes the original orbit and its measurements. Use [JPL DE440s](https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440s.bsp) with SHA-256 `c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2`. Run from this directory with the absolute kernel path in the shell variable `K`. The chart also needs rsvg-convert.
+Install the [analysis dependencies](../README.md#reproduce-the-fits). This release includes the original orbit and its measurements. Use [JPL DE440s](https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440s.bsp) with SHA-256 `c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2`. Run from this directory with the absolute kernel path in the shell variable `K`. The chart also needs rsvg-convert.
 
 ```sh
 python initial.py "$K"

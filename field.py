@@ -60,7 +60,16 @@ for ax, i in zip(axes.flat, indices):
         band = (
             im.header.get("FILTER", h[0].header.get("FILTER")).split()[0].split(".")[0]
         )
-        w = WCS(im.header).celestial
+        header = im.header.copy()
+        if key == "C1":
+            # MegaCam records the date and UTC start in separate keywords.
+            from astropy.time import Time
+            start = Time(header["DATE-OBS"] + "T" + header["UTC-OBS"], scale="utc")
+            assert abs((start.mjd - header["MJD-OBS"]) * 86400) < 0.02
+            header["DATE-OBS"] = start.isot
+            if "RADECSYS" in header and "RADESYS" not in header:
+                header.rename_keyword("RADECSYS","RADESYS")
+        w = WCS(header).celestial
         xx, yy = w.all_world2pix(
             a - x / (3600 * np.cos(np.deg2rad(b))), b + y / 3600, 0
         )

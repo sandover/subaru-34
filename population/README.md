@@ -42,7 +42,7 @@ Surveys preferentially detect brighter objects and many cover the sky near the e
 
 ## Repeat the comparison
 
-Install the [analysis dependencies](../README.md#repeat-the-follow-up-analyses). From this directory, use the included orbit and the [JPL DE440s ephemeris](https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440s.bsp) (SHA-256 `c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2`).
+Install the [analysis dependencies](../README.md#reproduce-the-fits). From this directory, use the included orbit and the [JPL DE440s ephemeris](https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440s.bsp) (SHA-256 `c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2`).
 
 ```sh
 python compare.py --ephemeris /path/to/de440s.bsp

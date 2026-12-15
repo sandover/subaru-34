@@ -4,6 +4,14 @@
 
 Can one orbit explain a faint point of light on 11 nights over six years? Four short sequences of Subaru observations and seven later positions from Chile fit an orbit beyond Neptune. Four possible sightings in Hawaii from 2012 would extend the span to nine years. I left them out of the fit.
 
+**What limits the case?** The Subaru sightings guided the search in Chile. Several Chilean sequences are short, and a stationary source could explain one November night. The 2012 comparison and the filing use the same four images.
+
+| Data | In the reference orbit? | Reporting status |
+|---|---|---|
+| [14 Subaru positions](astrometry/original.psv) | Yes | COIAS contributors reported them |
+| [7 DECam positions](astrometry/additional.psv) | Yes | I have not submitted these measurements |
+| [4 CFHT positions from 2012](astrometry/filed-2012.psv) | No | I filed the remeasurements under T14. [How these differ from the original test](REVIEW.md#which-positions-matter) |
+
 ![Six fields from 2012 to 2021 with predicted positions and measured centers](figures/guide.png)
 
 *Each panel shows a different patch of sky around the measured position. Cyan rings mark the orbit prediction and gold ticks mark the measured center. The bright neighbor near D5 complicates that measurement. The fit uses all five Chilean nights shown here. Only C1 tests an earlier year.* [Without markers](figures/fields.png) · [Exposures and processing](REVIEW.md)

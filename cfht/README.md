@@ -7,7 +7,7 @@ Four red exposures show a faint point moving southwest. The original analysis al
 | Which exposures give usable positions? | [Individual measurements](cfht-centers/README.md) and [selection rule](cfht-centers/plan.md). Four red and one green passed. I reported only the complete red sequence. |
 | Did I place the images correctly? | [Known asteroid controls](cfht-controls/README.md) and [Gaia star check](cfht-report/plate-check.json). |
 | Could a variable star mimic motion? | [Eight-image comparison](cfht-motion/README.md). The last red exposure matters. Without it the red sequence alone favors a stationary source. |
-| What went to the MPC? | [Reporting decision](cfht-report/README.md). Filter [these results](cfht-centers/results.json) to band R with an empty reject list. The uncertainties assume I picked the right source. |
+| What went to the MPC? | [Four filed positions](../astrometry/filed-2012.psv) · [Reporting decision](cfht-report/README.md). Filter [these results](cfht-centers/results.json) to band R with an empty reject list. The uncertainties assume I picked the right source. |
 
 The [original table](../data/positions.csv) retains C1–C4 and the historical Maunakea code 568 for reproducibility. The filing uses new centers for the same exposures and the CFHT-specific code T14. I asked the MPC to check attribution. Neither set enters the main orbit. The [earlier fit](centers.json) and the [remeasured fit](cfht-report/plate-check.json) use different estimates of the centers.
 
