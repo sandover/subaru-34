@@ -3,8 +3,8 @@
 quadruple of COIAS/T09 ITF tracklets admit a bound orbit near 42 au
 fitting all its positions within the real linkage's envelope?
 
-Sampling (uniform over quadruples): an anchor tracklet is drawn with
-probability proportional to its configuration-matched quadruple count
+Sampling (uniform over valid unordered four-tracklet sets): an anchor tracklet is drawn with
+probability proportional to the product of its raw slot sizes
 (fp_prep.py), then one candidate per slot uniformly, all four tracklets
 distinct and slots 2/3 on different nights. Windows: |dt - dt_slot| <=
 2 d, sky distance to the slot position <= 0.30 deg (fp_prep.py).
@@ -19,7 +19,7 @@ Pipeline per trial (identical for the real linkage under --calibrate):
    and has max residual <= ENVELOPE (0.203 arcsec, the published
    first_21 fit's largest Subaru residual, results/orbit.json).
 
-Every trial is appended as one JSON line to the --out file.
+Write a new output file with one JSON record per trial.
 """
 import argparse
 import json
@@ -102,6 +102,8 @@ def run_pipeline(rows, first_rows):
     sf = fp_screen.ScreenFit(rows)
     best, results = sf.fit(first_rows)
     finite = [r for r in results if r.get('max_resid') is not None]
+    if not finite:
+        raise RuntimeError('all screen fits failed')
     if finite:
         r_any = min(finite, key=lambda r: r['max_resid'])
         rec['screen_any'] = dict(max_resid=r_any['max_resid'],
@@ -164,11 +166,15 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--trials', type=int, default=600)
     ap.add_argument('--seed', type=int, default=20261214)
-    ap.add_argument('--out', default='fp_mc_results.jsonl')
+    ap.add_argument('--out', default='fp_uniform.jsonl')
     ap.add_argument('--calibrate', action='store_true')
+    ap.add_argument('--pool', type=Path, default=Path(__file__).parent)
+    ap.add_argument('--native', type=Path)
     args = ap.parse_args()
+    if args.native:
+        fp_screen.use_native(args.native.resolve())
     vdir = Path(__file__).parent
-    pool = Pool(vdir)
+    pool = Pool(args.pool)
     if args.calibrate:
         calibrate(pool)
         return
@@ -178,28 +184,22 @@ def main():
     weights /= weights.sum()
     done = 0
     attempts = 0
-    with open(vdir / args.out, 'a') as fh:
+    with open(vdir / args.out, 'x') as fh:
         while done < args.trials:
             attempts += 1
             ai = int(rng.choice(eligible, p=weights))
             cands = pool.slot_candidates(ai)
             if any(len(c) == 0 for c in cands):
                 continue
-            picks = []
-            used = {ai}
-            ok = True
-            for k in range(3):
-                avail = [c for c in cands[k] if int(c) not in used]
-                if k == 1 and picks:
-                    avail = [c for c in avail
-                             if pool.night[c] != pool.night[picks[0]]]
-                if not avail:
-                    ok = False
-                    break
-                pick = int(rng.choice(avail))
-                picks.append(pick)
-                used.add(pick)
-            if not ok:
+            # Draw all slots independently. Redrawing only the conflicting
+            # slot would overweight assignments with few valid partners.
+            picks = [int(rng.choice(c)) for c in cands]
+            if len(set(pool.night[[ai, *picks]])) != 4:
+                continue
+            # Overlapping early slots can represent a set twice. Keep
+            # the chronological assignment whenever both are possible.
+            if (pool.night[picks[0]] > pool.night[picks[1]]
+                    and picks[0] in cands[1] and picks[1] in cands[0]):
                 continue
             tracklets = [ai] + picks
             desigs = [str(pool.desig[t]) for t in tracklets]
@@ -207,13 +207,8 @@ def main():
                 continue  # the real linkage is not a null trial
             rows, first = pool.rows_for(tracklets)
             t0 = time.time()
-            try:
-                rec = run_pipeline(rows, first)
-            except Exception as exc:
-                rec = dict(n_pos=len(rows), success=False, promoted=False,
-                           screen_best=None, polishes=[],
-                           error=f'{type(exc).__name__}: {exc}')
-            rec.update(trial=done, tracklets=desigs,
+            rec = run_pipeline(rows, first)
+            rec.update(seed=args.seed, trial=done, tracklets=desigs, nights=pool.night[tracklets].tolist(),
                        wall_s=round(time.time() - t0, 2))
             fh.write(json.dumps(rec, default=str) + '\n')
             fh.flush()

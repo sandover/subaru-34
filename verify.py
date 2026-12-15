@@ -1,9 +1,9 @@
 """Refit the four arcs without fetching detector files."""
 
 import hashlib
-
-
 import json
+import subprocess
+import sys
 from pathlib import Path
 import numpy as np
 import orbit
@@ -29,3 +29,6 @@ for n in (3, 5, 7, 21):
 
 from check_tables import check as check_exports
 check_exports()
+
+subprocess.run([sys.executable, "validation/replay/check.py"], check=True)
+subprocess.run([sys.executable, "validation/check_dynamics.py"], check=True)

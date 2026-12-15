@@ -4,6 +4,8 @@
 
 I searched the MPC’s [isolated observations](https://docs.minorplanetcenter.net/mpc-ops-docs/identifications/) for groups with compatible motion. The search tested trial distances of 24–200 astronomical units (au) and gaps of 2–45 days. The December 11 search found 128 possible three-night links. Of these, 55 joined different report IDs, including 54 from Subaru. Fifteen of the 55 fit bound orbits with a root mean square error below 1″. Four predicted the middle night within 0.75″ by the same measure. Entry 34 was one of those four, linking July 15, 22 and 23 of 2015. A longer search added the September 2016 pair. I then used trial orbits to select archive images and search positions. This selection matters for every test below.
 
+The [catalog replay](validation/replay/README.md) repeats the search through the fourth Subaru night. It compares the strongest return in each scrambled catalog with the observed fit. The [random four-group check](validation/search3_false_positive_summary.md) asks a narrower question and documents corrections to the original pilot.
+
 [COIAS](https://web-coias.u-aizu.ac.jp/details/procedure) assigns the H identifiers. To check current status, query the MPC’s [Where Are My Observations API](https://docs.minorplanetcenter.net/mpc-ops-docs/apis/wamo/) with the following request body.
 
 ```json

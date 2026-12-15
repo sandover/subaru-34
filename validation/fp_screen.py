@@ -14,7 +14,7 @@ value is -0.0159 au/day, of which only -0.0013 is the object's
 heliocentric radial velocity. The grid is therefore centered per trial
 at rho_dot0 = -(observer velocity . sightline), the value that makes
 the heliocentric velocity perpendicular to the sightline, with offsets
-+-0.0035 au/day in 0.001 steps -- spanning the full bound heliocentric
++-0.0035 au/day in 0.001 steps -- sampling much of the bound heliocentric
 radial-velocity range at 35-50 au (escape speed 0.0034-0.0041 au/day).
 At each grid value it fits the remaining five quantities --
 attributable (alpha, delta, alpha_dot, delta_dot at the epoch
@@ -57,7 +57,7 @@ def _stumpff(z):
         c[pos] = (1 - np.cos(w)) / z[pos]
     if neg.any():
         w = np.sqrt(-z[neg])
-        s[neg] = (np.cosh(w) - 1) / ((-z[neg]) * w)
+        s[neg] = (np.sinh(w) - w) / ((-z[neg]) * w)
         c[neg] = (1 - np.cosh(w)) / z[neg]
     if mid.any():
         zm = z[mid]
@@ -94,6 +94,28 @@ def kepler_propagate(state, dt):
     F = 1 - chi * chi * c / rn
     G = t - chi ** 3 * s / sq
     return F[:, None] * r0 + G[:, None] * v0
+
+
+def use_native(path):
+    """Enable the optional C++ implementation after testing both conic signs."""
+    global kepler_propagate
+    import ctypes as ct
+    native = ct.CDLL(str(path)).propagate
+    arr = np.ctypeslib.ndpointer(dtype=np.float64, flags="C_CONTIGUOUS")
+    native.argtypes = [arr, arr, ct.c_int, arr]
+    native.restype = None
+
+    def fast(state, dt):
+        out = np.empty((len(dt), 3))
+        native(np.ascontiguousarray(state, float), np.ascontiguousarray(dt, float), len(dt), out)
+        return out
+
+    for speed in (.002, .006):
+        state = np.array([42., 0., 0., .0001, speed, 0.])
+        dt = np.array([-420., 0., 7., 420.])
+        np.testing.assert_allclose(fast(state, dt), kepler_propagate(state, dt),
+                                   rtol=0, atol=1e-11)
+    kepler_propagate = fast
 
 
 class ScreenFit:

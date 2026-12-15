@@ -1,8 +1,10 @@
 # Subaru 34 · A proposed trans-Neptunian orbit from four Subaru tracklets
 
-**Brandon Harvey · First published 13 December 2026 · Updated 14 December 2026 · Proposed linkage, awaiting independent review**
+**Brandon Harvey · First published 13 December 2026 · Updated 15 December 2026 · Proposed linkage, awaiting independent review**
 
 Can one orbit explain a faint point of light on 11 nights over six years? Four short sequences of Subaru observations and seven later positions from Chile fit an orbit beyond Neptune. Four possible sightings in Hawaii from 2012 would extend the span to nine years. I left them out of the fit.
+
+**Could the search find a convincing coincidence?** In [512 scrambled catalog searches](validation/replay/README.md), two produced a four-night link. Neither matched the precision of Subaru 34. This test leaves open the possibility that the first three nights belong together and the fourth belongs to something else.
 
 **What limits the case?** The Subaru sightings guided the search in Chile. Several Chilean sequences are short, and a stationary source could explain one November night. The 2012 comparison and the filing use the same four images.
 

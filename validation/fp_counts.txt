@@ -1,0 +1,8 @@
+T09+H observations: 872058
+tracklets: 225418
+pool saved: 225418 tracklets, epochs MJD 56742..58879, n_obs median 4 mean 3.87, frac n>=2: 1.000
+anchors with >=1 candidate in every slot: 2102 of 225418
+raw slot products (before rejection): 60273815
+quadruples per eligible anchor: median 19568, mean 28675, p90 69832, max 168740
+distinct-night ordered proposals before excluding target: 45093017
+unique sets before excluding target: 39533451

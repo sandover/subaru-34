@@ -80,6 +80,8 @@ def main():
     Us = Umean[order_m]
     cos_tol = np.cos(np.radians(TOL_SKY))
     total = 0
+    distinct = 0
+    duplicates = 0
     anchors_with = 0
     per_anchor = np.zeros(ntrk, dtype=np.int64)
     slot_counts = np.zeros((ntrk, 3), dtype=np.int64)
@@ -87,31 +89,45 @@ def main():
         ra_a = np.degrees(np.arctan2(Umean[i, 1], Umean[i, 0])) % 360
         dec_a = np.degrees(np.arcsin(Umean[i, 2]))
         counts = []
+        slots = []
         for (dt, dra, ddec) in SLOTS:
             lo = np.searchsorted(Ms, mjd_mean[i] + dt - TOL_T)
             hi = np.searchsorted(Ms, mjd_mean[i] + dt + TOL_T)
             if hi <= lo:
                 counts.append(0)
+                slots.append([])
                 continue
             ra_s = ra_a + dra / np.cos(np.radians(dec_a))
             dec_s = dec_a + ddec
             us = unit(np.array([ra_s]), np.array([dec_s]))[0]
             dots = Us[lo:hi] @ us
             # the anchor cannot fall in its own +7d/+420d slices
-            counts.append(int((dots >= cos_tol).sum()))
+            slots.append(order_m[lo:hi][dots >= cos_tol])
+            counts.append(len(slots[-1]))
         q = counts[0] * counts[1] * counts[2]
         per_anchor[i] = q
         slot_counts[i] = counts
         total += q
+        if q:
+            # Only the two early windows overlap. Remove all same-night pairs.
+            nights, sizes = np.unique(trk_night[slots[0]], return_counts=True)
+            excluded = sum(int(n)*int(np.sum(trk_night[slots[1]] == day))
+                           for day,n in zip(nights,sizes))
+            distinct += q - excluded * counts[2]
+            overlap = np.intersect1d(slots[0], slots[1])
+            _, size = np.unique(trk_night[overlap], return_counts=True)
+            duplicates += int((len(overlap)**2 - size @ size) // 2) * counts[2]
         anchors_with += all(c > 0 for c in counts)
     nz = per_anchor[per_anchor > 0]
     print(f'anchors with >=1 candidate in every slot: {anchors_with} '
           f'of {ntrk}')
-    print(f'total configuration-matched quadruples: {total}')
+    print(f'raw slot products (before rejection): {total}')
     print(f'quadruples per eligible anchor: median {np.median(nz):.0f}, '
           f'mean {nz.mean():.0f}, p90 {np.percentile(nz, 90):.0f}, '
           f'max {nz.max()}')
-    np.savez('fp_quad_counts.npz', per_anchor=per_anchor,
+    print('distinct-night ordered proposals before excluding target:', distinct)
+    print('unique sets before excluding target:', distinct - duplicates)
+    np.savez('fp_quad_counts.npz', per_anchor=per_anchor, unique_sets=distinct-duplicates,
              slot_counts=slot_counts)
 
 

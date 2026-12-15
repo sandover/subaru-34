@@ -1,0 +1,33 @@
+{
+ "n_pos": 14,
+ "screen_best": {
+  "max_resid": 0.19598132879894095,
+  "distance": 43.14597224144598,
+  "e": 0.9953023338193694,
+  "rho_dot": -0.012204866267672042
+ },
+ "promoted": true,
+ "polishes": [
+  {
+   "rho_dot": -0.012204866267672042,
+   "converged": true,
+   "bound": true,
+   "distance": 43.144252372482384,
+   "max_resid": 0.1969963949657122,
+   "e": 0.9953786695136156,
+   "success": true
+  }
+ ],
+ "success": true,
+ "screen_any": {
+  "max_resid": 0.19166141636884948,
+  "bound": false,
+  "distance": 43.08709891203221
+ },
+ "screen_bound": {
+  "max_resid": 0.19598132879894095,
+  "distance": 43.14597224144598,
+  "e": 0.9953023338193694
+ },
+ "wall_s": 0.6797118186950684
+}
