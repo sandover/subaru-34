@@ -1,0 +1,66 @@
+[
+  {
+    "exposure": 482763,
+    "midpoint_utc": "2015-10-08T02:45:37.287",
+    "detector": "S1",
+    "fwhm_pixels": 5.447121,
+    "positions": {
+      "saved_joint_deg": {
+        "edge_pixels": 131.04423081748882,
+        "forced_score": 0.3214425787950139,
+        "peak_score": 2.421326425796641,
+        "peak_offset_pixels": [
+          -1.5,
+          4.5
+        ],
+        "control_count": 320,
+        "control_peaks_as_high": 38,
+        "header_model_5sigma_mag": null
+      },
+      "saved_without_2021_deg": {
+        "edge_pixels": 129.3483566095358,
+        "forced_score": -1.0728857380678931,
+        "peak_score": 1.386863254701712,
+        "peak_offset_pixels": [
+          -3.0,
+          -4.0
+        ],
+        "control_count": 320,
+        "control_peaks_as_high": 183,
+        "header_model_5sigma_mag": null
+      }
+    }
+  },
+  {
+    "exposure": 580879,
+    "midpoint_utc": "2016-10-05T03:37:53.236",
+    "detector": "S14",
+    "fwhm_pixels": 5.040281,
+    "positions": {
+      "saved_joint_deg": {
+        "edge_pixels": 124.5716656639811,
+        "forced_score": 2.6900238837524966,
+        "peak_score": 2.988876792098421,
+        "peak_offset_pixels": [
+          1.0,
+          0.5
+        ],
+        "control_count": 320,
+        "control_peaks_as_high": 26,
+        "header_model_5sigma_mag": 23.775476091052326
+      },
+      "saved_without_2021_deg": {
+        "edge_pixels": 125.86348332729494,
+        "forced_score": 2.1639800565581506,
+        "peak_score": 3.2162587776821265,
+        "peak_offset_pixels": [
+          0.0,
+          2.0
+        ],
+        "control_count": 320,
+        "control_peaks_as_high": 25,
+        "header_model_5sigma_mag": 23.857041090341596
+      }
+    }
+  }
+]

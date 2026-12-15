@@ -1,0 +1,42 @@
+[
+  {
+    "exposure": 482763,
+    "midpoint_utc": "2015-10-08T02:45:37.287",
+    "seconds": 90.0,
+    "band": "g",
+    "proposal": "2012B-0001",
+    "detector": "S1",
+    "ccd": 25,
+    "filename": "6aaeac22b26e146ee41d6e97f96fceaa-24.fits.fz",
+    "url": "https://astroarchive.noirlab.edu/api/retrieve/6aaeac22b26e146ee41d6e97f96fceaa/?hdus=24",
+    "sha256": "a1215ea7e11c66357d71fb0caa945218f2c3798020b2e2249c6cf5206d8a50dd",
+    "saved_joint_deg": [
+      351.4541624421017,
+      -1.1025036380783977
+    ],
+    "saved_without_2021_deg": [
+      351.4538595115563,
+      -1.102627061007153
+    ]
+  },
+  {
+    "exposure": 580879,
+    "midpoint_utc": "2016-10-05T03:37:53.236",
+    "seconds": 90.0,
+    "band": "g",
+    "proposal": "2012B-0001",
+    "detector": "S14",
+    "ccd": 13,
+    "filename": "dfaa76484ef4267c4797d5a307879654-12.fits.fz",
+    "url": "https://astroarchive.noirlab.edu/api/retrieve/dfaa76484ef4267c4797d5a307879654/?hdus=12",
+    "sha256": "81b982a86e08fd4123ec1a9c888ed916360a00b7466de413442522678a428027",
+    "saved_joint_deg": [
+      352.7462667322139,
+      -0.6432276277114916
+    ],
+    "saved_without_2021_deg": [
+      352.7461723039233,
+      -0.643289718685115
+    ]
+  }
+]

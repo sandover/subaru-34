@@ -60,6 +60,8 @@ Subaru took the original images, and COIAS contributors reported the moving sour
 
 I submitted only the four CFHT measurements to the MPC. I have not submitted the seven DECam positions.
 
+Two additional October green images cover earlier forecasts. Neither adds an observing night. [Detector checks and pixel replay](decam-october/README.md).
+
 [All positions](data/positions.csv) · [Detector downloads](data/images.csv) · [Timeline and MPC filing](cfht/TIMELINE.md) · [Methods](METHODS.md)
 
 ## Selection and its limits
