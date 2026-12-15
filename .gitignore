@@ -5,3 +5,5 @@ validation/downloads/
 validation/itf.txt
 validation/itf_obs.npz
 validation/ossos_seps.npz
+validation/fp_pool.npz
+validation/fp_quad_counts.npz
