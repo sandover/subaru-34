@@ -1,0 +1,442 @@
+[
+  {
+    "mjd": 57638.35941,
+    "forecast": [
+      353.23801437245095,
+      -0.42135900319878666
+    ],
+    "closest_arcsec": 2879.909489545779,
+    "within30arcmin": 0,
+    "enclosed": null
+  },
+  {
+    "mjd": 57638.36229,
+    "forecast": [
+      353.23796220571,
+      -0.4213814703013648
+    ],
+    "closest_arcsec": 191.3235818707742,
+    "within30arcmin": 113,
+    "enclosed": true
+  },
+  {
+    "mjd": 57638.36512,
+    "forecast": [
+      353.23791093498664,
+      -0.4214035475792129
+    ],
+    "closest_arcsec": 884.8538014594212,
+    "within30arcmin": 20,
+    "enclosed": false
+  },
+  {
+    "mjd": 57638.36797,
+    "forecast": [
+      353.2378592925259,
+      -0.42142578110866
+    ],
+    "closest_arcsec": 5580.868499235397,
+    "within30arcmin": 0,
+    "enclosed": null
+  },
+  {
+    "mjd": 57638.37087,
+    "forecast": [
+      353.2378067346575,
+      -0.421448404934462
+    ],
+    "closest_arcsec": 6237.3388240301865,
+    "within30arcmin": 0,
+    "enclosed": null
+  },
+  {
+    "mjd": 57638.37372,
+    "forecast": [
+      353.23775507400404,
+      -0.4214706389237343
+    ],
+    "closest_arcsec": 2634.8709527730925,
+    "within30arcmin": 0,
+    "enclosed": null
+  },
+  {
+    "mjd": 57638.37414,
+    "forecast": [
+      353.2377474601218,
+      -0.4214739155307743
+    ],
+    "closest_arcsec": 6615.806878677006,
+    "within30arcmin": 0,
+    "enclosed": null
+  },
+  {
+    "mjd": 57638.37657,
+    "forecast": [
+      353.23770340475596,
+      -0.4214928731394806
+    ],
+    "closest_arcsec": 1580.106987626579,
+    "within30arcmin": 6,
+    "enclosed": false
+  },
+  {
+    "mjd": 57638.37943,
+    "forecast": [
+      353.23765154585766,
+      -0.4215151855968498
+    ],
+    "closest_arcsec": 4456.938791061111,
+    "within30arcmin": 0,
+    "enclosed": null
+  },
+  {
+    "mjd": 57638.38805,
+    "forecast": [
+      353.237495196171,
+      -0.4215824363973524
+    ],
+    "closest_arcsec": 7206.222099962788,
+    "within30arcmin": 0,
+    "enclosed": null
+  },
+  {
+    "mjd": 57638.3909,
+    "forecast": [
+      353.23744348805576,
+      -0.42160467173936816
+    ],
+    "closest_arcsec": 5670.41660856502,
+    "within30arcmin": 0,
+    "enclosed": null
+  },
+  {
+    "mjd": 57638.39376,
+    "forecast": [
+      353.23739159162403,
+      -0.4216269853230423
+    ],
+    "closest_arcsec": 6422.529645864605,
+    "within30arcmin": 0,
+    "enclosed": null
+  },
+  {
+    "mjd": 57638.40112,
+    "forecast": [
+      353.2372580103691,
+      -0.4216844087139849
+    ],
+    "closest_arcsec": 2342.559484066756,
+    "within30arcmin": 0,
+    "enclosed": null
+  },
+  {
+    "mjd": 57638.40325,
+    "forecast": [
+      353.2372193442502,
+      -0.4217010274415801
+    ],
+    "closest_arcsec": 300.9412510769919,
+    "within30arcmin": 115,
+    "enclosed": true
+  },
+  {
+    "mjd": 57638.40366,
+    "forecast": [
+      353.2372119011167,
+      -0.4217042263656242
+    ],
+    "closest_arcsec": 4355.612845333662,
+    "within30arcmin": 0,
+    "enclosed": null
+  },
+  {
+    "mjd": 57638.40539,
+    "forecast": [
+      353.2371804934811,
+      -0.42171772431449017
+    ],
+    "closest_arcsec": 2459.196157341659,
+    "within30arcmin": 0,
+    "enclosed": null
+  },
+  {
+    "mjd": 57638.40976,
+    "forecast": [
+      353.23710114886114,
+      -0.421751820647738
+    ],
+    "closest_arcsec": 6520.768323915972,
+    "within30arcmin": 0,
+    "enclosed": null
+  },
+  {
+    "mjd": 57638.41191,
+    "forecast": [
+      353.23706210778386,
+      -0.42176859591958527
+    ],
+    "closest_arcsec": 4067.7504413543884,
+    "within30arcmin": 0,
+    "enclosed": null
+  },
+  {
+    "mjd": 57638.41233,
+    "forecast": [
+      353.2370544808442,
+      -0.42177187296386087
+    ],
+    "closest_arcsec": 4340.664451302892,
+    "within30arcmin": 0,
+    "enclosed": null
+  },
+  {
+    "mjd": 57638.41405,
+    "forecast": [
+      353.23702324568586,
+      -0.42178529328971404
+    ],
+    "closest_arcsec": 3795.2219276190117,
+    "within30arcmin": 0,
+    "enclosed": null
+  },
+  {
+    "mjd": 57638.41621,
+    "forecast": [
+      353.2369840178864,
+      -0.42180214683414674
+    ],
+    "closest_arcsec": 6744.886069779546,
+    "within30arcmin": 0,
+    "enclosed": null
+  },
+  {
+    "mjd": 57638.434,
+    "forecast": [
+      353.2366608553036,
+      -0.4219409592170442
+    ],
+    "closest_arcsec": 5067.942572454806,
+    "within30arcmin": 0,
+    "enclosed": null
+  },
+  {
+    "mjd": 57638.43617,
+    "forecast": [
+      353.2366214290116,
+      -0.4219578919362869
+    ],
+    "closest_arcsec": 411.05910535833493,
+    "within30arcmin": 40,
+    "enclosed": false
+  },
+  {
+    "mjd": 57638.43833,
+    "forecast": [
+      353.236582183289,
+      -0.42197474674802793
+    ],
+    "closest_arcsec": 198.98992395282244,
+    "within30arcmin": 113,
+    "enclosed": true
+  },
+  {
+    "mjd": 57638.44049,
+    "forecast": [
+      353.2365429365884,
+      -0.42199160168295075
+    ],
+    "closest_arcsec": 3403.414276195247,
+    "within30arcmin": 0,
+    "enclosed": null
+  },
+  {
+    "mjd": 57638.44502,
+    "forecast": [
+      353.23646062497403,
+      -0.42202695062649437
+    ],
+    "closest_arcsec": 4202.600921208062,
+    "within30arcmin": 0,
+    "enclosed": null
+  },
+  {
+    "mjd": 57638.44543,
+    "forecast": [
+      353.2364531749986,
+      -0.4220301500056942
+    ],
+    "closest_arcsec": 7057.0491584173615,
+    "within30arcmin": 0,
+    "enclosed": null
+  },
+  {
+    "mjd": 57638.44719,
+    "forecast": [
+      353.2364211944142,
+      -0.4220438839764616
+    ],
+    "closest_arcsec": 1598.1298454431135,
+    "within30arcmin": 6,
+    "enclosed": false
+  },
+  {
+    "mjd": 57638.44937,
+    "forecast": [
+      353.2363815817302,
+      -0.4220608954852021
+    ],
+    "closest_arcsec": 3024.887094834622,
+    "within30arcmin": 0,
+    "enclosed": null
+  },
+  {
+    "mjd": 57638.45154,
+    "forecast": [
+      353.23634215048213,
+      -0.42207782908379954
+    ],
+    "closest_arcsec": 6629.4412914206005,
+    "within30arcmin": 0,
+    "enclosed": null
+  },
+  {
+    "mjd": 57638.45841,
+    "forecast": [
+      353.2362173149449,
+      -0.42213143995781094
+    ],
+    "closest_arcsec": 5896.409298016476,
+    "within30arcmin": 0,
+    "enclosed": null
+  },
+  {
+    "mjd": 57638.4606,
+    "forecast": [
+      353.23617752065553,
+      -0.4221485301483388
+    ],
+    "closest_arcsec": 5564.0901022028675,
+    "within30arcmin": 0,
+    "enclosed": null
+  },
+  {
+    "mjd": 57638.46276,
+    "forecast": [
+      353.2361382719453,
+      -0.42216538635048323
+    ],
+    "closest_arcsec": 7490.382144747738,
+    "within30arcmin": 0,
+    "enclosed": null
+  },
+  {
+    "mjd": 57638.46721,
+    "forecast": [
+      353.23605741434073,
+      -0.42220011363598486
+    ],
+    "closest_arcsec": 2144.2939762382075,
+    "within30arcmin": 0,
+    "enclosed": null
+  },
+  {
+    "mjd": 57638.46935,
+    "forecast": [
+      353.236018531253,
+      -0.42221681413452145
+    ],
+    "closest_arcsec": 180.368072548148,
+    "within30arcmin": 69,
+    "enclosed": true
+  },
+  {
+    "mjd": 57638.47153,
+    "forecast": [
+      353.23597892239695,
+      -0.4222338269162435
+    ],
+    "closest_arcsec": 2383.7477363681396,
+    "within30arcmin": 0,
+    "enclosed": null
+  },
+  {
+    "mjd": 57638.47602,
+    "forecast": [
+      353.2358973465268,
+      -0.4222688673989411
+    ],
+    "closest_arcsec": 4837.644954416069,
+    "within30arcmin": 0,
+    "enclosed": null
+  },
+  {
+    "mjd": 57638.47817,
+    "forecast": [
+      353.2358582866993,
+      -0.42228564643803873
+    ],
+    "closest_arcsec": 394.3549891549806,
+    "within30arcmin": 36,
+    "enclosed": false
+  },
+  {
+    "mjd": 57638.47859,
+    "forecast": [
+      353.23585065658455,
+      -0.42228892421808567
+    ],
+    "closest_arcsec": 4226.608714073319,
+    "within30arcmin": 0,
+    "enclosed": null
+  },
+  {
+    "mjd": 57638.48031,
+    "forecast": [
+      353.23581941008746,
+      -0.42230234755663676
+    ],
+    "closest_arcsec": 874.374498803733,
+    "within30arcmin": 27,
+    "enclosed": false
+  },
+  {
+    "mjd": 57638.48246,
+    "forecast": [
+      353.23578035349226,
+      -0.42231912684013845
+    ],
+    "closest_arcsec": 4712.245585829227,
+    "within30arcmin": 0,
+    "enclosed": null
+  },
+  {
+    "mjd": 57638.48918,
+    "forecast": [
+      353.23565829127375,
+      -0.4223715726481674
+    ],
+    "closest_arcsec": 5032.385955827238,
+    "within30arcmin": 0,
+    "enclosed": null
+  },
+  {
+    "mjd": 57638.49133,
+    "forecast": [
+      353.2356192430496,
+      -0.4223883524388358
+    ],
+    "closest_arcsec": 3885.218403806396,
+    "within30arcmin": 0,
+    "enclosed": null
+  },
+  {
+    "mjd": 57638.49348,
+    "forecast": [
+      353.2355801971946,
+      -0.4224051323528546
+    ],
+    "closest_arcsec": 5522.881371675065,
+    "within30arcmin": 0,
+    "enclosed": null
+  }
+]

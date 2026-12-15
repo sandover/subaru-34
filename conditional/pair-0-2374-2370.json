@@ -1,0 +1,22 @@
+{
+  "old_rms": 0.14115928727571567,
+  "late_rms": 0.10315541849906987,
+  "max_late": 0.145235234834094,
+  "escape_fraction": 0.7930160108643951,
+  "fit_success": true,
+  "within_frozen_cut": true,
+  "index": 0,
+  "shift": [
+    0.0,
+    0.0
+  ],
+  "sep": 2374,
+  "nov": 2370,
+  "bright_core": false,
+  "separation": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ]
+}

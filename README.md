@@ -20,6 +20,10 @@ Can one orbit explain a faint point of light on 11 nights over six years? Four s
 
 [Download fit positions](astrometry/primary.psv) · [Check the evidence](REVIEW.md) · [Plan a follow-up](FOLLOWUP.md)
 
+## Could the wrong pair fit?
+
+[Conditional tests](conditional/README.md) keep the real starting nights fixed. Shifts that reuse the proposed 2016 pair can equal the target fit. Removing that pair changes the result. Displaced image searches also produce convincing peaks, especially in November 2021. The order of six 2019 exposures supports motion but cannot resolve identity.
+
 ## Testing other years
 
 The 21-position orbit predicts all four [filed 2012 measurements](annual/README.md) within 0.224″. Dropping one year at a time gives the largest miss in 2021. These tests share the original image selection. A [check of 330 later pointings](coverage/README.md) finds no additional night. The three nearby DECam pointings all miss at the detector level.
