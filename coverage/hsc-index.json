@@ -1,0 +1,839 @@
+[
+  {
+    "sample": "Swift GRB control",
+    "radec_deg": [
+      3.9522,
+      3.4701
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.95220000%2C3.47010000&extres=no&xyres=no&format=tsv",
+    "matches": [
+      {
+        "Image": "HSCA34835800",
+        "Date/Time": "2025-01-01 06:41:07",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34835800&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      },
+      {
+        "Image": "HSCA34836000",
+        "Date/Time": "2025-01-01 06:47:13",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34836000&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      }
+    ]
+  },
+  {
+    "sample": "HSCA34835800 original_predict_new",
+    "radec_deg": [
+      3.1054020318203968,
+      2.8585968509895054
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.10540203%2C2.85859685&extres=no&xyres=no&format=tsv",
+    "matches": []
+  },
+  {
+    "sample": "HSCA34835800 original_predict_new, conservative east bound",
+    "radec_deg": [
+      3.106395339931821,
+      2.8585968509895054
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.10639534%2C2.85859685&extres=no&xyres=no&format=tsv",
+    "matches": []
+  },
+  {
+    "sample": "HSCA34835800 through_2018",
+    "radec_deg": [
+      3.1047040602598672,
+      2.8582568348894437
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.10470406%2C2.85825683&extres=no&xyres=no&format=tsv",
+    "matches": []
+  },
+  {
+    "sample": "HSCA34835800 through_2018, conservative east bound",
+    "radec_deg": [
+      3.1197157506983584,
+      2.8582568348894437
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.11971575%2C2.85825683&extres=no&xyres=no&format=tsv",
+    "matches": [
+      {
+        "Image": "HSCA34836000",
+        "Date/Time": "2025-01-01 06:47:13",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34836000&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      }
+    ]
+  },
+  {
+    "sample": "HSCA34835800 through_2019",
+    "radec_deg": [
+      3.105509390760762,
+      2.8584817279483574
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.10550939%2C2.85848173&extres=no&xyres=no&format=tsv",
+    "matches": []
+  },
+  {
+    "sample": "HSCA34835800 through_2019, conservative east bound",
+    "radec_deg": [
+      3.111627965165467,
+      2.8584817279483574
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.11162797%2C2.85848173&extres=no&xyres=no&format=tsv",
+    "matches": []
+  },
+  {
+    "sample": "HSCA34836000 original_predict_new",
+    "radec_deg": [
+      3.1054307518965167,
+      2.8586054195184802
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.10543075%2C2.85860542&extres=no&xyres=no&format=tsv",
+    "matches": []
+  },
+  {
+    "sample": "HSCA34836000 original_predict_new, conservative east bound",
+    "radec_deg": [
+      3.106424063607555,
+      2.8586054195184802
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.10642406%2C2.85860542&extres=no&xyres=no&format=tsv",
+    "matches": []
+  },
+  {
+    "sample": "HSCA34836000 through_2018",
+    "radec_deg": [
+      3.104732778214006,
+      2.8582654028643817
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.10473278%2C2.85826540&extres=no&xyres=no&format=tsv",
+    "matches": []
+  },
+  {
+    "sample": "HSCA34836000 through_2018, conservative east bound",
+    "radec_deg": [
+      3.1197445081557347,
+      2.8582654028643817
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.11974451%2C2.85826540&extres=no&xyres=no&format=tsv",
+    "matches": [
+      {
+        "Image": "HSCA34836000",
+        "Date/Time": "2025-01-01 06:47:13",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34836000&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      }
+    ]
+  },
+  {
+    "sample": "HSCA34836000 through_2019",
+    "radec_deg": [
+      3.1055381108351736,
+      2.858490296554574
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.10553811%2C2.85849030&extres=no&xyres=no&format=tsv",
+    "matches": []
+  },
+  {
+    "sample": "HSCA34836000 through_2019, conservative east bound",
+    "radec_deg": [
+      3.111656701477532,
+      2.858490296554574
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.11165670%2C2.85849030&extres=no&xyres=no&format=tsv",
+    "matches": []
+  },
+  {
+    "sample": "RA boundary scan",
+    "radec_deg": [
+      3.1,
+      2.8585
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.10000000%2C2.85850000&extres=no&xyres=no&format=tsv",
+    "matches": []
+  },
+  {
+    "sample": "RA boundary scan",
+    "radec_deg": [
+      3.12,
+      2.8585
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.12000000%2C2.85850000&extres=no&xyres=no&format=tsv",
+    "matches": [
+      {
+        "Image": "HSCA34836000",
+        "Date/Time": "2025-01-01 06:47:13",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34836000&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      }
+    ]
+  },
+  {
+    "sample": "RA boundary scan",
+    "radec_deg": [
+      3.16,
+      2.8585
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.16000000%2C2.85850000&extres=no&xyres=no&format=tsv",
+    "matches": [
+      {
+        "Image": "HSCA34835800",
+        "Date/Time": "2025-01-01 06:41:07",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34835800&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      },
+      {
+        "Image": "HSCA34836000",
+        "Date/Time": "2025-01-01 06:47:13",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34836000&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      }
+    ]
+  },
+  {
+    "sample": "RA boundary scan",
+    "radec_deg": [
+      3.2,
+      2.8585
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.20000000%2C2.85850000&extres=no&xyres=no&format=tsv",
+    "matches": [
+      {
+        "Image": "HSCA34835800",
+        "Date/Time": "2025-01-01 06:41:07",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34835800&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      },
+      {
+        "Image": "HSCA34836000",
+        "Date/Time": "2025-01-01 06:47:13",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34836000&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      }
+    ]
+  },
+  {
+    "sample": "RA boundary scan",
+    "radec_deg": [
+      3.24,
+      2.8585
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.24000000%2C2.85850000&extres=no&xyres=no&format=tsv",
+    "matches": [
+      {
+        "Image": "HSCA34835800",
+        "Date/Time": "2025-01-01 06:41:07",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34835800&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      },
+      {
+        "Image": "HSCA34836000",
+        "Date/Time": "2025-01-01 06:47:13",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34836000&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      }
+    ]
+  },
+  {
+    "sample": "RA boundary scan",
+    "radec_deg": [
+      3.28,
+      2.8585
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.28000000%2C2.85850000&extres=no&xyres=no&format=tsv",
+    "matches": [
+      {
+        "Image": "HSCA34835800",
+        "Date/Time": "2025-01-01 06:41:07",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34835800&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      },
+      {
+        "Image": "HSCA34836000",
+        "Date/Time": "2025-01-01 06:47:13",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34836000&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      }
+    ]
+  },
+  {
+    "sample": "RA boundary scan",
+    "radec_deg": [
+      3.32,
+      2.8585
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.32000000%2C2.85850000&extres=no&xyres=no&format=tsv",
+    "matches": [
+      {
+        "Image": "HSCA34835800",
+        "Date/Time": "2025-01-01 06:41:07",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34835800&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      },
+      {
+        "Image": "HSCA34836000",
+        "Date/Time": "2025-01-01 06:47:13",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34836000&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      }
+    ]
+  },
+  {
+    "sample": "RA boundary scan",
+    "radec_deg": [
+      4.6,
+      2.8585
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=4.60000000%2C2.85850000&extres=no&xyres=no&format=tsv",
+    "matches": [
+      {
+        "Image": "HSCA34835800",
+        "Date/Time": "2025-01-01 06:41:07",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34835800&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      },
+      {
+        "Image": "HSCA34836000",
+        "Date/Time": "2025-01-01 06:47:13",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34836000&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      }
+    ]
+  },
+  {
+    "sample": "RA boundary scan",
+    "radec_deg": [
+      4.7,
+      2.8585
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=4.70000000%2C2.85850000&extres=no&xyres=no&format=tsv",
+    "matches": []
+  },
+  {
+    "sample": "RA boundary scan",
+    "radec_deg": [
+      4.8,
+      2.8585
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=4.80000000%2C2.85850000&extres=no&xyres=no&format=tsv",
+    "matches": []
+  },
+  {
+    "sample": "RA boundary scan",
+    "radec_deg": [
+      3.1,
+      3.4701
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.10000000%2C3.47010000&extres=no&xyres=no&format=tsv",
+    "matches": []
+  },
+  {
+    "sample": "RA boundary scan",
+    "radec_deg": [
+      3.12,
+      3.4701
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.12000000%2C3.47010000&extres=no&xyres=no&format=tsv",
+    "matches": [
+      {
+        "Image": "HSCA34836000",
+        "Date/Time": "2025-01-01 06:47:13",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34836000&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      }
+    ]
+  },
+  {
+    "sample": "RA boundary scan",
+    "radec_deg": [
+      3.16,
+      3.4701
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.16000000%2C3.47010000&extres=no&xyres=no&format=tsv",
+    "matches": [
+      {
+        "Image": "HSCA34835800",
+        "Date/Time": "2025-01-01 06:41:07",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34835800&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      },
+      {
+        "Image": "HSCA34836000",
+        "Date/Time": "2025-01-01 06:47:13",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34836000&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      }
+    ]
+  },
+  {
+    "sample": "RA boundary scan",
+    "radec_deg": [
+      3.2,
+      3.4701
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.20000000%2C3.47010000&extres=no&xyres=no&format=tsv",
+    "matches": [
+      {
+        "Image": "HSCA34835800",
+        "Date/Time": "2025-01-01 06:41:07",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34835800&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      },
+      {
+        "Image": "HSCA34836000",
+        "Date/Time": "2025-01-01 06:47:13",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34836000&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      }
+    ]
+  },
+  {
+    "sample": "RA boundary scan",
+    "radec_deg": [
+      3.24,
+      3.4701
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.24000000%2C3.47010000&extres=no&xyres=no&format=tsv",
+    "matches": [
+      {
+        "Image": "HSCA34835800",
+        "Date/Time": "2025-01-01 06:41:07",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34835800&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      },
+      {
+        "Image": "HSCA34836000",
+        "Date/Time": "2025-01-01 06:47:13",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34836000&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      }
+    ]
+  },
+  {
+    "sample": "RA boundary scan",
+    "radec_deg": [
+      3.28,
+      3.4701
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.28000000%2C3.47010000&extres=no&xyres=no&format=tsv",
+    "matches": [
+      {
+        "Image": "HSCA34835800",
+        "Date/Time": "2025-01-01 06:41:07",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34835800&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      },
+      {
+        "Image": "HSCA34836000",
+        "Date/Time": "2025-01-01 06:47:13",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34836000&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      }
+    ]
+  },
+  {
+    "sample": "RA boundary scan",
+    "radec_deg": [
+      3.32,
+      3.4701
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.32000000%2C3.47010000&extres=no&xyres=no&format=tsv",
+    "matches": [
+      {
+        "Image": "HSCA34835800",
+        "Date/Time": "2025-01-01 06:41:07",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34835800&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      },
+      {
+        "Image": "HSCA34836000",
+        "Date/Time": "2025-01-01 06:47:13",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34836000&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      }
+    ]
+  },
+  {
+    "sample": "RA boundary scan",
+    "radec_deg": [
+      4.6,
+      3.4701
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=4.60000000%2C3.47010000&extres=no&xyres=no&format=tsv",
+    "matches": [
+      {
+        "Image": "HSCA34835800",
+        "Date/Time": "2025-01-01 06:41:07",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34835800&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      },
+      {
+        "Image": "HSCA34836000",
+        "Date/Time": "2025-01-01 06:47:13",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34836000&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      }
+    ]
+  },
+  {
+    "sample": "RA boundary scan",
+    "radec_deg": [
+      4.7,
+      3.4701
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=4.70000000%2C3.47010000&extres=no&xyres=no&format=tsv",
+    "matches": []
+  },
+  {
+    "sample": "RA boundary scan",
+    "radec_deg": [
+      4.8,
+      3.4701
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=4.80000000%2C3.47010000&extres=no&xyres=no&format=tsv",
+    "matches": []
+  },
+  {
+    "sample": "Dec boundary scan",
+    "radec_deg": [
+      3.9522,
+      2.65
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.95220000%2C2.65000000&extres=no&xyres=no&format=tsv",
+    "matches": []
+  },
+  {
+    "sample": "Dec boundary scan",
+    "radec_deg": [
+      3.9522,
+      2.7
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.95220000%2C2.70000000&extres=no&xyres=no&format=tsv",
+    "matches": [
+      {
+        "Image": "HSCA34836000",
+        "Date/Time": "2025-01-01 06:47:13",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34836000&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      }
+    ]
+  },
+  {
+    "sample": "Dec boundary scan",
+    "radec_deg": [
+      3.9522,
+      2.75
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.95220000%2C2.75000000&extres=no&xyres=no&format=tsv",
+    "matches": [
+      {
+        "Image": "HSCA34836000",
+        "Date/Time": "2025-01-01 06:47:13",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34836000&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      }
+    ]
+  },
+  {
+    "sample": "Dec boundary scan",
+    "radec_deg": [
+      3.9522,
+      2.8
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.95220000%2C2.80000000&extres=no&xyres=no&format=tsv",
+    "matches": [
+      {
+        "Image": "HSCA34835800",
+        "Date/Time": "2025-01-01 06:41:07",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34835800&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      },
+      {
+        "Image": "HSCA34836000",
+        "Date/Time": "2025-01-01 06:47:13",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34836000&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      }
+    ]
+  },
+  {
+    "sample": "Dec boundary scan",
+    "radec_deg": [
+      3.9522,
+      4.0
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.95220000%2C4.00000000&extres=no&xyres=no&format=tsv",
+    "matches": [
+      {
+        "Image": "HSCA34835800",
+        "Date/Time": "2025-01-01 06:41:07",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34835800&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      },
+      {
+        "Image": "HSCA34836000",
+        "Date/Time": "2025-01-01 06:47:13",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34836000&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      }
+    ]
+  },
+  {
+    "sample": "Dec boundary scan",
+    "radec_deg": [
+      3.9522,
+      4.05
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.95220000%2C4.05000000&extres=no&xyres=no&format=tsv",
+    "matches": [
+      {
+        "Image": "HSCA34835800",
+        "Date/Time": "2025-01-01 06:41:07",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34835800&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      },
+      {
+        "Image": "HSCA34836000",
+        "Date/Time": "2025-01-01 06:47:13",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34836000&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      }
+    ]
+  },
+  {
+    "sample": "Dec boundary scan",
+    "radec_deg": [
+      3.9522,
+      4.1
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.95220000%2C4.10000000&extres=no&xyres=no&format=tsv",
+    "matches": [
+      {
+        "Image": "HSCA34835800",
+        "Date/Time": "2025-01-01 06:41:07",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34835800&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      },
+      {
+        "Image": "HSCA34836000",
+        "Date/Time": "2025-01-01 06:47:13",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34836000&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      }
+    ]
+  },
+  {
+    "sample": "Dec boundary scan",
+    "radec_deg": [
+      3.9522,
+      4.15
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.95220000%2C4.15000000&extres=no&xyres=no&format=tsv",
+    "matches": [
+      {
+        "Image": "HSCA34835800",
+        "Date/Time": "2025-01-01 06:41:07",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34835800&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      },
+      {
+        "Image": "HSCA34836000",
+        "Date/Time": "2025-01-01 06:47:13",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34836000&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      }
+    ]
+  },
+  {
+    "sample": "Dec boundary scan",
+    "radec_deg": [
+      3.9522,
+      4.2
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.95220000%2C4.20000000&extres=no&xyres=no&format=tsv",
+    "matches": [
+      {
+        "Image": "HSCA34835800",
+        "Date/Time": "2025-01-01 06:41:07",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34835800&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      },
+      {
+        "Image": "HSCA34836000",
+        "Date/Time": "2025-01-01 06:47:13",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34836000&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      }
+    ]
+  },
+  {
+    "sample": "Dec boundary scan",
+    "radec_deg": [
+      3.9522,
+      4.25
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.95220000%2C4.25000000&extres=no&xyres=no&format=tsv",
+    "matches": [
+      {
+        "Image": "HSCA34835800",
+        "Date/Time": "2025-01-01 06:41:07",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34835800&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      }
+    ]
+  },
+  {
+    "sample": "Dec boundary scan",
+    "radec_deg": [
+      3.9522,
+      4.3
+    ],
+    "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/cadcbin/ssos/fixedssos.pl?pos=3.95220000%2C4.30000000&extres=no&xyres=no&format=tsv",
+    "matches": [
+      {
+        "Image": "HSCA34835800",
+        "Date/Time": "2025-01-01 06:41:07",
+        "Filter": "HSC-z",
+        "Exptime": "300",
+        "Image_target": "GRB081105",
+        "Telescope/Instrument": "Subaru/HSC",
+        "Datalink": "http://smoka.nao.ac.jp/fssearch?object&resolver=SIMBAD&coordsys=Equatorial&equinox=J2000&fieldofview=auto&RadOrRec=radius&longitudeC&latitudeC&radius=10.0&longitudeF&latitudeF&longitudeT&latitudeT&date_obs&exptime&observer&prop_id&frameid&exp_id=HSCA34835800&dataset&asciitable=Table&frameorshot=Frame&action=Search&instruments=SUP&instruments=HSC&multiselect_0=SUP&multiselect_0=HSC&obs_mod=IMAG&multiselect_1=IMAG&data_typ=OBJECT&multiselect_2=OBJECT&obs_cat=Science+Observation&obs_cat=Engineering+Observation&multiselect_3=Science+Observation&multiselect_3=Engineering+Observation&bandwidth_type=FILTER&band&dispcol=FRAMEID&dispcol=DATE_OBS&dispcol=FITS_SIZE&dispcol=OBS_MODE&dispcol=DATA_TYPE&dispcol=OBJECT&dispcol=FILTER&dispcol=WVLEN&dispcol=DISPERSER&dispcol=RA2000&dispcol=DEC2000&dispcol=UT_START&dispcol=EXPTIME&dispcol=OBSERVER&dispcol=EXP_ID&orderby=FRAMEID&diff=5000&output_equinox=J2000&from=0"
+      }
+    ]
+  }
+]
